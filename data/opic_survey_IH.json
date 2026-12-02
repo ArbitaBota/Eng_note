@@ -1,0 +1,100 @@
+{
+  "_note": "샘플 데이터입니다. 원본 opic_survey_IH.json 으로 덮어쓰세요.",
+  "roles": { "S": "주어", "V": "동사", "O": "목적어", "C": "보어", "M": "수식어", "L": "연결어" },
+  "frames": {
+    "자기소개": "인사·이름 → 사는 곳 → 하는 일 → 성격·취미 → 마무리",
+    "묘사": "한 줄 요약 → 위치·모습 → 특징 2~3개 → 내 느낌 → 마무리",
+    "루틴": "얼마나 자주 → 순서대로 (먼저/그다음/마지막) → 왜 좋은지 → 마무리",
+    "경험": "언제·어디서 → 무슨 일 → 어떻게 해결/느낌 → 배운 점 → 마무리"
+  },
+  "topics": [
+    {
+      "id": "intro",
+      "name": "자기소개",
+      "category": "자기소개",
+      "questions": [
+        {
+          "id": "intro-1",
+          "type": "자기소개",
+          "q": "Let's start the interview now. Tell me a little bit about yourself.",
+          "qKo": "인터뷰를 시작하겠습니다. 자기소개를 해 주세요.",
+          "answer": [
+            {
+              "en": "Hi, my name is [NAME], and I live in [CITY].",
+              "ko": "안녕하세요, 제 이름은 [NAME]이고 [CITY]에 살아요.",
+              "c": [["Hi,", "L"], ["my name", "S"], ["is", "V"], ["[NAME],", "C"], ["and", "L"], ["I", "S"], ["live", "V"], ["in [CITY].", "M"]],
+              "n": "and로 두 문장을 이어서 자연스럽게 시작해요."
+            },
+            {
+              "en": "To be honest, I am a pretty laid-back person.",
+              "ko": "솔직히 말하면, 저는 꽤 느긋한 사람이에요.",
+              "c": [["To be honest,", "L"], ["I", "S"], ["am", "V"], ["a pretty laid-back person.", "C"]],
+              "n": "laid-back = 느긋한. 성격 묘사에 자주 써요.",
+              "x": "To be honest, ~"
+            },
+            {
+              "en": "In my free time, I usually listen to music by [SINGER].",
+              "ko": "여가 시간에는 보통 [SINGER]의 음악을 들어요.",
+              "c": [["In my free time,", "M"], ["I", "S"], ["usually", "M"], ["listen to", "V"], ["music by [SINGER].", "O"]],
+              "x": "In my free time, I usually ~"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "name": "영화 보기",
+      "category": "서베이",
+      "questions": [
+        {
+          "id": "movie-1",
+          "type": "묘사",
+          "q": "You indicated that you like to watch movies. Describe the movie theater you usually go to.",
+          "qKo": "영화 보는 걸 좋아한다고 하셨는데요. 자주 가는 영화관을 묘사해 주세요.",
+          "answer": [
+            {
+              "en": "The theater I usually go to is located near my house.",
+              "ko": "제가 자주 가는 영화관은 집 근처에 있어요.",
+              "c": [["The theater I usually go to", "S"], ["is located", "V"], ["near my house.", "M"]],
+              "n": "주어가 길어도 괜찮아요. 'The 장소 I usually go to'는 묘사 문제 첫 문장으로 딱이에요.",
+              "x": "The ~ I usually go to is ~"
+            },
+            {
+              "en": "It is not that big, but it is really clean and cozy.",
+              "ko": "그렇게 크진 않지만 정말 깨끗하고 아늑해요.",
+              "c": [["It", "S"], ["is", "V"], ["not that big,", "C"], ["but", "L"], ["it", "S"], ["is", "V"], ["really clean and cozy.", "C"]],
+              "x": "It's not that ~, but ~"
+            },
+            {
+              "en": "To be honest, it is my favorite place to relax.",
+              "ko": "솔직히 거기가 제가 제일 좋아하는 쉬는 곳이에요.",
+              "c": [["To be honest,", "L"], ["it", "S"], ["is", "V"], ["my favorite place", "C"], ["to relax.", "M"]],
+              "x": "To be honest, ~"
+            }
+          ]
+        },
+        {
+          "id": "movie-2",
+          "type": "루틴",
+          "q": "What do you usually do before and after watching a movie?",
+          "qKo": "영화를 보기 전과 후에 보통 무엇을 하나요?",
+          "answer": [
+            {
+              "en": "First of all, I check the reviews online.",
+              "ko": "먼저, 온라인으로 리뷰를 확인해요.",
+              "c": [["First of all,", "L"], ["I", "S"], ["check", "V"], ["the reviews", "O"], ["online.", "M"]],
+              "x": "First of all, ~"
+            },
+            {
+              "en": "After the movie, I talk about it with my friends over coffee.",
+              "ko": "영화가 끝나면 커피 마시면서 친구들이랑 영화 얘기를 해요.",
+              "c": [["After the movie,", "M"], ["I", "S"], ["talk about", "V"], ["it", "O"], ["with my friends", "M"], ["over coffee.", "M"]],
+              "n": "over coffee = 커피를 마시면서"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

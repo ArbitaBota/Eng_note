@@ -1,0 +1,49 @@
+# 영어 노트 (PWA)
+
+혼자 쓰는 영어 공부 앱. 1단계: 오픽(OPIc) 파트.
+Vite + React + TypeScript · 서버 없음 · 오프라인 동작 · 기록은 폰(localStorage)에 저장.
+
+## 실행
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # dist/ 생성
+npm run preview    # 빌드 결과 확인 (http://localhost:4173/Eng_note/)
+```
+
+## 콘텐츠 (data/)
+
+- `data/*.json` 은 앱이 **런타임에 그대로 fetch** 합니다 (번들에 넣지 않음, 수정하지 않음).
+- 파일을 교체하면 그대로 반영됩니다. (현재 들어 있는 두 파일은 **샘플**이니 원본으로 덮어쓰세요.)
+- 형식: `topics[] → questions[] → answer[] { en, ko, c, n?, x? }`, 파일마다 `roles`, `frames` (합쳐서 사용).
+
+## 새 파트 추가
+
+1. `data/` 에 같은 형식의 JSON 추가 (예: `grammar_basic.json`)
+2. `src/parts/registry.ts` 에서 해당 파트의 `files` 에 파일 이름을 넣고 `enabled: true`
+
+문장 카드 · 문장 분석 · 쉐도잉 · 저장/복습은 공용 컴포넌트라 그대로 동작합니다.
+
+## 구조
+
+```
+data/                       콘텐츠 JSON
+src/parts/registry.ts       파트 레지스트리
+src/content/                타입 · 로더 (파일 병합, 만능 표현 수집)
+src/lib/tts.ts              speak(text, rate) — mp3로 바꿀 땐 여기만 수정
+src/lib/storage.ts          학습 기록 (키: `{질문id}#{문장 순번}`), 간격 반복
+src/lib/placeholders.ts     [NAME] [CITY] [SINGER] 화면 치환
+src/components/             공용: SentenceCardView, SentenceAnalysis, ShadowingPlayer, TabBar, ui
+src/screens/                홈 · 주제 · 질문 · 문장 분석 · 쉐도잉 · 단어장 · 표현 상세 · 복습 · 설정
+```
+
+## GitHub Pages 배포
+
+1. GitHub 저장소 → Settings → Pages → Source: **GitHub Actions**
+2. `main` 브랜치에 push 하면 `.github/workflows/deploy.yml` 이 빌드·배포
+3. 주소: `https://<아이디>.github.io/<저장소이름>/`
+
+## 폰에 설치 (안드로이드 크롬)
+
+위 주소 접속 → 오른쪽 위 ⋮ → **홈 화면에 추가** (또는 "앱 설치").

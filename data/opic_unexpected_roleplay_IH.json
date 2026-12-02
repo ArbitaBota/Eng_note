@@ -1,0 +1,80 @@
+{
+  "_note": "샘플 데이터입니다. 원본 opic_unexpected_roleplay_IH.json 으로 덮어쓰세요.",
+  "roles": { "S": "주어", "V": "동사", "O": "목적어", "C": "보어", "M": "수식어", "L": "연결어" },
+  "frames": {
+    "비교": "과거 모습 → 현재 모습 → 바뀐 이유 → 내 생각",
+    "질문하기": "인사 → 질문 3개 (언제/어디서/어떻게) → 마무리 인사",
+    "문제해결": "상황 설명 → 문제 → 대안 2개 제시 → 부탁 → 마무리"
+  },
+  "topics": [
+    {
+      "id": "tech",
+      "name": "기술 (돌발)",
+      "category": "돌발",
+      "questions": [
+        {
+          "id": "tech-1",
+          "type": "비교",
+          "q": "How has technology changed compared to the past?",
+          "qKo": "예전과 비교해서 기술은 어떻게 바뀌었나요?",
+          "answer": [
+            {
+              "en": "In the past, people used to carry a separate camera.",
+              "ko": "예전에는 사람들이 카메라를 따로 들고 다녔어요.",
+              "c": [["In the past,", "M"], ["people", "S"], ["used to carry", "V"], ["a separate camera.", "O"]],
+              "n": "used to = (예전에) ~하곤 했다. 비교 문제의 핵심 표현이에요.",
+              "x": "In the past, people used to ~"
+            },
+            {
+              "en": "These days, it is not that hard to take great photos with a phone.",
+              "ko": "요즘엔 폰으로 멋진 사진 찍는 게 그렇게 어렵지 않아요.",
+              "c": [["These days,", "M"], ["it", "S"], ["is", "V"], ["not that hard", "C"], ["to take great photos", "S"], ["with a phone.", "M"]],
+              "x": "It's not that ~, but ~"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp-cafe",
+      "name": "롤플레이 — 카페",
+      "category": "롤플레이",
+      "questions": [
+        {
+          "id": "rp-cafe-1",
+          "type": "질문하기",
+          "q": "A new cafe opened near your house. Call the cafe and ask three or four questions.",
+          "qKo": "집 근처에 새 카페가 열었어요. 카페에 전화해서 질문 3~4개를 해 보세요.",
+          "answer": [
+            {
+              "en": "Hi, I heard that a new cafe opened in my neighborhood.",
+              "ko": "안녕하세요, 동네에 새 카페가 열었다고 들었어요.",
+              "c": [["Hi,", "L"], ["I", "S"], ["heard", "V"], ["that a new cafe opened in my neighborhood.", "O"]],
+              "x": "I heard that ~"
+            },
+            {
+              "en": "First of all, what time do you open on weekends?",
+              "ko": "우선, 주말에는 몇 시에 여세요?",
+              "c": [["First of all,", "L"], ["what time", "M"], ["do", "V"], ["you", "S"], ["open", "V"], ["on weekends?", "M"]],
+              "x": "First of all, ~"
+            }
+          ]
+        },
+        {
+          "id": "rp-cafe-2",
+          "type": "문제해결",
+          "q": "You ordered a drink, but it was the wrong one. Explain the problem and offer two alternatives.",
+          "qKo": "음료를 주문했는데 잘못 나왔어요. 문제를 설명하고 대안 두 가지를 제시하세요.",
+          "answer": [
+            {
+              "en": "Excuse me, I'm afraid there is a problem with my order.",
+              "ko": "실례합니다, 죄송하지만 제 주문에 문제가 있어요.",
+              "c": [["Excuse me,", "L"], ["I'm afraid", "M"], ["there", "S"], ["is", "V"], ["a problem", "S"], ["with my order.", "M"]],
+              "x": "I'm afraid there is a problem with ~"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

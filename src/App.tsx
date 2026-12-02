@@ -1,0 +1,48 @@
+import { HashRouter, Route, Routes, useLocation, Navigate } from 'react-router-dom';
+import { TabBar } from './components/TabBar';
+import Home from './screens/Home';
+import Topics, { StudyIndex } from './screens/Topics';
+import TopicDetail from './screens/TopicDetail';
+import QuestionScreen from './screens/QuestionScreen';
+import SentenceScreen from './screens/SentenceScreen';
+import Shadowing from './screens/Shadowing';
+import Saved from './screens/Saved';
+import ExpressionDetail from './screens/ExpressionDetail';
+import Review from './screens/Review';
+import SettingsScreen from './screens/SettingsScreen';
+
+/** 하단 탭을 보여 줄 화면 */
+const TAB_PATHS = [/^\/$/, /^\/study(\/[^/]+)?$/, /^\/shadow$/, /^\/saved$/];
+
+function Shell() {
+  const { pathname } = useLocation();
+  const showTabs = TAB_PATHS.some((r) => r.test(pathname));
+  return (
+    <div className="app">
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/study" element={<StudyIndex />} />
+        <Route path="/study/:partId" element={<Topics />} />
+        <Route path="/study/:partId/t/:topicId" element={<TopicDetail />} />
+        <Route path="/study/:partId/q/:qid" element={<QuestionScreen />} />
+        <Route path="/sentence/:partId/:sid" element={<SentenceScreen />} />
+        <Route path="/shadow" element={<Shadowing />} />
+        <Route path="/saved" element={<Saved />} />
+        <Route path="/saved/expr" element={<ExpressionDetail />} />
+        <Route path="/review" element={<Review />} />
+        <Route path="/settings" element={<SettingsScreen />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+      {showTabs && <TabBar />}
+    </div>
+  );
+}
+
+export default function App() {
+  // GitHub Pages 는 서버 라우팅이 없어서 해시 라우터 사용 (#/study/opic …)
+  return (
+    <HashRouter>
+      <Shell />
+    </HashRouter>
+  );
+}
