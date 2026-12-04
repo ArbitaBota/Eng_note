@@ -14,9 +14,26 @@ npm run preview    # 빌드 결과 확인 (http://localhost:4173/Eng_note/)
 
 ## 콘텐츠 (data/)
 
-- `data/*.json` 은 앱이 **런타임에 그대로 fetch** 합니다 (번들에 넣지 않음, 수정하지 않음).
-- 파일을 교체하면 그대로 반영됩니다. (현재 들어 있는 두 파일은 **샘플**이니 원본으로 덮어쓰세요.)
+- `data/*.json` 은 앱이 **런타임에 그대로 fetch** 합니다 (번들에 넣지 않음, 앱이 수정하지 않음).
+- 현재 콘텐츠: 오픽 IH — 서베이 10주제, 돌발 4주제, 롤플레이 3세트, 면접관 질문하기 (질문 50개, 문장 306개, 만능 표현 30개).
 - 형식: `topics[] → questions[] → answer[] { en, ko, c, n?, x? }`, 파일마다 `roles`, `frames` (합쳐서 사용).
+
+### 문장 고치기 / 추가하기
+
+`data/*.json` 은 `content-src/*.txt` 원고에서 만들어집니다. 원고를 고친 뒤:
+
+```bash
+node scripts/build-content.mjs   # 검증 + data/*.json 다시 생성
+```
+
+원고 한 줄 = 문장 카드 한 장:
+
+```
+- [S]The park I usually go to [V]is [C]Olympic Park. | 제가 자주 가는 공원은 올림픽공원이에요. | n=포인트 설명 | x=The ~ I usually go to is ~
+```
+
+역할: S 주어 · V 동사 · O 목적어 · C 보어 · M 수식어 · L 연결어. 영어 문장은 덩어리를 공백으로 이어서 자동으로 만들어져요.
+JSON을 직접 넣어도 됩니다 (원고 없이 `data/` 파일만 교체).
 
 ## 새 파트 추가
 

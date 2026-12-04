@@ -1,0 +1,197 @@
+# 오픽 돌발 4주제 + 롤플레이 3세트 + 면접관 질문하기 (IH 목표)
+@file opic_unexpected_roleplay_IH.json
+@frame 묘사 = 한 줄 소개 → 위치·모습 → 특징 2~3개 → 제일 좋은 점·내 느낌 → 마무리
+@frame 루틴 = 전체 한 줄 → 순서대로 (First of all → After that → …) → 내 생각 (I think ~)
+@frame 비교 = 과거 모습 (In the past, people used to ~) → 지금 모습 (These days) → 가장 큰 차이 (The biggest difference is that ~) → 내 생각
+@frame 경험 = 언제·누구와 (A few ~ ago) → 무슨 일이 있었나 → 어떻게 해결했나 → 결과 → 배운 점 (Since then, ~)
+@frame 질문하기 = 인사·전화한 이유 (I am calling about ~) → 질문 3~4개 (First of all → Also → Lastly / I was wondering if ~) → 감사 인사
+@frame 문제해결 = 인사·내 상황 → 문제 설명 → 대안 2~3개 (Could you ~? / How about ~? / I would like to ~) → 부탁·마무리
+
+T recycle | 재활용 | 돌발
+Q recycle-1 | 루틴 | Tell me about recycling in your country. What do people recycle, and how do they do it? | 당신 나라의 재활용에 대해 말해 주세요. 무엇을 재활용하고 어떻게 하나요?
+- [M]In Korea, [S]people [V]take [O]recycling [M]very seriously. | 한국에서는 사람들이 재활용을 아주 중요하게 생각해요. | n=take ~ seriously = ~를 진지하게(중요하게) 여기다.
+- [S]We [V]separate [O]plastic, paper, glass, and cans. | 플라스틱, 종이, 유리, 캔을 분리해요.
+- [M]In my apartment, [V]there is [S]a recycling area [M]near the parking lot. | 우리 아파트에는 주차장 근처에 분리수거장이 있어요.
+- [S]I [V]take out [O]the recycling [M]every Wednesday night. | 저는 매주 수요일 밤에 재활용 쓰레기를 내놓아요. | n=take out = (쓰레기를) 내다 놓다.
+- [L]First of all, [S]I [V]wash [O]the plastic containers [L]and [V]remove [O]the labels. | 먼저 플라스틱 용기를 씻고 라벨을 떼요. | x=First of all, ~
+- [S]It [V]is [C]a little annoying, [L]but [S]I [V]think [O]it is important for the environment. | 조금 귀찮지만 환경을 위해 중요하다고 생각해요. | x=I think ~
+
+Q recycle-2 | 비교 | How has recycling changed compared to the past? | 재활용은 예전과 비교해서 어떻게 바뀌었나요?
+- [M]In the past, [S]people [V]used to throw away [O]everything [M]in one bag. | 예전에는 사람들이 모든 걸 한 봉투에 버리곤 했어요. | n=throw away = 버리다. | x=In the past, people used to ~
+- [V]There were [S]not many rules [M]about recycling. | 재활용에 관한 규칙이 별로 없었어요.
+- [M]These days, [S]the rules [V]are [C]much stricter. | 요즘은 규칙이 훨씬 엄격해요. | x=These days, ~
+- [S]You [V]have to pay [O]a fine [M]if you do not separate your trash. | 쓰레기를 분리하지 않으면 벌금을 내야 해요. | n=일반적인 사람을 말할 때 주어로 you를 써요.
+- [S]The biggest difference [V]is [C]that people care more about the environment. | 가장 큰 차이는 사람들이 환경을 더 신경 쓴다는 거예요. | x=The biggest difference is that ~
+- [S]I [V]think [O]this change is really positive. | 이 변화는 정말 긍정적이라고 생각해요. | x=I think ~
+
+Q recycle-3 | 경험 | Tell me about a memorable experience related to recycling. | 재활용과 관련된 기억에 남는 경험을 말해 주세요.
+- [M]When I first moved into my apartment, [S]I [V]did not know [O]the recycling rules. | 처음 아파트로 이사 왔을 때 재활용 규칙을 몰랐어요.
+- [S]I [V]put [O]a pizza box [M]with food inside [M]in the paper bin. | 음식이 남은 피자 박스를 종이 수거함에 넣었어요.
+- [M]The next day, [S]the security guard [V]knocked [M]on my door. | 다음 날 경비원분이 우리 집 문을 두드렸어요.
+- [S]He [V]kindly explained [O]how to separate the trash. | 쓰레기 분리하는 방법을 친절하게 설명해 주셨어요. | n=how to ~ = ~하는 방법.
+- [S]I [V]was [C]so embarrassed, [L]but [S]I [V]learned [O]a lot [M]that day. | 너무 창피했지만 그날 많이 배웠어요.
+- [M]Since then, [S]I [V]always check [O]the rules [M]before I throw anything away. | 그 뒤로는 뭘 버리기 전에 항상 규칙을 확인해요. | n=Since then = 그 이후로. 경험 이야기를 배운 점으로 마무리할 때 좋아요. | x=Since then, ~
+
+T weather | 날씨·계절 | 돌발
+Q weather-1 | 묘사 | Describe the weather in your country. What are the seasons like? | 당신 나라의 날씨를 묘사해 주세요. 계절은 어떤가요?
+- [M]In Korea, [V]there are [S]four distinct seasons. | 한국에는 뚜렷한 사계절이 있어요. | n=distinct = 뚜렷한.
+- [M]In the spring, [S]it [V]is [C]warm, [L]and [S]flowers [V]bloom [M]everywhere. | 봄에는 따뜻하고 곳곳에 꽃이 펴요.
+- [S]Summer [V]is [C]hot and humid, [L]and [S]it [V]rains [M]a lot [M]in July. | 여름은 덥고 습하고, 7월에 비가 많이 와요.
+- [M]In the fall, [S]the weather [V]is [C]cool and clear. | 가을엔 날씨가 선선하고 맑아요.
+- [S]Winter [V]is [C]very cold and dry, [L]and [S]it [V]sometimes snows. | 겨울은 아주 춥고 건조하고 가끔 눈이 와요.
+- [S]My favorite season [V]is [C]fall [L]because [S]it [V]is [C]perfect for walking outside. | 제가 제일 좋아하는 계절은 가을이에요. 밖에서 걷기 딱 좋거든요.
+
+Q weather-2 | 비교 | How has the weather changed compared to when you were young? | 어렸을 때와 비교해서 날씨는 어떻게 바뀌었나요?
+- [M]When I was young, [S]the four seasons [V]were [C]very clear. | 제가 어렸을 때는 사계절이 아주 뚜렷했어요.
+- [S]Spring and fall [V]used to last [M]for a long time. | 봄과 가을이 길게 이어지곤 했어요. | n=used to = (예전에는) ~했다. 지금은 아니라는 뜻이 들어 있어요.
+- [M]These days, [S]summers [V]are [C]much hotter, [L]and [S]winters [V]are [C]shorter. | 요즘은 여름이 훨씬 더 덥고 겨울은 더 짧아요. | x=These days, ~
+- [S]Spring and fall [V]feel [C]like they only last a few weeks. | 봄과 가을은 몇 주밖에 안 가는 것 같아요.
+- [S]The biggest difference [V]is [C]that we have more fine dust now. | 가장 큰 차이는 요즘 미세먼지가 더 많다는 거예요. | n=fine dust = 미세먼지. | x=The biggest difference is that ~
+- [L]That is why [S]I [V]always check [O]the air quality [M]before going out. | 그래서 외출 전에 항상 공기 질을 확인해요. | x=That is why ~
+
+Q weather-3 | 경험 | Tell me about a memorable experience you had because of the weather. | 날씨 때문에 겪은 기억에 남는 경험을 말해 주세요.
+- [M]A few years ago, [S]a heavy snowstorm [V]hit [O]my city. | 몇 년 전에 우리 도시에 폭설이 내렸어요. | x=A few ~ ago, ~
+- [S]I [V]was [M]on my way home [M]from work. | 저는 퇴근하고 집에 가는 길이었어요.
+- [S]The roads [V]were [C]so slippery [L]that [S]the buses [V]stopped running. | 길이 너무 미끄러워서 버스가 운행을 멈췄어요. | n=so ~ that … = 너무 ~해서 …하다.
+- [S]I [V]had to walk [M]for almost two hours [M]in the snow. | 눈 속에서 거의 두 시간을 걸어야 했어요.
+- [M]When I finally got home, [S]my feet [V]were [C]frozen. | 마침내 집에 도착했을 때 발이 꽁꽁 얼어 있었어요.
+- [M]Since then, [S]I [V]always check [O]the weather forecast [M]in winter. | 그 뒤로 겨울엔 항상 일기예보를 확인해요. | x=Since then, ~
+
+T transport | 교통 | 돌발
+Q transport-1 | 묘사 | Tell me about the transportation in your country. What kinds of transportation do people use? | 당신 나라의 교통에 대해 말해 주세요. 사람들은 어떤 교통수단을 이용하나요?
+- [S]Public transportation [M]in Korea [V]is [C]really convenient. | 한국의 대중교통은 정말 편리해요.
+- [S]Most people [V]take [O]the subway or the bus [M]to get to work. | 대부분 사람들이 출근할 때 지하철이나 버스를 타요.
+- [S]The subway [V]is [C]clean, fast, and always on time. | 지하철은 깨끗하고 빠르고 항상 제시간에 와요. | n=on time = 제시간에.
+- [S]You [V]can use [O]one transportation card [M]for both buses and subways. | 교통카드 하나로 버스와 지하철을 다 이용할 수 있어요.
+- [S]It [V]is [C]not that expensive, [L]but [S]it [V]gets [C]very crowded [M]during rush hour. | 그렇게 비싸진 않지만, 출퇴근 시간엔 아주 붐벼요. | x=It is not that ~, but ~
+- [S]I [V]usually take [O]the subway [L]because [S]it [V]is [C]the fastest way. | 저는 가장 빨라서 보통 지하철을 타요.
+
+Q transport-2 | 비교 | How has transportation changed compared to the past? | 교통은 예전과 비교해서 어떻게 바뀌었나요?
+- [M]In the past, [S]people [V]used to pay [M]with cash [M]on the bus. | 예전에는 사람들이 버스에서 현금으로 요금을 내곤 했어요. | x=In the past, people used to ~
+- [S]They [V]also had to wait [M]at the bus stop [M]without knowing when the bus would come. | 버스가 언제 올지 모른 채 정류장에서 기다려야 했어요.
+- [M]These days, [S]we [V]can check [O]the bus arrival time [M]on an app. | 요즘은 앱으로 버스 도착 시간을 확인할 수 있어요. | x=These days, ~
+- [S]Many people [V]also use [O]electric scooters and shared bikes. | 많은 사람들이 전동 킥보드와 공유 자전거도 이용해요.
+- [S]The biggest difference [V]is [C]that everything is much faster and easier now. | 가장 큰 차이는 이제 모든 게 훨씬 빠르고 쉬워졌다는 거예요. | x=The biggest difference is that ~
+- [S]I [V]think [O]technology has changed the way we travel. | 기술이 우리가 이동하는 방식을 바꿨다고 생각해요. | n=the way we ~ = 우리가 ~하는 방식. | x=I think ~
+
+Q transport-3 | 경험 | Tell me about a memorable experience you had while using public transportation. | 대중교통을 이용하다 겪은 기억에 남는 경험을 말해 주세요.
+- [M]Last month, [S]I [V]took [O]the wrong subway [M]on my way to an important meeting. | 지난달 중요한 회의에 가는 길에 지하철을 잘못 탔어요.
+- [S]I [V]was [C]busy looking at my phone, [L]so [S]I [V]did not notice. | 휴대폰 보느라 바빠서 알아채지 못했어요. | n=be busy -ing = ~하느라 바쁘다.
+- [M]About twenty minutes later, [S]I [V]realized [O]I was going the opposite way. | 20분쯤 지나서야 반대 방향으로 가고 있다는 걸 깨달았어요.
+- [S]I [V]got off [M]right away [L]and [V]took [O]a taxi. | 바로 내려서 택시를 탔어요.
+- [L]Luckily, [S]I [V]arrived [M]just in time [M]for the meeting. | 다행히 회의 시간에 딱 맞춰 도착했어요. | n=just in time = 아슬아슬하게 제시간에.
+- [M]Since then, [S]I [V]always check [O]the direction [M]before I get on the subway. | 그 뒤로 지하철 타기 전에 항상 방향을 확인해요. | x=Since then, ~
+
+T bank | 은행 | 돌발
+Q bank-1 | 묘사 | Describe a bank in your area. What does it look like, and what do people do there? | 동네에 있는 은행을 묘사해 주세요. 어떻게 생겼고, 사람들은 거기서 무엇을 하나요?
+- [S]The bank I usually go to [V]is [M]right next to the subway station. | 제가 자주 가는 은행은 지하철역 바로 옆에 있어요. | x=The ~ I usually go to is ~
+- [M]When you walk in, [S]you [V]can see [O]a ticket machine [M]by the door. | 들어가면 문 옆에 번호표 기계가 보여요.
+- [V]There are [S]about five counters [L]and [S]some sofas [M]for waiting. | 창구가 다섯 개 정도 있고, 기다리는 사람을 위한 소파도 있어요.
+- [S]People [V]go [M]there [M]to open an account or get a loan. | 사람들은 계좌를 만들거나 대출을 받으러 거기 가요. | n=open an account = 계좌를 만들다.
+- [M]Outside, [V]there are [S]a few ATMs [M]that are open 24 hours. | 밖에는 24시간 운영하는 ATM이 몇 대 있어요.
+- [L]To be honest, [S]I [V]do not go [M]inside [M]very often [L]because [S]I [V]use [O]mobile banking. | 솔직히 모바일 뱅킹을 써서 안에 들어가는 일은 별로 없어요. | x=To be honest, ~
+
+Q bank-2 | 비교 | How have banks changed over the years? | 은행은 몇 년 사이에 어떻게 바뀌었나요?
+- [M]In the past, [S]people [V]used to visit [O]the bank [M]for almost everything. | 예전에는 거의 모든 일 때문에 은행에 가곤 했어요. | x=In the past, people used to ~
+- [S]They [V]had to wait [M]in line [M]for a long time [M]just to send money. | 돈 보내는 것만으로도 오래 줄을 서야 했어요.
+- [M]These days, [S]we [V]can do [O]most things [M]on our phones. | 요즘은 대부분의 일을 휴대폰으로 할 수 있어요. | x=These days, ~
+- [S]Sending money [V]takes [O]only a few seconds. | 송금은 몇 초밖에 안 걸려요.
+- [S]The biggest difference [V]is [C]that many bank branches are closing. | 가장 큰 차이는 은행 지점이 많이 문을 닫고 있다는 거예요. | x=The biggest difference is that ~
+- [S]It [V]is [C]convenient, [L]but [S]it [V]can be [C]hard [M]for older people. | 편리하지만 어르신들에게는 힘들 수 있어요.
+
+Q bank-3 | 경험 | Tell me about a memorable experience you had at a bank. | 은행에서 겪은 기억에 남는 경험을 말해 주세요.
+- [M]When I got my first job, [S]I [V]went [M]to the bank [M]to open a savings account. | 첫 직장을 구했을 때 적금 계좌를 만들러 은행에 갔어요.
+- [L]But [S]I [V]forgot to bring [O]my ID card. | 그런데 신분증을 깜빡하고 안 가져갔어요. | n=forget to ~ = ~하는 걸 잊다.
+- [S]I [V]had to go [M]back home [L]and [V]come back [M]again. | 집에 다시 갔다가 또 와야 했어요.
+- [M]By the time I got back, [V]there were [S]more than twenty people [M]waiting. | 돌아왔을 땐 기다리는 사람이 스무 명이 넘었어요. | n=By the time ~ = ~할 즈음에는.
+- [S]I [V]waited [M]for almost an hour, [L]but [S]the staff [V]was [C]very kind. | 거의 한 시간을 기다렸지만 직원이 아주 친절했어요.
+- [M]Since then, [S]I [V]always check [O]what I need [M]before I go out. | 그 뒤로 외출하기 전에 필요한 걸 항상 확인해요. | x=Since then, ~
+
+T rp-travel | 롤플레이 1 — 여행 예약 | 롤플레이
+Q rp-travel-1 | 질문하기 | I'd like to give you a situation and ask you to act it out. You want to go on a trip. Call a travel agency and ask three or four questions about a trip package. | 상황을 드릴 테니 연기해 보세요. 여행을 가려고 합니다. 여행사에 전화해서 여행 패키지에 대해 질문 3~4개를 해 보세요.
+- [L]Hi, [S]I [V]am calling [M]about your Jeju Island travel package. | 안녕하세요, 제주도 여행 패키지 때문에 전화했어요. | n=I am calling about ~ = ~ 때문에 전화했어요. 전화 롤플레이 첫 문장이에요. | x=I am calling about ~
+- [S]I [V]have [O]a few questions. | 몇 가지 여쭤볼 게 있어요.
+- [L]First of all, [C]how much [V]is [S]the package [M]for two people? | 먼저, 2인 패키지는 얼마인가요? | x=First of all, ~
+- [V]Could [S]you [V]tell [O]me [O]what kind of hotel we will stay at? | 어떤 호텔에 묵게 되는지 알려 주실 수 있나요? | n=Could you tell me + 의문사 + 주어 + 동사 순서예요. (what kind of hotel we will stay at) | x=Could you tell me ~?
+- [L]Also, [V]is [S]breakfast [C]included? | 그리고 조식이 포함돼 있나요? | n=be included = 포함되다.
+- [L]Lastly, [S]I [V]was wondering [O]if I can cancel the trip for free. | 마지막으로, 무료로 여행을 취소할 수 있는지 궁금해요. | n=I was wondering if ~ = ~인지 궁금해요. 공손하게 물어볼 때 최고예요. | x=I was wondering if ~
+- [V]Thank [O]you [M]so much [M]for your help. | 도와주셔서 정말 감사합니다.
+
+Q rp-travel-2 | 문제해결 | I'm sorry, but there is a problem I need you to resolve. When you arrive at the airport, you find out that your flight has been canceled. Call the travel agency, explain the situation, and offer two or three alternatives. | 죄송하지만 해결해야 할 문제가 있어요. 공항에 도착했는데 비행기가 취소됐다는 걸 알게 됐습니다. 여행사에 전화해서 상황을 설명하고 대안 2~3개를 제시하세요.
+- [L]Hi, [S]I [V]booked [O]the Jeju package [M]with your agency [M]last week. | 안녕하세요, 지난주에 그쪽 여행사에서 제주 패키지를 예약했어요.
+- [S]I [V]am [M]at the airport [M]right now, [L]but [S]my flight [V]has been canceled. | 지금 공항인데 비행기가 취소됐어요. | n=has been canceled = 취소되었다 (현재완료 수동태).
+- [L]Unfortunately, [S]I [V]cannot get [M]to Jeju [M]today. | 안타깝게도 오늘 제주에 갈 수가 없어요.
+- [L]First, [V]could [S]you [V]book [O]me [O]a later flight [M]tonight? | 첫째, 오늘 밤 늦은 비행기로 예약해 주실 수 있나요?
+- [L]If that is not possible, [V]how about [O]changing my trip to next weekend? | 그게 안 되면, 여행을 다음 주말로 바꾸는 건 어떨까요? | n=How about -ing? = ~하는 건 어때요? 대안을 제시할 때 써요. | x=How about ~?
+- [L]Or [S]I [V]would like to get [O]a full refund. | 아니면 전액 환불을 받고 싶어요. | n=I would like to ~ = ~하고 싶어요. want보다 공손해요. | x=I would like to ~
+- [V]Please let [O]me [C]know [M]as soon as possible. | 가능한 한 빨리 알려 주세요. | n=let me know = 알려 주세요.
+
+Q rp-travel-3 | 경험 | That's the end of the situation. Have you ever had a problem while traveling? Tell me what happened and how you solved it. | 상황극은 여기까지입니다. 여행 중에 문제를 겪은 적이 있나요? 무슨 일이 있었고 어떻게 해결했는지 말해 주세요.
+- [M]A few years ago, [S]I [V]went [M]to Busan [M]with my friends. | 몇 년 전에 친구들이랑 부산에 갔어요. | x=A few ~ ago, ~
+- [M]When we arrived at the hotel, [S]they [V]said [O]our reservation was not there. | 호텔에 도착했는데 예약이 없다고 했어요.
+- [S]It [V]was [C]the busiest season, [L]so [S]all the other hotels [V]were [C]full. | 가장 붐비는 시즌이라 다른 호텔도 다 꽉 찼어요.
+- [S]I [V]showed [O]them [O]my booking email [L]and [V]explained [O]the situation [M]calmly. | 예약 확인 메일을 보여 주고 차분하게 상황을 설명했어요.
+- [M]Finally, [S]the manager [V]gave [O]us [O]a bigger room [M]for the same price. | 결국 매니저가 같은 가격에 더 큰 방을 줬어요.
+- [M]Since then, [S]I [V]always call [O]the hotel [M]before my trip [M]to check my reservation. | 그 뒤로 여행 전에 항상 호텔에 전화해서 예약을 확인해요. | x=Since then, ~
+
+T rp-concert | 롤플레이 2 — 콘서트 약속 | 롤플레이
+Q rp-concert-1 | 질문하기 | Your friend wants to go to a concert with you. Call your friend and ask three or four questions about the concert. | 친구가 같이 콘서트에 가자고 합니다. 친구에게 전화해서 콘서트에 대해 질문 3~4개를 해 보세요.
+- [L]Hey, [S]I [V]heard [O]that you got tickets for the concert this weekend. | 안녕, 이번 주말 콘서트 표를 구했다고 들었어. | n=I heard that ~ = ~라고 들었어. 대화를 자연스럽게 시작해요. | x=I heard that ~
+- [S]I [V]am [C]so excited, [L]but [S]I [V]have [O]a few questions. | 너무 신나는데 몇 가지 물어볼 게 있어.
+- [L]First of all, [M]what time [V]does [S]the concert [V]start? | 먼저, 콘서트 몇 시에 시작해? | x=First of all, ~
+- [M]Where [V]should [S]we [V]meet, [L]and [M]how [V]should [S]we [V]get [M]there? | 어디서 만나고, 거기까지 어떻게 갈까?
+- [L]Also, [M]how much [V]do [S]I [V]owe [O]you [M]for the ticket? | 그리고 표값은 얼마 주면 돼? | n=How much do I owe you? = 내가 얼마 주면 돼? (owe = 빚지다)
+- [L]Lastly, [V]do [S]you [V]want to grab [O]dinner [M]before the show? | 마지막으로, 공연 전에 저녁 먹을래? | n=grab dinner = 간단히 저녁을 먹다.
+
+Q rp-concert-2 | 문제해결 | I'm sorry, but there is a problem. On the day of the concert, you suddenly get sick and cannot go. Call your friend, explain the situation, and suggest two or three alternatives. | 죄송하지만 문제가 생겼어요. 콘서트 당일에 갑자기 아파서 갈 수 없게 됐습니다. 친구에게 전화해서 상황을 설명하고 대안 2~3개를 제안하세요.
+- [L]Hey, [S]I [V]am [C]really sorry, [L]but [S]I [V]have [O]some bad news. | 정말 미안한데 안 좋은 소식이 있어.
+- [S]I [V]woke up [M]with a high fever [M]this morning. | 오늘 아침에 일어났더니 열이 많이 나.
+- [S]I [V]do not think [O]I can go to the concert tonight. | 오늘 밤 콘서트는 못 갈 것 같아. | n=영어는 I think I can't보다 I don't think I can 이 자연스러워요.
+- [S]I [V]feel [C]terrible [L]because [S]you [V]worked [M]so hard [M]to get the tickets. | 네가 표 구하느라 그렇게 고생했는데 너무 미안해.
+- [V]How about [O]asking another friend to go with you? | 다른 친구한테 같이 가자고 하는 건 어때? | x=How about ~?
+- [L]Or [S]you [V]could sell [O]my ticket [M]online. | 아니면 내 표를 온라인으로 팔아도 돼.
+- [L]Either way, [S]I [V]will treat [O]you [M]to dinner [M]next week. | 어느 쪽이든 다음 주에 내가 저녁 살게. | n=treat + 사람 + to dinner = 사람에게 저녁을 사 주다.
+
+Q rp-concert-3 | 경험 | That's the end of the situation. Have you ever had to cancel plans with a friend? Tell me what happened. | 상황극은 여기까지입니다. 친구와의 약속을 취소해야 했던 적이 있나요? 무슨 일이 있었는지 말해 주세요.
+- [M]Last year, [S]I [V]promised to go hiking [M]with my best friend. | 작년에 제일 친한 친구랑 등산 가기로 약속했어요.
+- [L]But [M]the night before, [S]my boss [V]asked [O]me [C]to come to work on Saturday. | 그런데 전날 밤에 상사가 토요일에 출근하라고 했어요. | n=ask + 사람 + to ~ = 사람에게 ~해 달라고 하다.
+- [S]I [V]had to call [O]my friend [L]and [V]cancel [O]our plans. | 친구한테 전화해서 약속을 취소해야 했어요.
+- [S]I [V]felt [C]so bad [L]because [S]my friend [V]had been looking forward to [O]it [M]for weeks. | 친구가 몇 주 동안 기대하고 있었기 때문에 너무 미안했어요. | n=look forward to ~ = ~를 기대하다.
+- [L]Luckily, [S]my friend [V]understood [O]my situation. | 다행히 친구가 제 상황을 이해해 줬어요.
+- [S]We [V]went hiking [M]the following weekend [L]and [V]had [O]a great time. | 그다음 주말에 등산 가서 정말 즐거운 시간을 보냈어요.
+
+T rp-shop | 롤플레이 3 — 물건 구매·교환 | 롤플레이
+Q rp-shop-1 | 질문하기 | You want to buy a new laptop. Call an electronics store and ask three or four questions about the laptop you want. | 새 노트북을 사려고 합니다. 전자제품 매장에 전화해서 원하는 노트북에 대해 질문 3~4개를 해 보세요.
+- [L]Hello, [S]I [V]am calling [M]about the new laptop [M]on your website. | 안녕하세요, 홈페이지에 있는 새 노트북 때문에 전화했어요. | x=I am calling about ~
+- [S]I [V]would like to ask [O]a few questions [M]before I buy it. | 사기 전에 몇 가지 여쭤보고 싶어요. | x=I would like to ~
+- [L]First of all, [V]do [S]you [V]have [O]it [M]in stock [M]right now? | 먼저, 지금 재고가 있나요? | n=in stock = 재고가 있는. | x=First of all, ~
+- [V]Could [S]you [V]tell [O]me [O]how much it weighs? | 무게가 얼마나 되는지 알려 주실 수 있나요? | x=Could you tell me ~?
+- [L]Also, [V]are there [S]any discounts [M]for students? | 그리고 학생 할인이 있나요?
+- [L]Lastly, [S]I [V]was wondering [O]if you offer free delivery. | 마지막으로 무료 배송이 되는지 궁금해요. | x=I was wondering if ~
+
+Q rp-shop-2 | 문제해결 | I'm sorry, but there is a problem. When you get the laptop home, you find out that it doesn't turn on. Call the store, explain the problem, and suggest two or three alternatives. | 죄송하지만 문제가 생겼어요. 노트북을 집에 가져왔는데 전원이 켜지지 않아요. 매장에 전화해서 문제를 설명하고 대안 2~3개를 제안하세요.
+- [L]Hi, [S]I [V]bought [O]a laptop [M]at your store [M]yesterday. | 안녕하세요, 어제 그 매장에서 노트북을 샀어요.
+- [L]Unfortunately, [V]there is [S]a problem [M]with it. | 안타깝게도 문제가 있어요. | n=There is a problem with ~ = ~에 문제가 있어요. 문제해결 롤플레이의 기본 문장이에요. | x=There is a problem with ~
+- [S]It [V]does not turn on [M]even after I charged it all night. | 밤새 충전했는데도 전원이 안 켜져요. | n=turn on = (전원이) 켜지다.
+- [V]Could [S]you [V]exchange [O]it [M]for a new one? | 새 제품으로 교환해 주실 수 있나요?
+- [L]If that is not possible, [S]I [V]would like to get [O]a full refund. | 그게 안 되면 전액 환불을 받고 싶어요. | x=I would like to ~
+- [L]Or [V]how about [O]sending someone to fix it at my home? | 아니면 집으로 수리 기사를 보내 주시는 건 어떨까요? | x=How about ~?
+- [V]Please let [O]me [C]know [O]what works best for you. | 어떤 게 가장 좋을지 알려 주세요.
+
+Q rp-shop-3 | 경험 | That's the end of the situation. Have you ever bought something that had a problem? Tell me what happened and how you dealt with it. | 상황극은 여기까지입니다. 문제가 있는 물건을 산 적이 있나요? 무슨 일이 있었고 어떻게 처리했는지 말해 주세요.
+- [M]A few months ago, [S]I [V]ordered [O]a pair of sneakers [M]online. | 몇 달 전에 온라인으로 운동화를 주문했어요. | x=A few ~ ago, ~
+- [M]When the box arrived, [S]I [V]found out [O]they sent the wrong size. | 상자가 도착했는데 사이즈가 잘못 왔더라고요. | n=find out = 알게 되다.
+- [S]I [V]contacted [O]customer service [M]right away. | 바로 고객센터에 연락했어요.
+- [S]They [V]apologized [L]and [V]sent [O]me [O]the right size [M]for free. | 사과하고 맞는 사이즈를 무료로 보내 줬어요.
+- [S]They [V]even gave [O]me [O]a discount coupon. | 할인 쿠폰까지 줬어요.
+- [L]To be honest, [S]I [V]was [C]upset [M]at first, [L]but [S]I [V]was [C]happy [M]in the end. | 솔직히 처음엔 속상했지만 결국엔 기분이 좋았어요. | x=To be honest, ~
+
+T ask-ava | 면접관에게 질문하기 | 롤플레이
+Q ask-ava-1 | 질문하기 | I live in the United States, and I like to go to the movies. Ask me three or four questions about the movies I like. | 저는 미국에 살고 영화 보는 걸 좋아해요. 제가 좋아하는 영화에 대해 질문 3~4개를 해 보세요.
+- [L]Oh, [S]you [V]like [O]movies, [M]too? | 아, 영화 좋아하시는군요? | n=끝을 올려 읽으면 평서문도 질문이 돼요. 대화하듯 자연스럽게 시작해요.
+- [S]I [V]would love to ask [O]you [O]a few questions. | 몇 가지 여쭤보고 싶어요.
+- [L]First of all, [O]what kind of movies [V]do [S]you [V]like? | 먼저, 어떤 영화를 좋아하세요? | x=First of all, ~
+- [M]How often [V]do [S]you [V]go [M]to the movies? | 영화관에 얼마나 자주 가세요? | n=How often ~? = 얼마나 자주 ~? 빈도를 묻는 기본 질문이에요.
+- [L]Also, [O]who [V]do [S]you [V]usually go [M]with? | 그리고 보통 누구랑 가세요?
+- [L]Lastly, [V]could [S]you [V]recommend [O]a good movie [M]for me? | 마지막으로 좋은 영화 하나 추천해 주실 수 있나요?
+- [V]Thank [O]you [M]for answering my questions. | 질문에 답해 주셔서 감사합니다.

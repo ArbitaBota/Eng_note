@@ -1,0 +1,242 @@
+# 오픽 서베이 10주제 (IH 목표) — node scripts/build-content.mjs 로 data/opic_survey_IH.json 생성
+@file opic_survey_IH.json
+@frame 자기소개 = 인사·이름·사는 곳 → 하는 일 → 성격 (I am the kind of person who ~) → 여가·취미 → 마무리 (Anyway, ~)
+@frame 묘사 = 한 줄 소개 (The ~ I usually go to is ~) → 위치·모습 → 특징 2~3개 → 제일 좋은 점 (What I like the most about ~ is ~) → 내 느낌·마무리
+@frame 루틴 = 얼마나 자주 → 순서대로 (First of all → After that → …) → 왜 좋은지 (~ helps me ~) → 마무리
+@frame 비교 = 과거 모습 (In the past / used to) → 지금 모습 (These days) → 가장 큰 차이 (The biggest difference is that ~) → 내 생각 (I think ~)
+@frame 경험 = 언제·누구와 (A few ~ ago) → 무슨 일이 있었나 → 어떻게 했나·느낌 → 결과 → 배운 점·마무리 (I will never forget ~ / Since then)
+
+T intro | 자기소개 | 자기소개
+Q intro-1 | 자기소개 | Let's start the interview now. Tell me a little bit about yourself. | 인터뷰를 시작하겠습니다. 자기소개를 해 주세요.
+- [L]Hi, [S]my name [V]is [C][NAME], [L]and [S]I [V]live [M]in [CITY]. | 안녕하세요, 제 이름은 [NAME]이고 [CITY]에 살아요. | n=이름과 사는 곳을 and로 이어서 한 문장으로 자연스럽게 시작해요.
+- [S]I [V]have been working [M]as an office worker [M]for about three years. | 저는 회사원으로 3년 정도 일하고 있어요. | n=have been -ing = 지금까지 계속 ~해 오고 있다. 경력이나 기간을 말할 때 좋아요.
+- [L]To be honest, [S]my job [V]is [C]pretty busy, [L]but [S]I [V]really enjoy [O]working with my team. | 솔직히 일이 꽤 바쁘지만, 팀이랑 일하는 게 정말 좋아요. | n=To be honest = 솔직히 말하면. 문장 앞에 붙이기만 해도 자연스러운 말투가 돼요. | x=To be honest, ~
+- [S]I [V]am [C]the kind of person who loves to stay active. | 저는 활동적으로 지내는 걸 좋아하는 사람이에요. | n=the kind of person who ~ = ~하는 타입의 사람. 성격을 소개할 때 그대로 써요. | x=I am the kind of person who ~
+- [M]In my free time, [S]I [V]usually go [M]for a walk [M]in the park [L]or [V]listen to [O]music by [SINGER]. | 여가 시간에는 보통 공원에서 산책하거나 [SINGER]의 음악을 들어요. | x=In my free time, I usually ~
+- [M]On weekends, [S]I [V]like to visit [O]a cozy cafe [M]near my house. | 주말에는 집 근처 아늑한 카페에 가는 걸 좋아해요.
+- [L]Anyway, [S]that [V]is [C]a little bit about me. | 아무튼, 저에 대해서는 이 정도예요. | n=답변을 깔끔하게 끝내는 마무리 문장이에요. Anyway로 시작하면 '이제 끝낸다'는 신호가 돼요. | x=Anyway, ~
+
+T home | 집 | 서베이
+Q home-1 | 묘사 | You indicated that you live in a house or an apartment. Describe your home. What does it look like? How many rooms does it have? | 집이나 아파트에 산다고 하셨는데요. 집을 묘사해 주세요. 어떻게 생겼고 방은 몇 개인가요?
+- [S]I [V]live [M]in an apartment [M]in [CITY] [M]with my family. | 저는 [CITY]에 있는 아파트에서 가족과 함께 살아요.
+- [S]My apartment [V]is [M]on the tenth floor, [L]so [S]the view [V]is [C]really nice. | 우리 아파트는 10층이라서 전망이 정말 좋아요.
+- [S]It [V]has [O]three bedrooms, two bathrooms, and a living room. | 방 3개, 화장실 2개, 거실 하나가 있어요. | n=It has ~ 로 집 구성을 한 번에 말할 수 있어요. 목록은 A, B, and C 순서로.
+- [S]What I like the most about my home [V]is [C]the living room. | 우리 집에서 제일 좋아하는 곳은 거실이에요. | n=What I like the most about ~ 이 통째로 주어예요. 묘사 문제의 핵심 문장이에요. | x=What I like the most about ~ is ~
+- [S]It [V]is [C]bright and spacious, [L]and [V]there is [S]a big sofa [M]in front of the TV. | 밝고 넓고, TV 앞에 큰 소파가 있어요. | n=there is 뒤에 오는 a big sofa가 진짜 주어예요.
+- [S]It [V]is [C]not that big, [L]but [S]it [V]is [C]the most comfortable place for me. | 그렇게 크진 않지만, 저한테는 제일 편한 곳이에요. | n=not that ~ = 그렇게 ~하진 않은. 단점을 말하고 but으로 장점을 붙이면 자연스러워요. | x=It is not that ~, but ~
+
+Q home-2 | 루틴 | What do you usually do at home? Tell me about your routine at home on a typical day. | 집에서 보통 무엇을 하나요? 평소 집에서의 일과를 말해 주세요.
+- [M]On weekdays, [S]I [V]usually get [M]home [M]around seven. | 평일에는 보통 7시쯤 집에 와요. | n=get home = 집에 도착하다. home 앞에 to를 쓰지 않아요.
+- [L]First of all, [S]I [V]take [O]a quick shower [L]and [V]change [M]into comfortable clothes. | 먼저 빠르게 샤워하고 편한 옷으로 갈아입어요. | n=루틴 문제는 First of all → After that 순서로 말하면 구조가 잡혀요. | x=First of all, ~
+- [L]After that, [S]I [V]cook [O]a simple dinner [L]and [V]eat [M]with my family. | 그다음에 간단히 저녁을 만들어서 가족과 함께 먹어요. | x=After that, ~
+- [M]After dinner, [S]I [V]watch [O]a show [M]on Netflix [L]or [V]read [O]a book [M]on the sofa. | 저녁 먹고 나서는 넷플릭스로 프로그램을 보거나 소파에서 책을 읽어요.
+- [M]Before going to bed, [S]I [V]spend [O]about twenty minutes [M]studying English. | 자기 전에는 20분 정도 영어 공부를 해요. | n=spend + 시간 + -ing = ~하는 데 시간을 쓰다.
+- [S]This routine [V]helps [O]me [C]relax and get ready for the next day. | 이 루틴 덕분에 쉬면서 다음 날을 준비할 수 있어요. | n=help + 사람 + 동사원형 = 사람이 ~하도록 도와주다. | x=~ helps me ~
+
+Q home-3 | 비교 | Compare the home you lived in when you were a child to the home you live in now. What are the differences? | 어렸을 때 살던 집과 지금 사는 집을 비교해 주세요. 어떤 차이가 있나요?
+- [M]When I was a child, [S]I [V]lived [M]in a small house [M]in the countryside. | 어렸을 때 저는 시골의 작은 집에 살았어요.
+- [S]It [V]had [O]a small yard, [L]so [S]I [V]used to play [M]outside [M]with my dog. | 작은 마당이 있어서 강아지랑 밖에서 놀곤 했어요. | n=used to = (예전에) ~하곤 했다. 비교 문제에서 과거를 말할 때 꼭 써요. | x=I used to ~
+- [M]These days, [S]I [V]live [M]in an apartment [M]in the city. | 요즘은 도시의 아파트에 살아요. | n=비교 문제에서 과거 → 현재로 넘어가는 신호예요. | x=These days, ~
+- [S]The biggest difference [V]is [C]that my apartment is much more convenient. | 가장 큰 차이는 지금 아파트가 훨씬 더 편리하다는 거예요. | n=차이를 한 문장으로 정리하는 비교 문제의 핵심 문장이에요. that 뒤에 문장을 통째로 넣어요. | x=The biggest difference is that ~
+- [V]There are [S]lots of stores and restaurants [M]nearby, [L]but [S]I [V]sometimes miss [O]the quiet life [M]in my old house. | 근처에 가게와 식당이 많지만, 가끔은 예전 집의 조용한 생활이 그리워요. | n=miss = 그리워하다.
+- [L]Anyway, [S]both homes [V]are [C]special [M]to me [M]in different ways. | 아무튼 두 집 모두 저에게는 각자 다른 의미로 특별해요. | x=Anyway, ~
+
+T movie | 영화 보기 | 서베이
+Q movie-1 | 묘사 | You indicated that you like to watch movies. What kind of movies do you like? Who is your favorite actor, and why? | 영화 보는 걸 좋아한다고 하셨는데요. 어떤 영화를 좋아하나요? 좋아하는 배우는 누구고 왜 좋아하나요?
+- [L]When it comes to movies, [S]I [V]really like [O]action movies. | 영화라면 저는 액션 영화를 정말 좋아해요. | n=When it comes to ~ = ~에 관해서라면. 질문의 주제를 받아서 첫 문장을 열 때 좋아요. | x=When it comes to ~, ~
+- [S]They [V]are [C]exciting, [L]and [S]they [V]help [O]me [C]forget about stress. | 신나고 스트레스를 잊게 해 줘요. | x=~ helps me ~
+- [S]My favorite actor [V]is [C]Ma Dong-seok. | 제가 제일 좋아하는 배우는 마동석이에요.
+- [S]He [V]is [C]famous [M]for his strong body and funny lines. | 그는 탄탄한 몸과 웃긴 대사로 유명해요. | n=be famous for ~ = ~로 유명하다.
+- [S]What I like the most about him [V]is [C]that he looks tough but is actually very kind. | 그 배우의 제일 좋은 점은 거칠어 보이지만 실제로는 아주 착하다는 거예요. | x=What I like the most about ~ is ~
+- [L]That is why [S]I [V]never miss [O]his new movies. | 그래서 그의 새 영화는 절대 놓치지 않아요. | n=That is why ~ = 그래서 ~해요. 이유를 말한 뒤 결론을 붙일 때 써요. | x=That is why ~
+
+Q movie-2 | 루틴 | What do you usually do before and after watching a movie? | 영화를 보기 전과 후에 보통 무엇을 하나요?
+- [S]I [V]usually go [M]to the movies [M]once or twice a month. | 보통 한 달에 한두 번 영화관에 가요. | n=go to the movies = 영화 보러 가다. 빈도는 once or twice a month처럼 말해요. | x=I usually ~ once or twice a month
+- [L]First of all, [S]I [V]check [O]the reviews [M]online [L]and [V]book [O]tickets [M]on an app. | 먼저 온라인으로 리뷰를 확인하고 앱으로 표를 예매해요. | x=First of all, ~
+- [M]Before the movie starts, [S]I [V]buy [O]popcorn and a large Coke. | 영화가 시작하기 전에 팝콘과 콜라 큰 걸 사요.
+- [M]During the movie, [S]I [V]turn off [O]my phone [L]so that [S]I [V]can focus. | 영화 보는 동안에는 집중하려고 휴대폰을 꺼요. | n=so that + 주어 + can = ~할 수 있도록.
+- [L]After that, [S]my friends and I [V]talk about [O]the movie [M]over dinner. | 그다음엔 친구들이랑 저녁 먹으면서 영화 얘기를 해요. | n=over dinner = 저녁을 먹으면서. | x=After that, ~
+- [S]It [V]is [C]my favorite way to spend a weekend. | 제가 제일 좋아하는 주말 보내는 방법이에요.
+
+Q movie-3 | 경험 | Tell me about a memorable movie you saw. What was the movie about, and why was it so memorable? | 기억에 남는 영화를 본 경험을 말해 주세요. 무슨 내용이었고, 왜 기억에 남나요?
+- [M]A few years ago, [S]I [V]watched [O]a movie called Parasite [M]with my friend. | 몇 년 전에 친구랑 기생충이라는 영화를 봤어요. | n=경험 문제는 '언제'로 시작하면 이야기가 바로 시작돼요. | x=A few ~ ago, ~
+- [S]It [V]is [C]about a poor family and a rich family. | 가난한 가족과 부자 가족에 관한 이야기예요. | n=영화 내용은 It is about ~ 로 간단히 소개해요.
+- [M]At first, [S]it [V]was [C]funny, [L]but [M]later [S]it [V]became [C]really shocking. | 처음엔 웃겼는데, 나중엔 정말 충격적이었어요.
+- [M]Before I knew it, [S]the movie [V]was [C]over. | 정신 차려 보니 영화가 끝나 있었어요. | n=Before I knew it = 어느새, 정신 차려 보니. 시간이 빨리 갔다는 걸 말할 때 좋아요. | x=Before I knew it, ~
+- [M]After the movie, [S]we [V]talked about [O]it [M]for hours. | 영화가 끝나고 몇 시간 동안 그 얘기를 했어요.
+- [S]It [V]was [C]one of the best movies I have ever seen. | 제가 본 영화 중 최고였어요. | n=one of the best + 복수명사 + I have ever p.p. = 지금까지 ~한 것 중 최고. 경험 문제 마무리에 딱이에요. | x=It was one of the best ~ I have ever ~
+
+T park | 공원 가기 | 서베이
+Q park-1 | 묘사 | You indicated that you go to the park. Describe the park you usually go to. Where is it, and what does it look like? | 공원에 간다고 하셨는데요. 자주 가는 공원을 묘사해 주세요. 어디에 있고 어떻게 생겼나요?
+- [S]The park I usually go to [V]is [C]Olympic Park. | 제가 자주 가는 공원은 올림픽공원이에요. | n=주어가 길어도 괜찮아요. 'The 장소 I usually go to'는 묘사 문제 첫 문장으로 딱이에요. | x=The ~ I usually go to is ~
+- [S]It [V]is [C]about ten minutes away [M]from my house [M]by bike. | 집에서 자전거로 10분 정도 걸려요. | n=~ minutes away from ~ = ~에서 ~분 거리.
+- [S]The park [V]is [C]really huge, [L]and [V]there is [S]a beautiful lake [M]in the middle. | 공원이 정말 크고, 가운데 예쁜 호수가 있어요.
+- [V]There are [S]also lots of trees, benches, and walking trails. | 나무, 벤치, 산책로도 많아요.
+- [M]In the spring, [S]the whole park [V]is covered [M]with flowers. | 봄에는 공원 전체가 꽃으로 덮여요. | n=be covered with ~ = ~로 덮여 있다.
+- [S]What I like the most about the park [V]is [C]that it is always clean and peaceful. | 그 공원에서 제일 좋은 점은 항상 깨끗하고 평화롭다는 거예요. | x=What I like the most about ~ is ~
+
+Q park-2 | 루틴 | What do you usually do when you go to the park? Who do you go with? | 공원에 가면 보통 무엇을 하나요? 누구와 가나요?
+- [S]I [V]usually go [M]to the park [M]on Sunday mornings [M]with my best friend. | 보통 일요일 아침에 제일 친한 친구랑 공원에 가요.
+- [L]First of all, [S]we [V]walk [M]around the lake [M]for about thirty minutes. | 먼저 호수 주변을 30분 정도 걸어요. | x=First of all, ~
+- [L]After that, [S]we [V]sit [M]on a bench [L]and [V]have [O]some coffee. | 그다음 벤치에 앉아서 커피를 마셔요. | x=After that, ~
+- [M]Sometimes, [S]we [V]bring [O]a mat [L]and [V]have [O]a picnic [M]under the trees. | 가끔은 돗자리를 가져가서 나무 아래서 피크닉을 해요.
+- [S]Going to the park [V]helps [O]me [C]clear my mind. | 공원에 가면 머리가 맑아져요. | n=동명사(-ing)도 주어가 될 수 있어요. 'Going to the park'가 통째로 주어예요. | x=~ helps me ~
+- [L]That is why [S]I [V]try to go [M]there [M]every weekend. | 그래서 주말마다 가려고 해요. | x=That is why ~
+
+Q park-3 | 경험 | Tell me about a memorable experience you had at a park. What happened? | 공원에서 있었던 기억에 남는 경험을 말해 주세요. 무슨 일이 있었나요?
+- [M]Last spring, [S]I [V]went [M]to the park [M]with my friends [M]for a picnic. | 작년 봄에 친구들이랑 공원에 피크닉을 갔어요.
+- [S]The weather [V]was [C]perfect, [L]and [S]the cherry blossoms [V]were [C]in full bloom. | 날씨가 완벽했고 벚꽃이 활짝 피어 있었어요. | n=in full bloom = 꽃이 활짝 핀.
+- [L]But [M]suddenly, [S]it [V]started to rain [M]really hard. | 그런데 갑자기 비가 엄청 쏟아지기 시작했어요. | n=경험 문제에서 Suddenly로 사건이 시작돼요.
+- [S]We [V]had to run [M]to a convenience store [M]with our food and mats. | 음식이랑 돗자리를 들고 편의점으로 뛰어가야 했어요.
+- [S]We [V]were [C]completely wet, [L]but [S]we [V]could not stop [O]laughing. | 완전히 젖었는데도 웃음이 멈추질 않았어요.
+- [S]I [V]will never forget [O]that day. | 그날을 절대 못 잊을 거예요. | n=경험 문제를 감정으로 마무리하는 문장이에요. | x=I will never forget ~
+
+T cafe | 카페 가기 | 서베이
+Q cafe-1 | 묘사 | You indicated that you go to cafes. Describe your favorite cafe. What does it look like, and why do you like it? | 카페에 간다고 하셨는데요. 좋아하는 카페를 묘사해 주세요. 어떻게 생겼고 왜 좋아하나요?
+- [S]The cafe I usually go to [V]is [C]a small place [M]near my office. | 제가 자주 가는 카페는 회사 근처의 작은 곳이에요. | x=The ~ I usually go to is ~
+- [S]It [V]has [O]big windows, [L]so [S]it [V]is [C]always bright and warm. | 창문이 커서 항상 밝고 따뜻해요.
+- [V]There are [S]wooden tables and lots of plants [M]inside. | 안에는 나무 테이블과 식물이 많아요.
+- [S]It [V]is [C]not that big, [L]but [S]it [V]feels [C]very cozy. | 그렇게 크진 않지만 아주 아늑한 느낌이에요. | x=It is not that ~, but ~
+- [S]What I like the most about this cafe [V]is [C]their vanilla latte. | 이 카페에서 제일 좋아하는 건 바닐라 라떼예요. | x=What I like the most about ~ is ~
+- [S]It [V]is [C]the perfect place to relax [M]after work. | 퇴근 후에 쉬기에 딱 좋은 곳이에요. | n=the perfect place to ~ = ~하기에 완벽한 곳.
+
+Q cafe-2 | 루틴 | What do you usually do at a cafe? How often do you go, and who do you go with? | 카페에서 보통 무엇을 하나요? 얼마나 자주, 누구와 가나요?
+- [S]I [V]go [M]to a cafe [M]about three times a week. | 일주일에 세 번 정도 카페에 가요.
+- [M]On weekdays, [S]I [V]usually go [M]alone [M]during my lunch break. | 평일에는 보통 점심시간에 혼자 가요.
+- [S]I [V]order [O]an iced Americano [L]and [V]read [O]a book [M]for a while. | 아이스 아메리카노를 시키고 잠깐 책을 읽어요.
+- [M]On weekends, [S]I [V]meet [O]my friends [M]at a cafe [L]and [V]catch up. | 주말에는 카페에서 친구들을 만나서 밀린 얘기를 해요. | n=catch up = (오랜만에) 밀린 얘기를 나누다.
+- [M]Sometimes, [S]I [V]bring [O]my laptop [L]and [V]study [O]English [M]there. | 가끔은 노트북을 가져가서 거기서 영어 공부를 해요.
+- [L]To be honest, [S]I [V]can focus [M]better [M]at a cafe [M]than at home. | 솔직히 집보다 카페에서 더 집중이 잘 돼요. | x=To be honest, ~
+
+Q cafe-3 | 비교 | How have cafes changed over the years? Compare cafes in the past with cafes today. | 카페는 몇 년 사이에 어떻게 바뀌었나요? 예전 카페와 요즘 카페를 비교해 주세요.
+- [M]In the past, [S]people [V]used to go [M]to cafes [M]just to drink coffee. | 예전에는 사람들이 그냥 커피 마시러 카페에 가곤 했어요. | x=In the past, people used to ~
+- [S]Most cafes [V]were [C]small, [L]and [S]the menu [V]was [C]pretty simple. | 대부분 카페가 작았고 메뉴도 꽤 단순했어요.
+- [M]These days, [S]cafes [V]are [C]much bigger and more stylish. | 요즘 카페는 훨씬 크고 세련됐어요. | n=much + 비교급 = 훨씬 더 ~한. | x=These days, ~
+- [S]People [V]go [M]to cafes [M]to study, work, or take pictures. | 사람들은 공부하거나 일하거나 사진 찍으러 카페에 가요.
+- [S]The biggest difference [V]is [C]that you can order with a kiosk or an app. | 가장 큰 차이는 키오스크나 앱으로 주문할 수 있다는 거예요. | x=The biggest difference is that ~
+- [S]I [V]think [O]cafes have become a part of our daily lives. | 카페가 우리 일상의 일부가 된 것 같아요. | n=I think 뒤에 문장을 통째로 붙여서 내 생각으로 마무리해요. | x=I think ~
+
+T shopping | 쇼핑하기 | 서베이
+Q shop-1 | 묘사 | You indicated that you like shopping. Describe a store or shopping mall you often go to. | 쇼핑을 좋아한다고 하셨는데요. 자주 가는 가게나 쇼핑몰을 묘사해 주세요.
+- [S]The shopping mall I usually go to [V]is [C]a big mall [M]in my neighborhood. | 제가 자주 가는 쇼핑몰은 동네에 있는 큰 쇼핑몰이에요. | x=The ~ I usually go to is ~
+- [S]It [V]is [C]so big [L]that [S]I [V]can spend [O]a whole day [M]there. | 너무 커서 거기서 하루 종일 있을 수 있어요. | n=so ~ that … = 너무 ~해서 …하다.
+- [V]There are [S]clothing stores, restaurants, and even a movie theater. | 옷 가게, 식당, 그리고 영화관까지 있어요.
+- [S]The second floor [V]has [O]lots of sports brands, [L]so [S]I [V]often go [M]there. | 2층에 스포츠 브랜드가 많아서 자주 가요.
+- [S]What I like the most about the mall [V]is [C]that it is very convenient. | 그 쇼핑몰에서 제일 좋은 점은 아주 편리하다는 거예요. | x=What I like the most about ~ is ~
+- [S]I [V]can shop, eat, and relax [M]in one place. | 한 곳에서 쇼핑하고, 먹고, 쉴 수 있어요.
+
+Q shop-2 | 루틴 | Tell me about your shopping habits. When do you usually go shopping, and what do you buy? | 쇼핑 습관에 대해 말해 주세요. 보통 언제 쇼핑을 하고 무엇을 사나요?
+- [S]I [V]usually go [M]shopping [M]once or twice a month. | 보통 한 달에 한두 번 쇼핑을 가요. | x=I usually ~ once or twice a month
+- [S]I [V]mostly buy [O]clothes, shoes, and some things for my home. | 주로 옷, 신발, 집에 필요한 물건을 사요.
+- [M]Before I go, [S]I [V]make [O]a shopping list [L]so that [S]I [V]do not spend [O]too much money. | 가기 전에 돈을 너무 많이 쓰지 않으려고 쇼핑 목록을 만들어요.
+- [M]These days, [S]I [V]also shop [M]online [M]a lot. | 요즘은 온라인으로도 많이 사요. | x=These days, ~
+- [S]It [V]is [C]cheaper and faster, [L]but [S]I [V]still like to try on [O]clothes [M]in person. | 더 싸고 빠르지만, 그래도 옷은 직접 입어 보는 게 좋아요. | n=try on = 입어 보다 / in person = 직접.
+- [L]That is why [S]I [V]go [M]to the mall [M]when I need new clothes. | 그래서 새 옷이 필요할 때는 쇼핑몰에 가요. | x=That is why ~
+
+Q shop-3 | 경험 | Tell me about a memorable shopping experience. What did you buy, and why was it memorable? | 기억에 남는 쇼핑 경험을 말해 주세요. 무엇을 샀고, 왜 기억에 남나요?
+- [M]A few months ago, [S]I [V]went [M]to the mall [M]to buy a birthday present for my mom. | 몇 달 전에 엄마 생신 선물을 사러 쇼핑몰에 갔어요. | x=A few ~ ago, ~
+- [S]I [V]looked around [M]for hours, [L]but [S]I [V]could not find [O]anything nice. | 몇 시간 동안 둘러봤는데 마음에 드는 걸 못 찾았어요.
+- [M]Then, [S]a staff member [V]recommended [O]a warm scarf. | 그때 직원이 따뜻한 스카프를 추천해 줬어요.
+- [S]It [V]was [C]a little expensive, [L]but [S]I [V]decided to buy [O]it. | 조금 비쌌지만 사기로 했어요.
+- [S]My mom [V]loved [O]it [L]and [V]wears [O]it [M]every winter. | 엄마가 정말 좋아하셨고 겨울마다 하고 다니세요.
+- [S]It [V]was [C]one of the best things I have ever bought. | 제가 산 것 중에 최고였어요. | x=It was one of the best ~ I have ever ~
+
+T music | 음악 감상하기 | 서베이
+Q music-1 | 묘사 | You indicated that you enjoy listening to music. What kind of music do you like? Who are your favorite singers? | 음악 듣는 걸 좋아한다고 하셨는데요. 어떤 음악을 좋아하나요? 좋아하는 가수는 누구인가요?
+- [L]When it comes to music, [S]I [V]like [O]all kinds of genres. | 음악이라면 저는 모든 장르를 좋아해요. | x=When it comes to ~, ~
+- [L]But [S]I [V]especially love [O]K-pop and ballads. | 하지만 특히 케이팝과 발라드를 좋아해요.
+- [S]My favorite singer [V]is [C][SINGER]. | 제가 제일 좋아하는 가수는 [SINGER]예요.
+- [S]Their songs [V]are [C]beautiful, [L]and [S]the lyrics [V]are [C]really touching. | 노래가 아름답고 가사가 정말 감동적이에요. | n=touching = 감동적인.
+- [S]What I like the most about their music [V]is [C]that it always makes me feel better. | 그 음악에서 제일 좋은 점은 항상 기분을 좋게 해 준다는 거예요. | n=make + 사람 + 동사원형 = 사람을 ~하게 만들다. | x=What I like the most about ~ is ~
+- [L]That is why [S]I [V]listen to [O]their songs [M]almost every day. | 그래서 거의 매일 그 노래를 들어요. | x=That is why ~
+
+Q music-2 | 루틴 | When and where do you usually listen to music? How do you listen to it? | 보통 언제 어디서 음악을 듣나요? 어떻게 듣나요?
+- [S]I [V]usually listen to [O]music [M]on my way to work. | 보통 출근길에 음악을 들어요. | n=on my way to ~ = ~에 가는 길에.
+- [S]I [V]use [O]a music app [M]on my phone [L]and [V]wear [O]wireless earphones. | 휴대폰 음악 앱을 쓰고 무선 이어폰을 껴요.
+- [S]Music [V]helps [O]me [C]wake up and start the day. | 음악 덕분에 잠이 깨고 하루를 시작할 수 있어요. | x=~ helps me ~
+- [M]When I work out, [S]I [V]listen to [O]fast and exciting songs. | 운동할 때는 빠르고 신나는 노래를 들어요.
+- [M]At night, [S]I [V]prefer [O]calm music [L]because [S]it [V]helps [O]me [C]fall asleep. | 밤에는 잠드는 데 도움이 돼서 잔잔한 음악이 좋아요.
+- [L]Anyway, [S]music [V]is [C]a big part of my life. | 아무튼 음악은 제 삶의 큰 부분이에요. | x=Anyway, ~
+
+Q music-3 | 경험 | Tell me about a memorable concert or live performance you went to. | 가 봤던 기억에 남는 콘서트나 공연에 대해 말해 주세요.
+- [M]Last year, [S]I [V]went to [O][SINGER]'s concert [M]in Seoul. | 작년에 서울에서 열린 [SINGER]의 콘서트에 갔어요.
+- [S]It [V]was [C]really hard to get tickets, [L]but [S]I [V]was [C]lucky. | 표 구하기가 정말 힘들었는데 운이 좋았어요.
+- [M]When the concert started, [S]everyone [V]stood up [L]and [V]sang along. | 콘서트가 시작되자 모두 일어나서 따라 불렀어요. | n=sing along = 따라 부르다.
+- [S]I [V]was [C]so excited [L]that [S]I [V]almost cried. | 너무 신나서 거의 울 뻔했어요.
+- [M]Before I knew it, [S]three hours [V]had passed. | 어느새 세 시간이 지나 있었어요. | x=Before I knew it, ~
+- [S]It [V]was [C]one of the best experiences I have ever had. | 제 인생 최고의 경험 중 하나였어요. | x=It was one of the best ~ I have ever ~
+
+T walk | 걷기·조깅 | 서베이
+Q walk-1 | 묘사 | You indicated that you go walking or jogging. Where do you usually go? Describe the place. | 걷기나 조깅을 한다고 하셨는데요. 보통 어디로 가나요? 그 장소를 묘사해 주세요.
+- [S]The place I usually go to [V]is [C]the trail [M]along the Han River. | 제가 자주 가는 곳은 한강 산책로예요. | x=The ~ I usually go to is ~
+- [S]It [V]is [C]just five minutes away [M]from my apartment. | 우리 아파트에서 5분밖에 안 걸려요.
+- [S]The trail [V]is [C]wide and flat, [L]so [S]it [V]is [C]perfect for jogging. | 산책로가 넓고 평평해서 조깅하기에 딱 좋아요.
+- [V]There are [S]trees and flowers [M]on both sides of the path. | 길 양쪽에 나무와 꽃이 있어요.
+- [M]At night, [S]the bridges [V]light up, [L]and [S]the view [V]is [C]amazing. | 밤에는 다리에 불이 켜져서 경치가 끝내줘요.
+- [S]What I like the most about this place [V]is [C]the fresh air. | 이곳에서 제일 좋은 건 상쾌한 공기예요. | x=What I like the most about ~ is ~
+
+Q walk-2 | 루틴 | Tell me about your walking or jogging routine. When do you go, and what do you do before and after? | 걷기나 조깅 루틴을 말해 주세요. 언제 하고, 전후로 무엇을 하나요?
+- [S]I [V]usually go jogging [M]three times a week [M]after work. | 보통 퇴근 후에 일주일에 세 번 조깅을 해요.
+- [L]First of all, [S]I [V]stretch [M]for about five minutes [L]so that [S]I [V]do not get hurt. | 먼저 다치지 않도록 5분 정도 스트레칭을 해요. | x=First of all, ~
+- [L]After that, [S]I [V]put on [O]my earphones [L]and [V]start [O]jogging [M]slowly. | 그다음 이어폰을 끼고 천천히 뛰기 시작해요. | x=After that, ~
+- [S]I [V]usually run [M]for about forty minutes. | 보통 40분 정도 달려요.
+- [M]When I get home, [S]I [V]take [O]a shower [L]and [V]drink [O]a lot of water. | 집에 오면 샤워하고 물을 많이 마셔요.
+- [S]Jogging [V]helps [O]me [C]stay healthy and sleep well. | 조깅 덕분에 건강을 유지하고 잠도 잘 자요. | x=~ helps me ~
+
+Q walk-3 | 경험 | Tell me about a memorable experience you had while walking or jogging. | 걷거나 조깅하다가 있었던 기억에 남는 경험을 말해 주세요.
+- [M]One night last summer, [S]I [V]was jogging [M]along the river. | 작년 여름 어느 날 밤에 강을 따라 조깅을 하고 있었어요.
+- [M]Suddenly, [S]I [V]saw [O]a little boy [C]crying alone. | 갑자기 어린 남자아이가 혼자 울고 있는 걸 봤어요. | n=see + 사람 + -ing = 사람이 ~하고 있는 걸 보다.
+- [S]He [V]had lost [O]his parents [M]in the crowd. | 사람들 사이에서 부모님을 잃어버렸던 거예요. | n=had lost = 과거보다 더 이전에 일어난 일 (과거완료).
+- [S]I [V]stayed [M]with him [L]and [V]called [O]the police [M]right away. | 저는 아이 곁에 있으면서 바로 경찰에 전화했어요.
+- [M]About twenty minutes later, [S]his parents [V]found [O]us [L]and [V]thanked [O]me [M]many times. | 20분쯤 뒤에 부모님이 저희를 찾았고 저한테 몇 번이나 고맙다고 했어요.
+- [S]I [V]will never forget [O]how happy the boy looked. | 아이가 얼마나 기뻐 보였는지 절대 못 잊을 거예요. | x=I will never forget ~
+
+T homevac | 집에서 보내는 휴가 | 서베이
+Q homevac-1 | 루틴 | You indicated that you spend your vacations at home. What do you usually do when you stay home on vacation? | 휴가를 집에서 보낸다고 하셨는데요. 휴가 때 집에 있으면 보통 무엇을 하나요?
+- [M]When I have a vacation, [S]I [V]usually stay [M]at home [L]and [V]take [O]a good rest. | 휴가가 생기면 보통 집에 있으면서 푹 쉬어요.
+- [M]In the morning, [S]I [V]sleep in [L]and [V]have [O]a late breakfast. | 아침에는 늦잠 자고 늦은 아침을 먹어요. | n=sleep in = (일부러) 늦잠 자다.
+- [L]After that, [S]I [V]watch [O]movies or dramas [M]that I could not watch before. | 그다음엔 전에 못 봤던 영화나 드라마를 봐요. | x=After that, ~
+- [M]Sometimes, [S]I [V]clean [O]my room [L]or [V]try [O]new recipes. | 가끔 방 청소를 하거나 새로운 요리를 해 봐요.
+- [L]To be honest, [S]staying home [V]is [C]cheaper and more relaxing [M]than traveling. | 솔직히 집에 있는 게 여행보다 돈도 덜 들고 더 편해요. | x=To be honest, ~
+- [S]It [V]helps [O]me [C]recharge [M]for work. | 다시 일할 힘을 충전하게 해 줘요. | n=recharge = (에너지를) 재충전하다. | x=~ helps me ~
+
+Q homevac-2 | 묘사 | Who do you like to spend time with when you are on vacation at home? Tell me about those people. | 집에서 휴가를 보낼 때 누구와 시간을 보내는 걸 좋아하나요? 그 사람들에 대해 말해 주세요.
+- [M]During my vacation, [S]I [V]like to spend [O]time [M]with my family. | 휴가 동안엔 가족과 시간을 보내는 걸 좋아해요.
+- [S]My parents [V]are [C]very busy, [L]so [S]we [V]do not have [O]much time together [M]on weekdays. | 부모님이 많이 바쁘셔서 평일엔 같이 있을 시간이 별로 없어요.
+- [M]On vacation, [S]we [V]cook [O]dinner [M]together [L]and [V]talk [M]for hours. | 휴가 때는 같이 저녁을 만들고 몇 시간씩 얘기해요.
+- [S]I [V]also invite [O]my close friends [M]over [M]for a movie night. | 친한 친구들을 집에 불러서 영화의 밤을 하기도 해요. | n=invite ~ over = ~를 집으로 초대하다.
+- [S]We [V]order [O]pizza and chicken [L]and [V]play [O]board games. | 피자랑 치킨을 시켜 먹고 보드게임을 해요.
+- [S]Spending time with them [V]is [C]the best part of my vacation. | 그 사람들과 보내는 시간이 휴가의 가장 좋은 부분이에요.
+
+Q homevac-3 | 경험 | Tell me about a memorable vacation you spent at home. What did you do? | 집에서 보낸 기억에 남는 휴가에 대해 말해 주세요. 무엇을 했나요?
+- [M]Last Chuseok, [S]I [V]had [O]a five-day vacation. | 지난 추석에 5일 동안 쉬었어요.
+- [S]I [V]planned to travel, [L]but [S]all the flights [V]were [C]fully booked. | 여행을 계획했는데 비행기가 전부 매진이었어요. | n=fully booked = 예약이 꽉 찬.
+- [L]So [S]I [V]decided to stay [M]home [L]and [V]redecorate [O]my room. | 그래서 집에 있으면서 방을 새로 꾸미기로 했어요.
+- [S]I [V]moved [O]the furniture [L]and [V]put up [O]some new posters. | 가구를 옮기고 새 포스터를 붙였어요.
+- [S]It [V]took [O]two whole days, [L]but [S]my room [V]looked [C]completely different. | 꼬박 이틀 걸렸지만 방이 완전히 달라 보였어요.
+- [S]It [V]was [C]one of the best vacations I have ever had. | 제가 보낸 휴가 중 최고였어요. | x=It was one of the best ~ I have ever ~
+
+T domtravel | 국내여행 | 서베이
+Q domtravel-1 | 묘사 | You indicated that you like to travel in your country. Tell me about a place in Korea that you like to visit. | 국내 여행을 좋아한다고 하셨는데요. 한국에서 즐겨 가는 곳에 대해 말해 주세요.
+- [L]When it comes to traveling in Korea, [S]my favorite place [V]is [C]Jeju Island. | 국내 여행이라면 제가 제일 좋아하는 곳은 제주도예요. | x=When it comes to ~, ~
+- [S]It [V]is [C]about an hour away [M]from [CITY] [M]by plane. | [CITY]에서 비행기로 한 시간 정도 거리예요.
+- [S]The island [V]is [C]famous [M]for its beautiful beaches and Hallasan Mountain. | 아름다운 해변과 한라산으로 유명해요.
+- [V]There are [S]also lots of nice cafes [M]with an ocean view. | 바다가 보이는 예쁜 카페도 많아요.
+- [S]What I like the most about Jeju [V]is [C]driving along the coast. | 제주에서 제일 좋은 건 해안도로를 따라 드라이브하는 거예요. | x=What I like the most about ~ is ~
+- [L]That is why [S]I [V]try to visit [O]Jeju [M]at least once a year. | 그래서 적어도 1년에 한 번은 제주에 가려고 해요. | x=That is why ~
+
+Q domtravel-2 | 루틴 | What do you usually do to prepare for a trip? | 여행을 준비할 때 보통 무엇을 하나요?
+- [L]First of all, [S]I [V]decide [O]where to go [M]with my friends. | 먼저 친구들이랑 어디 갈지 정해요. | x=First of all, ~
+- [L]After that, [S]we [V]book [O]a hotel and train tickets [M]online. | 그다음 온라인으로 호텔과 기차표를 예약해요. | x=After that, ~
+- [S]I [V]usually search for [O]famous restaurants [M]on social media. | 보통 SNS로 유명한 맛집을 찾아봐요.
+- [M]The night before the trip, [S]I [V]pack [O]my bag. | 여행 전날 밤에 짐을 싸요. | n=pack = (짐을) 싸다.
+- [S]I [V]always bring [O]comfortable shoes, a charger, and some snacks. | 편한 신발, 충전기, 간식은 항상 챙겨요.
+- [S]Preparing for a trip [V]is [C]almost as fun [M]as the trip itself. | 여행 준비하는 게 여행만큼이나 재미있어요. | n=as ~ as … = …만큼 ~한.
+
+Q domtravel-3 | 경험 | Tell me about a memorable trip you took in Korea. Where did you go, and what happened? | 국내에서 다녀온 기억에 남는 여행을 말해 주세요. 어디에 갔고 무슨 일이 있었나요?
+- [M]A few years ago, [S]I [V]went [M]to Gangneung [M]with my college friends. | 몇 년 전에 대학 친구들이랑 강릉에 갔어요. | x=A few ~ ago, ~
+- [S]We [V]wanted to see [O]the sunrise [M]at the beach. | 해변에서 일출을 보고 싶었어요.
+- [L]So [S]we [V]woke up [M]at four in the morning, [L]but [S]it [V]was [C]really cloudy. | 그래서 새벽 4시에 일어났는데 날이 엄청 흐렸어요.
+- [S]We [V]were [C]so disappointed [L]and [V]went [M]to a cafe [M]nearby. | 너무 실망해서 근처 카페에 갔어요.
+- [L]But [M]a few minutes later, [S]the sun [V]came out [M]through the clouds. | 그런데 몇 분 뒤에 구름 사이로 해가 나왔어요.
+- [S]I [V]will never forget [O]that beautiful view. | 그 아름다운 풍경은 절대 못 잊을 거예요. | x=I will never forget ~

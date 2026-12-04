@@ -1,0 +1,103 @@
+/**
+ * content-src/*.txt (원고) → data/*.json 생성 + 검증
+ *   node scripts/build-content.mjs
+ *
+ * 원고 형식
+ *   @file 파일이름.json
+ *   @frame 유형 = 답변 뼈대
+ *   T 주제id | 주제이름 | 분류(자기소개|서베이|돌발|롤플레이)
+ *   Q 질문id | 유형 | 영어 질문 | 한국어 해석
+ *   - [S]덩어리 [V]덩어리 ... | 해석 | n=포인트 설명 | x=만능 표현
+ *   # 주석
+ * 영어 문장(en)은 덩어리를 공백으로 이어서 만든다.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const SRC = path.join(ROOT, 'content-src');
+const OUT = path.join(ROOT, 'data');
+const ROLES = { S: '주어', V: '동사', O: '목적어', C: '보어', M: '수식어', L: '연결어' };
+const TYPES = ['자기소개', '묘사', '루틴', '비교', '경험', '질문하기', '문제해결'];
+const CATS = ['자기소개', '서베이', '돌발', '롤플레이'];
+
+const errors = [];
+const docs = [];
+const ids = new Set();
+let stats = { files: 0, topics: 0, questions: 0, sentences: 0 };
+const xs = new Map();
+
+for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.txt')).sort()) {
+  const lines = fs.readFileSync(path.join(SRC, f), 'utf8').split('\n');
+  let doc, topic, question;
+  lines.forEach((raw, i) => {
+    const line = raw.trim();
+    const at = `${f}:${i + 1}`;
+    if (!line || line.startsWith('#')) return;
+    if (line.startsWith('@file ')) {
+      doc = { file: line.slice(6).trim(), json: { roles: ROLES, frames: {}, topics: [] } };
+      docs.push(doc);
+    } else if (line.startsWith('@frame ')) {
+      const [k, v] = line.slice(7).split('=').map((s) => s.trim());
+      doc.json.frames[k] = v;
+    } else if (line.startsWith('T ')) {
+      const [id, name, category] = line.slice(2).split(' | ').map((s) => s.trim());
+      if (!CATS.includes(category)) errors.push(`${at} 분류 오류: ${category}`);
+      topic = { id, name, category, questions: [] };
+      doc.json.topics.push(topic);
+    } else if (line.startsWith('Q ')) {
+      const [id, type, q, qKo] = line.slice(2).split(' | ').map((s) => s.trim());
+      if (!TYPES.includes(type)) errors.push(`${at} 유형 오류: ${type}`);
+      if (!qKo) errors.push(`${at} 질문 칸 부족`);
+      if (ids.has(id)) errors.push(`${at} 질문 id 중복: ${id}`);
+      ids.add(id);
+      question = { id, type, q, qKo, answer: [] };
+      topic.questions.push(question);
+    } else if (line.startsWith('- ')) {
+      const parts = line.slice(2).split(' | ').map((s) => s.trim());
+      const [chunkSrc, ko, ...rest] = parts;
+      const bits = chunkSrc.split(/\[([SVOCML])\]/);
+      if (bits[0].trim()) errors.push(`${at} 첫 덩어리 앞에 역할 표시가 없어요`);
+      const c = [];
+      for (let k = 1; k < bits.length; k += 2) {
+        const t = bits[k + 1].trim();
+        if (!t) errors.push(`${at} 빈 덩어리`);
+        c.push([t, bits[k]]);
+      }
+      const card = { en: c.map((x) => x[0]).join(' '), ko, c };
+      if (!ko) errors.push(`${at} 해석 없음`);
+      for (const r of rest) {
+        if (r.startsWith('n=')) card.n = r.slice(2).trim();
+        else if (r.startsWith('x=')) card.x = r.slice(2).trim();
+        else errors.push(`${at} 알 수 없는 칸: ${r}`);
+      }
+      if (/\s{2,}/.test(card.en)) errors.push(`${at} 공백 두 칸`);
+      if (card.x) xs.set(card.x, (xs.get(card.x) ?? 0) + 1);
+      question.answer.push(card);
+      stats.sentences++;
+    } else errors.push(`${at} 알 수 없는 줄: ${line}`);
+  });
+}
+
+for (const d of docs) {
+  for (const t of d.json.topics) {
+    stats.topics++;
+    for (const q of t.questions) {
+      stats.questions++;
+      if (!q.answer.length) errors.push(`${q.id}: 답변 문장이 없어요`);
+      if (!d.json.frames[q.type]) errors.push(`${d.file}: '${q.type}' 유형의 답변 뼈대(@frame)가 없어요`);
+    }
+  }
+}
+
+if (errors.length) {
+  console.error([...new Set(errors)].join('\n'));
+  process.exit(1);
+}
+for (const d of docs) {
+  fs.writeFileSync(path.join(OUT, d.file), JSON.stringify(d.json, null, 2) + '\n');
+  stats.files++;
+}
+console.log(stats);
+console.log('만능 표현', xs.size, '개:');
+for (const [x, n] of [...xs].sort((a, b) => b[1] - a[1])) console.log(`  ${n}× ${x}`);
