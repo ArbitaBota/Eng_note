@@ -1,5 +1,8 @@
 apply plugin: 'com.android.application'
 
+// CI 에서 빌드 번호(VERSION_CODE)를 넘겨 주면 매번 올라가서 덮어쓰기 설치가 된다
+def ciVersionCode = (System.getenv("VERSION_CODE") ?: "1").toInteger()
+
 android {
     namespace = "io.github.arbitabota.engnote"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -7,9 +10,8 @@ android {
         applicationId "io.github.arbitabota.engnote"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        // CI 에서 빌드 번호를 넘겨 주면 매번 올라가서 덮어쓰기 설치가 된다
-        versionCode (System.getenv("VERSION_CODE") ?: "1").toInteger()
-        versionName "1.0." + (System.getenv("VERSION_CODE") ?: "0")
+        versionCode ciVersionCode
+        versionName "1.0." + ciVersionCode
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
