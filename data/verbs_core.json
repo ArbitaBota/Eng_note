@@ -1,0 +1,3773 @@
+{
+  "roles": {
+    "S": "주어",
+    "V": "동사",
+    "O": "목적어",
+    "C": "보어",
+    "M": "수식어",
+    "L": "연결어"
+  },
+  "frames": {},
+  "topics": [
+    {
+      "id": "v-get",
+      "name": "get",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 없던 것이 '생기다' — 물건이 생기고, 상태가 바뀌고, 어딘가에 도착해요",
+      "questions": [
+        {
+          "id": "v-get-1",
+          "type": "얻다",
+          "q": "get + 명사",
+          "qKo": "얻다, 받다, 사다, 구하다",
+          "d": "가지고 있지 않던 것이 내 손에 들어오는 모든 경우에 get 을 써요. buy, receive, find 대신 말할 때는 get 이 훨씬 자연스러워요.",
+          "answer": [
+            {
+              "en": "I got a text from my mom.",
+              "ko": "엄마한테서 문자가 왔어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "a text",
+                  "O"
+                ],
+                [
+                  "from my mom.",
+                  "M"
+                ]
+              ],
+              "n": "receive 대신 get."
+            },
+            {
+              "en": "Where did you get that shirt?",
+              "ko": "그 셔츠 어디서 샀어요?",
+              "c": [
+                [
+                  "Where",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "that shirt?",
+                  "O"
+                ]
+              ],
+              "n": "buy 대신 get."
+            },
+            {
+              "en": "I need to get some sleep.",
+              "ko": "잠 좀 자야겠어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "need to get",
+                  "V"
+                ],
+                [
+                  "some sleep.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She got a new job last month.",
+              "ko": "그녀는 지난달에 새 직장을 구했어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "a new job",
+                  "O"
+                ],
+                [
+                  "last month.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Can I get an iced latte?",
+              "ko": "아이스 라테 하나 주세요.",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "an iced latte?",
+                  "O"
+                ]
+              ],
+              "n": "주문할 때 Can I get ~? 이 가장 흔해요."
+            }
+          ]
+        },
+        {
+          "id": "v-get-2",
+          "type": "되다",
+          "q": "get + 형용사 / p.p.",
+          "qKo": "(어떤 상태가) 되다",
+          "d": "상태가 바뀌는 순간을 말해요. become 보다 훨씬 자주 써요. get angry, get tired, get married, get lost 처럼 덩어리로 익혀요.",
+          "answer": [
+            {
+              "en": "It is getting cold outside.",
+              "ko": "밖이 추워지고 있어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is getting",
+                  "V"
+                ],
+                [
+                  "cold",
+                  "C"
+                ],
+                [
+                  "outside.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I get nervous before presentations.",
+              "ko": "발표 전에는 긴장돼요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "nervous",
+                  "C"
+                ],
+                [
+                  "before presentations.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "They got married last year.",
+              "ko": "그들은 작년에 결혼했어요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "married",
+                  "C"
+                ],
+                [
+                  "last year.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "We got lost on the way.",
+              "ko": "오는 길에 길을 잃었어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "lost",
+                  "C"
+                ],
+                [
+                  "on the way.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Get ready! We are leaving soon.",
+              "ko": "준비해요! 곧 출발해요.",
+              "c": [
+                [
+                  "Get",
+                  "V"
+                ],
+                [
+                  "ready!",
+                  "C"
+                ],
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "are leaving",
+                  "V"
+                ],
+                [
+                  "soon.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-get-3",
+          "type": "도착하다",
+          "q": "get + to 장소 / home / there",
+          "qKo": "도착하다, 가다",
+          "d": "어딘가에 '도착하는' 순간을 말해요. home, here, there 앞에는 to 를 쓰지 않아요.",
+          "answer": [
+            {
+              "en": "I got home around nine.",
+              "ko": "9시쯤 집에 도착했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "home",
+                  "M"
+                ],
+                [
+                  "around nine.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "How do I get to the station?",
+              "ko": "역에 어떻게 가요?",
+              "c": [
+                [
+                  "How",
+                  "M"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "to the station?",
+                  "M"
+                ]
+              ],
+              "n": "길을 물을 때 쓰는 기본 질문이에요."
+            },
+            {
+              "en": "It takes 30 minutes to get there.",
+              "ko": "거기 가는 데 30분 걸려요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "takes",
+                  "V"
+                ],
+                [
+                  "30 minutes",
+                  "O"
+                ],
+                [
+                  "to get there.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "Let me know when you get here.",
+              "ko": "여기 도착하면 알려 주세요.",
+              "c": [
+                [
+                  "Let",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "know",
+                  "C"
+                ],
+                [
+                  "when you get here.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-get-4",
+          "type": "구동사",
+          "q": "get up / get along / get over / get on",
+          "qKo": "일어나다 · 잘 지내다 · 극복하다 · 타다",
+          "d": "get 뒤에 짧은 말이 붙어 새로운 뜻을 만들어요. 일상 대화에서 매우 자주 나와요.",
+          "answer": [
+            {
+              "en": "I usually get up at seven.",
+              "ko": "보통 7시에 일어나요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually get up",
+                  "V"
+                ],
+                [
+                  "at seven.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I get along well with my coworkers.",
+              "ko": "동료들이랑 사이좋게 지내요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get along",
+                  "V"
+                ],
+                [
+                  "well",
+                  "M"
+                ],
+                [
+                  "with my coworkers.",
+                  "M"
+                ]
+              ],
+              "n": "get along with = ~와 잘 지내다."
+            },
+            {
+              "en": "It took me a long time to get over the breakup.",
+              "ko": "이별을 극복하는 데 오래 걸렸어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "a long time",
+                  "O"
+                ],
+                [
+                  "to get over the breakup.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "We got on the bus at the last stop.",
+              "ko": "우리는 마지막 정류장에서 버스를 탔어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "got on",
+                  "V"
+                ],
+                [
+                  "the bus",
+                  "O"
+                ],
+                [
+                  "at the last stop.",
+                  "M"
+                ]
+              ],
+              "n": "버스·지하철은 get on, 택시·자동차는 get in."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-take",
+      "name": "take",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 손을 뻗어 '가져가다' — 잡고, 데려가고, 시간·노력을 가져가요",
+      "questions": [
+        {
+          "id": "v-take-1",
+          "type": "타다 · 데려가다",
+          "q": "take + 교통수단 / 사람 + to 장소",
+          "qKo": "타다, 데려가다, 가져가다",
+          "d": "교통수단을 '이용하다'는 take 예요. 사람이나 물건을 어딘가로 데려가거나 가져갈 때도 take 를 써요(가까이 가져오는 건 bring).",
+          "answer": [
+            {
+              "en": "I take the subway to work.",
+              "ko": "지하철 타고 출근해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "the subway",
+                  "O"
+                ],
+                [
+                  "to work.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's take a taxi.",
+              "ko": "택시 타요.",
+              "c": [
+                [
+                  "Let's take",
+                  "V"
+                ],
+                [
+                  "a taxi.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "My dad took me to the zoo.",
+              "ko": "아빠가 동물원에 데려가 주셨어요.",
+              "c": [
+                [
+                  "My dad",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "to the zoo.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Take an umbrella with you.",
+              "ko": "우산 가져가세요.",
+              "c": [
+                [
+                  "Take",
+                  "V"
+                ],
+                [
+                  "an umbrella",
+                  "O"
+                ],
+                [
+                  "with you.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-take-2",
+          "type": "시간이 걸리다",
+          "q": "It takes + (사람) + 시간 + to 동사",
+          "qKo": "(시간이) 걸리다",
+          "d": "시간이나 노력을 '가져간다'는 느낌이에요. It takes 시간 to ~ 를 통째로 익혀 두면 오픽 루틴 답변에서 아주 유용해요.",
+          "answer": [
+            {
+              "en": "It takes about an hour to get to work.",
+              "ko": "출근하는 데 한 시간쯤 걸려요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "takes",
+                  "V"
+                ],
+                [
+                  "about an hour",
+                  "O"
+                ],
+                [
+                  "to get to work.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "How long does it take?",
+              "ko": "얼마나 걸려요?",
+              "c": [
+                [
+                  "How long",
+                  "M"
+                ],
+                [
+                  "does",
+                  "V"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "take?",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "It took me two years to save that money.",
+              "ko": "그 돈을 모으는 데 2년 걸렸어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "two years",
+                  "O"
+                ],
+                [
+                  "to save that money.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "Good things take time.",
+              "ko": "좋은 일에는 시간이 걸려요.",
+              "c": [
+                [
+                  "Good things",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "time.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-take-3",
+          "type": "하다",
+          "q": "take + a shower / a break / a walk / a picture",
+          "qKo": "(행동을) 하다",
+          "d": "한 번의 동작을 '취하다'는 느낌이에요. take a shower, take a break, take a nap, take a picture, take a class 를 덩어리로 기억해요.",
+          "answer": [
+            {
+              "en": "I take a shower every morning.",
+              "ko": "매일 아침 샤워해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "a shower",
+                  "O"
+                ],
+                [
+                  "every morning.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's take a short break.",
+              "ko": "잠깐 쉬어요.",
+              "c": [
+                [
+                  "Let's take",
+                  "V"
+                ],
+                [
+                  "a short break.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Can you take a picture of us?",
+              "ko": "저희 사진 좀 찍어 주실래요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "a picture",
+                  "O"
+                ],
+                [
+                  "of us?",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I am taking a cooking class these days.",
+              "ko": "요즘 요리 수업을 들어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am taking",
+                  "V"
+                ],
+                [
+                  "a cooking class",
+                  "O"
+                ],
+                [
+                  "these days.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I took a nap after lunch.",
+              "ko": "점심 먹고 낮잠을 잤어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "a nap",
+                  "O"
+                ],
+                [
+                  "after lunch.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-take-4",
+          "type": "구동사",
+          "q": "take off / take care of / take out / take after",
+          "qKo": "벗다·이륙하다 · 돌보다 · 꺼내다 · 닮다",
+          "d": "take 와 짧은 말이 만나면 뜻이 넓어져요. 특히 take care of 는 일상에서 정말 자주 써요.",
+          "answer": [
+            {
+              "en": "Please take off your shoes.",
+              "ko": "신발 벗어 주세요.",
+              "c": [
+                [
+                  "Please take off",
+                  "V"
+                ],
+                [
+                  "your shoes.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "The plane took off on time.",
+              "ko": "비행기가 제시간에 이륙했어요.",
+              "c": [
+                [
+                  "The plane",
+                  "S"
+                ],
+                [
+                  "took off",
+                  "V"
+                ],
+                [
+                  "on time.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I take care of my little sister on weekends.",
+              "ko": "주말에는 여동생을 돌봐요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take care of",
+                  "V"
+                ],
+                [
+                  "my little sister",
+                  "O"
+                ],
+                [
+                  "on weekends.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I need to take out the trash.",
+              "ko": "쓰레기 내놔야 해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "need to take out",
+                  "V"
+                ],
+                [
+                  "the trash.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "He takes after his father.",
+              "ko": "그는 아빠를 닮았어요.",
+              "c": [
+                [
+                  "He",
+                  "S"
+                ],
+                [
+                  "takes after",
+                  "V"
+                ],
+                [
+                  "his father.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-have",
+      "name": "have",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 내 쪽에 '가지고 있다' — 물건, 시간, 경험, 먹는 것까지",
+      "questions": [
+        {
+          "id": "v-have-1",
+          "type": "가지다",
+          "q": "have + 명사",
+          "qKo": "가지고 있다, 있다",
+          "d": "물건뿐 아니라 가족, 시간, 계획, 문제까지 '있다'면 have 예요. 한국어 '~이 있다'를 영어로는 '내가 have 한다'로 바꿔 말해요.",
+          "answer": [
+            {
+              "en": "I have two brothers.",
+              "ko": "형제가 두 명 있어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "two brothers.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I do not have time today.",
+              "ko": "오늘은 시간이 없어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "do not have",
+                  "V"
+                ],
+                [
+                  "time",
+                  "O"
+                ],
+                [
+                  "today.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "We have a meeting at three.",
+              "ko": "3시에 회의가 있어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a meeting",
+                  "O"
+                ],
+                [
+                  "at three.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Do you have any plans for the weekend?",
+              "ko": "주말에 계획 있어요?",
+              "c": [
+                [
+                  "Do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "any plans",
+                  "O"
+                ],
+                [
+                  "for the weekend?",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I have a headache.",
+              "ko": "머리가 아파요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a headache.",
+                  "O"
+                ]
+              ],
+              "n": "아픈 증상도 have 로 말해요: have a cold, have a fever."
+            }
+          ]
+        },
+        {
+          "id": "v-have-2",
+          "type": "먹다 · 보내다",
+          "q": "have + 식사 / 음식 / a good time",
+          "qKo": "먹다, 마시다, (시간을) 보내다",
+          "d": "eat 대신 have 를 쓰면 더 부드럽고 자연스러워요. have breakfast, have coffee, have a good time, have fun 처럼 써요.",
+          "answer": [
+            {
+              "en": "I usually have cereal for breakfast.",
+              "ko": "아침으로 보통 시리얼을 먹어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually have",
+                  "V"
+                ],
+                [
+                  "cereal",
+                  "O"
+                ],
+                [
+                  "for breakfast.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's have lunch together.",
+              "ko": "같이 점심 먹어요.",
+              "c": [
+                [
+                  "Let's have",
+                  "V"
+                ],
+                [
+                  "lunch",
+                  "O"
+                ],
+                [
+                  "together.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "We had a great time at the party.",
+              "ko": "파티에서 정말 즐거웠어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "a great time",
+                  "O"
+                ],
+                [
+                  "at the party.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Have a nice day!",
+              "ko": "좋은 하루 보내세요!",
+              "c": [
+                [
+                  "Have",
+                  "V"
+                ],
+                [
+                  "a nice day!",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-have-3",
+          "type": "겪다",
+          "q": "have + trouble / a hard time + -ing",
+          "qKo": "~하는 데 어려움을 겪다",
+          "d": "어려운 일을 '가지게 되다' → 겪다. have trouble -ing, have a hard time -ing 는 문제를 설명할 때 아주 유용해요.",
+          "answer": [
+            {
+              "en": "I had trouble finding a parking spot.",
+              "ko": "주차 자리를 찾느라 애먹었어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "trouble",
+                  "O"
+                ],
+                [
+                  "finding a parking spot.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I am having a hard time sleeping these days.",
+              "ko": "요즘 잠을 잘 못 자요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am having",
+                  "V"
+                ],
+                [
+                  "a hard time",
+                  "O"
+                ],
+                [
+                  "sleeping",
+                  "M"
+                ],
+                [
+                  "these days.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "We had a problem with the internet.",
+              "ko": "인터넷에 문제가 있었어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "a problem",
+                  "O"
+                ],
+                [
+                  "with the internet.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "She had an accident last year.",
+              "ko": "그녀는 작년에 사고를 당했어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "an accident",
+                  "O"
+                ],
+                [
+                  "last year.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-make",
+      "name": "make",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 손을 써서 '만들어 내다' — 물건, 결과, 상태를 만들어요",
+      "questions": [
+        {
+          "id": "v-make-1",
+          "type": "만들다",
+          "q": "make + 명사",
+          "qKo": "만들다, 준비하다",
+          "d": "음식, 물건, 계획, 돈처럼 새로 생겨나게 하는 것이면 make 예요.",
+          "answer": [
+            {
+              "en": "I made pasta for dinner.",
+              "ko": "저녁으로 파스타를 만들었어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "pasta",
+                  "O"
+                ],
+                [
+                  "for dinner.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's make a plan for the trip.",
+              "ko": "여행 계획을 세워요.",
+              "c": [
+                [
+                  "Let's make",
+                  "V"
+                ],
+                [
+                  "a plan",
+                  "O"
+                ],
+                [
+                  "for the trip.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "He makes a lot of money.",
+              "ko": "그는 돈을 많이 벌어요.",
+              "c": [
+                [
+                  "He",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "a lot of money.",
+                  "O"
+                ]
+              ],
+              "n": "make money = 돈을 벌다."
+            },
+            {
+              "en": "I will make some coffee.",
+              "ko": "커피 좀 탈게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will make",
+                  "V"
+                ],
+                [
+                  "some coffee.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-make-2",
+          "type": "(행동을) 하다",
+          "q": "make + a decision / a mistake / a reservation / a call",
+          "qKo": "결정하다, 실수하다, 예약하다",
+          "d": "말이나 결정처럼 '결과물'을 내는 행동은 make 와 짝을 이뤄요. do 와 헷갈리기 쉬우니 덩어리로 외워요.",
+          "answer": [
+            {
+              "en": "I made a reservation for two.",
+              "ko": "두 명 예약했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "a reservation",
+                  "O"
+                ],
+                [
+                  "for two.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Everyone makes mistakes.",
+              "ko": "누구나 실수해요.",
+              "c": [
+                [
+                  "Everyone",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "mistakes.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "It was a hard decision to make.",
+              "ko": "쉽지 않은 결정이었어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "a hard decision",
+                  "C"
+                ],
+                [
+                  "to make.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "I need to make a phone call.",
+              "ko": "전화 한 통 해야 해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "need to make",
+                  "V"
+                ],
+                [
+                  "a phone call.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Don't make noise in the library.",
+              "ko": "도서관에서 떠들지 마세요.",
+              "c": [
+                [
+                  "Don't make",
+                  "V"
+                ],
+                [
+                  "noise",
+                  "O"
+                ],
+                [
+                  "in the library.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-make-3",
+          "type": "~하게 만들다",
+          "q": "make + 사람 + 형용사 / 동사원형",
+          "qKo": "~을 …하게 만들다",
+          "d": "무언가가 사람의 기분이나 행동을 바꿀 때 써요. 오픽에서 감정을 설명할 때 아주 많이 써요.",
+          "answer": [
+            {
+              "en": "Rainy days make me sleepy.",
+              "ko": "비 오는 날엔 졸려요.",
+              "c": [
+                [
+                  "Rainy days",
+                  "S"
+                ],
+                [
+                  "make",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "sleepy.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "His joke made everyone laugh.",
+              "ko": "그의 농담에 모두 웃었어요.",
+              "c": [
+                [
+                  "His joke",
+                  "S"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "everyone",
+                  "O"
+                ],
+                [
+                  "laugh.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "What makes you happy?",
+              "ko": "뭐가 당신을 행복하게 해요?",
+              "c": [
+                [
+                  "What",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "you",
+                  "O"
+                ],
+                [
+                  "happy?",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "The traffic made me late.",
+              "ko": "차가 막혀서 늦었어요.",
+              "c": [
+                [
+                  "The traffic",
+                  "S"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "late.",
+                  "C"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-make-4",
+          "type": "구동사",
+          "q": "make it / make sense / make up / make friends",
+          "qKo": "해내다·제시간에 가다 · 말이 되다 · 화해하다 · 친구를 사귀다",
+          "d": "make 로 만드는 관용 표현은 회화에서 아주 자주 들려요.",
+          "answer": [
+            {
+              "en": "I can't make it tonight.",
+              "ko": "오늘 밤엔 못 가요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can't make",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "tonight.",
+                  "M"
+                ]
+              ],
+              "n": "make it = (약속에) 가다, 해내다."
+            },
+            {
+              "en": "We made it!",
+              "ko": "해냈어요!",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "it!",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "That makes sense.",
+              "ko": "말이 되네요. 이해돼요.",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "sense.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "They had a fight but made up the next day.",
+              "ko": "그들은 싸웠지만 다음 날 화해했어요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "a fight",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "made up",
+                  "V"
+                ],
+                [
+                  "the next day.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is easy to make friends there.",
+              "ko": "거기선 친구 사귀기 쉬워요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "easy",
+                  "C"
+                ],
+                [
+                  "to make friends there.",
+                  "S"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-go",
+      "name": "go",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 지금 있는 곳에서 '멀어지다' — 가고, 진행되고, 변해 가요",
+      "questions": [
+        {
+          "id": "v-go-1",
+          "type": "가다",
+          "q": "go + to 장소 / go + -ing",
+          "qKo": "가다, ~하러 가다",
+          "d": "go -ing 는 '~하러 가다'예요. go shopping, go hiking, go swimming 처럼 활동에 써요.",
+          "answer": [
+            {
+              "en": "I go to the gym three times a week.",
+              "ko": "일주일에 세 번 헬스장에 가요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "go",
+                  "V"
+                ],
+                [
+                  "to the gym",
+                  "M"
+                ],
+                [
+                  "three times a week.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "We went hiking last Sunday.",
+              "ko": "지난 일요일에 등산 갔어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "hiking",
+                  "M"
+                ],
+                [
+                  "last Sunday.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I am going to bed.",
+              "ko": "이제 자러 갈게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am going",
+                  "V"
+                ],
+                [
+                  "to bed.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's go out for dinner.",
+              "ko": "저녁 먹으러 나가요.",
+              "c": [
+                [
+                  "Let's go",
+                  "V"
+                ],
+                [
+                  "out",
+                  "M"
+                ],
+                [
+                  "for dinner.",
+                  "M"
+                ]
+              ],
+              "n": "go out = 외출하다."
+            }
+          ]
+        },
+        {
+          "id": "v-go-2",
+          "type": "진행되다",
+          "q": "일 + go + well / badly",
+          "qKo": "(일이) 되어 가다",
+          "d": "일이 어떻게 '흘러갔는지' 말해요. How did it go? 는 결과를 묻는 질문이에요.",
+          "answer": [
+            {
+              "en": "How did the interview go?",
+              "ko": "면접 어떻게 됐어요?",
+              "c": [
+                [
+                  "How",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "the interview",
+                  "S"
+                ],
+                [
+                  "go?",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "Everything went well.",
+              "ko": "다 잘됐어요.",
+              "c": [
+                [
+                  "Everything",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "well.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The trip did not go as planned.",
+              "ko": "여행이 계획대로 되지 않았어요.",
+              "c": [
+                [
+                  "The trip",
+                  "S"
+                ],
+                [
+                  "did not go",
+                  "V"
+                ],
+                [
+                  "as planned.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "How is it going?",
+              "ko": "잘 지내요?",
+              "c": [
+                [
+                  "How",
+                  "M"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "going?",
+                  "V"
+                ]
+              ],
+              "n": "How's it going? 은 친한 사이의 인사예요."
+            }
+          ]
+        },
+        {
+          "id": "v-go-3",
+          "type": "변하다",
+          "q": "go + 형용사",
+          "qKo": "(나쁜 쪽으로) 변하다",
+          "d": "주로 원래 상태에서 '벗어나는' 변화를 말해요. go bad(상하다), go wrong(잘못되다), go crazy(미치다).",
+          "answer": [
+            {
+              "en": "The milk went bad.",
+              "ko": "우유가 상했어요.",
+              "c": [
+                [
+                  "The milk",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "bad.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "Something went wrong with my computer.",
+              "ko": "컴퓨터에 뭔가 문제가 생겼어요.",
+              "c": [
+                [
+                  "Something",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "wrong",
+                  "C"
+                ],
+                [
+                  "with my computer.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Everyone went crazy when he scored.",
+              "ko": "그가 골을 넣자 모두 열광했어요.",
+              "c": [
+                [
+                  "Everyone",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "crazy",
+                  "C"
+                ],
+                [
+                  "when he scored.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Her face went red.",
+              "ko": "그녀의 얼굴이 빨개졌어요.",
+              "c": [
+                [
+                  "Her face",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "red.",
+                  "C"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-go-4",
+          "type": "구동사",
+          "q": "go on / go through / go over / go with",
+          "qKo": "계속되다 · 겪다 · 검토하다 · 어울리다",
+          "d": "go 와 함께 쓰는 구동사들은 '어디를 지나가는지'를 그려 보면 뜻이 잡혀요.",
+          "answer": [
+            {
+              "en": "The party went on until midnight.",
+              "ko": "파티가 자정까지 계속됐어요.",
+              "c": [
+                [
+                  "The party",
+                  "S"
+                ],
+                [
+                  "went on",
+                  "V"
+                ],
+                [
+                  "until midnight.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "She went through a hard time last year.",
+              "ko": "그녀는 작년에 힘든 시간을 겪었어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "went through",
+                  "V"
+                ],
+                [
+                  "a hard time",
+                  "O"
+                ],
+                [
+                  "last year.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's go over the plan one more time.",
+              "ko": "계획을 한 번 더 검토해요.",
+              "c": [
+                [
+                  "Let's go over",
+                  "V"
+                ],
+                [
+                  "the plan",
+                  "O"
+                ],
+                [
+                  "one more time.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "This bag goes well with your shoes.",
+              "ko": "이 가방 신발이랑 잘 어울려요.",
+              "c": [
+                [
+                  "This bag",
+                  "S"
+                ],
+                [
+                  "goes",
+                  "V"
+                ],
+                [
+                  "well",
+                  "M"
+                ],
+                [
+                  "with your shoes.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-come",
+      "name": "come",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 말하는 사람 쪽으로 '다가오다' — 오고, 생기고, 결과에 이르러요",
+      "questions": [
+        {
+          "id": "v-come-1",
+          "type": "오다",
+          "q": "come + to 장소 / home / back",
+          "qKo": "오다, (상대 쪽으로) 가다",
+          "d": "상대방이 있는 곳으로 가는 것도 영어에서는 come 이에요. I'm coming! = (지금 너한테) 갈게!",
+          "answer": [
+            {
+              "en": "Can you come to my party?",
+              "ko": "제 파티에 올 수 있어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "come",
+                  "V"
+                ],
+                [
+                  "to my party?",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I am coming!",
+              "ko": "지금 가요!",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am coming!",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "She came back from her trip yesterday.",
+              "ko": "그녀는 어제 여행에서 돌아왔어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "came back",
+                  "V"
+                ],
+                [
+                  "from her trip",
+                  "M"
+                ],
+                [
+                  "yesterday.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Come in and have a seat.",
+              "ko": "들어와서 앉으세요.",
+              "c": [
+                [
+                  "Come",
+                  "V"
+                ],
+                [
+                  "in",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a seat.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-come-2",
+          "type": "생기다 · 되다",
+          "q": "come + true / out / from",
+          "qKo": "이루어지다 · 나오다 · 출신이다",
+          "d": "무언가가 '나타나는' 느낌이에요. come true(이루어지다), come out(출시되다), come from(~출신이다).",
+          "answer": [
+            {
+              "en": "My dream came true.",
+              "ko": "꿈이 이루어졌어요.",
+              "c": [
+                [
+                  "My dream",
+                  "S"
+                ],
+                [
+                  "came",
+                  "V"
+                ],
+                [
+                  "true.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "Their new album comes out next week.",
+              "ko": "그들의 새 앨범이 다음 주에 나와요.",
+              "c": [
+                [
+                  "Their new album",
+                  "S"
+                ],
+                [
+                  "comes out",
+                  "V"
+                ],
+                [
+                  "next week.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Where do you come from?",
+              "ko": "어디 출신이에요?",
+              "c": [
+                [
+                  "Where",
+                  "M"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "come from?",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "A good idea came to me in the shower.",
+              "ko": "샤워하다가 좋은 생각이 떠올랐어요.",
+              "c": [
+                [
+                  "A good idea",
+                  "S"
+                ],
+                [
+                  "came",
+                  "V"
+                ],
+                [
+                  "to me",
+                  "M"
+                ],
+                [
+                  "in the shower.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-come-3",
+          "type": "구동사",
+          "q": "come up with / come across / come over / come up",
+          "qKo": "생각해 내다 · 우연히 발견하다 · 들르다 · 생기다",
+          "d": "come 구동사는 '무언가가 내 쪽으로 다가오는' 장면을 떠올리면 쉬워요.",
+          "answer": [
+            {
+              "en": "She came up with a great idea.",
+              "ko": "그녀가 좋은 아이디어를 생각해 냈어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "came up with",
+                  "V"
+                ],
+                [
+                  "a great idea.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I came across an old photo while cleaning.",
+              "ko": "청소하다가 옛날 사진을 발견했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "came across",
+                  "V"
+                ],
+                [
+                  "an old photo",
+                  "O"
+                ],
+                [
+                  "while cleaning.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Why don't you come over for dinner?",
+              "ko": "저녁 먹으러 우리 집에 올래요?",
+              "c": [
+                [
+                  "Why don't",
+                  "L"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "come over",
+                  "V"
+                ],
+                [
+                  "for dinner?",
+                  "M"
+                ]
+              ],
+              "n": "Why don't you ~? = ~하는 게 어때요?"
+            },
+            {
+              "en": "Something came up, so I can't go.",
+              "ko": "일이 생겨서 못 가요.",
+              "c": [
+                [
+                  "Something",
+                  "S"
+                ],
+                [
+                  "came up,",
+                  "V"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can't go.",
+                  "V"
+                ]
+              ],
+              "n": "약속을 취소할 때 자주 쓰는 말이에요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-give",
+      "name": "give",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 내 것을 상대에게 '건네다' — 물건, 도움, 기회, 행동까지",
+      "questions": [
+        {
+          "id": "v-give-1",
+          "type": "주다",
+          "q": "give + 사람 + 물건 / give + 물건 + to 사람",
+          "qKo": "주다",
+          "d": "사람과 물건을 연달아 쓸 수 있어요. 물건을 먼저 말하면 to 를 넣어요.",
+          "answer": [
+            {
+              "en": "My friend gave me this book.",
+              "ko": "친구가 이 책을 줬어요.",
+              "c": [
+                [
+                  "My friend",
+                  "S"
+                ],
+                [
+                  "gave",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "this book.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Give it to me.",
+              "ko": "그거 저 주세요.",
+              "c": [
+                [
+                  "Give",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "to me.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "He gives money to charity every month.",
+              "ko": "그는 매달 자선 단체에 기부해요.",
+              "c": [
+                [
+                  "He",
+                  "S"
+                ],
+                [
+                  "gives",
+                  "V"
+                ],
+                [
+                  "money",
+                  "O"
+                ],
+                [
+                  "to charity",
+                  "M"
+                ],
+                [
+                  "every month.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Can you give me a hand?",
+              "ko": "좀 도와줄래요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "give",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "a hand?",
+                  "O"
+                ]
+              ],
+              "n": "give someone a hand = 도와주다."
+            }
+          ]
+        },
+        {
+          "id": "v-give-2",
+          "type": "(행동을) 하다",
+          "q": "give + a call / a ride / a try / advice",
+          "qKo": "전화하다 · 태워 주다 · 해 보다 · 조언하다",
+          "d": "동작을 상대에게 '건넨다'는 느낌으로 give 를 써요. give it a try 는 '한번 해 보다'예요.",
+          "answer": [
+            {
+              "en": "I will give you a call tomorrow.",
+              "ko": "내일 전화할게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will give",
+                  "V"
+                ],
+                [
+                  "you",
+                  "O"
+                ],
+                [
+                  "a call",
+                  "O"
+                ],
+                [
+                  "tomorrow.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Can you give me a ride home?",
+              "ko": "집까지 태워 줄 수 있어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "give",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "a ride",
+                  "O"
+                ],
+                [
+                  "home?",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I have never done it, but I will give it a try.",
+              "ko": "해 본 적은 없지만 한번 해 볼게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have never done",
+                  "V"
+                ],
+                [
+                  "it,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will give",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "a try.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "My teacher gave me some good advice.",
+              "ko": "선생님이 좋은 조언을 해 주셨어요.",
+              "c": [
+                [
+                  "My teacher",
+                  "S"
+                ],
+                [
+                  "gave",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "some good advice.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-give-3",
+          "type": "구동사",
+          "q": "give up / give back / give away / give in",
+          "qKo": "포기하다 · 돌려주다 · 나눠 주다 · 굴복하다",
+          "d": "give 뒤에 방향을 붙이면 '어디로 건네는지'가 정해져요. give up = 손을 들고 내주다 → 포기하다.",
+          "answer": [
+            {
+              "en": "Don't give up!",
+              "ko": "포기하지 마!",
+              "c": [
+                [
+                  "Don't give up!",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "I gave up smoking two years ago.",
+              "ko": "2년 전에 담배를 끊었어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "gave up",
+                  "V"
+                ],
+                [
+                  "smoking",
+                  "O"
+                ],
+                [
+                  "two years ago.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I will give back your charger tomorrow.",
+              "ko": "충전기 내일 돌려줄게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will give back",
+                  "V"
+                ],
+                [
+                  "your charger",
+                  "O"
+                ],
+                [
+                  "tomorrow.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "They are giving away free samples.",
+              "ko": "무료 샘플을 나눠 주고 있어요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "are giving away",
+                  "V"
+                ],
+                [
+                  "free samples.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-put",
+      "name": "put",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 어딘가에 '놓다' — 물건을 두고, 몸에 걸치고, 일을 미뤄 둬요",
+      "questions": [
+        {
+          "id": "v-put-1",
+          "type": "놓다",
+          "q": "put + 물건 + 장소",
+          "qKo": "놓다, 넣다, 두다",
+          "d": "put 뒤에는 무엇을, 어디에 를 함께 말해요. 과거형도 put 그대로예요.",
+          "answer": [
+            {
+              "en": "I put my keys on the table.",
+              "ko": "열쇠를 테이블 위에 뒀어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put",
+                  "V"
+                ],
+                [
+                  "my keys",
+                  "O"
+                ],
+                [
+                  "on the table.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Where should I put this box?",
+              "ko": "이 상자 어디에 둘까요?",
+              "c": [
+                [
+                  "Where",
+                  "M"
+                ],
+                [
+                  "should",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put",
+                  "V"
+                ],
+                [
+                  "this box?",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She put some sugar in her coffee.",
+              "ko": "그녀는 커피에 설탕을 넣었어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "put",
+                  "V"
+                ],
+                [
+                  "some sugar",
+                  "O"
+                ],
+                [
+                  "in her coffee.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Put your phone away during dinner.",
+              "ko": "저녁 먹을 때는 휴대폰 치워요.",
+              "c": [
+                [
+                  "Put",
+                  "V"
+                ],
+                [
+                  "your phone",
+                  "O"
+                ],
+                [
+                  "away",
+                  "M"
+                ],
+                [
+                  "during dinner.",
+                  "M"
+                ]
+              ],
+              "n": "put away = 치우다."
+            }
+          ]
+        },
+        {
+          "id": "v-put-2",
+          "type": "구동사 (몸·물건)",
+          "q": "put on / put away / put together",
+          "qKo": "입다·바르다 · 치우다 · 조립하다",
+          "d": "put on 은 '입는 동작', wear 는 '입고 있는 상태'예요.",
+          "answer": [
+            {
+              "en": "Put on your jacket. It is cold.",
+              "ko": "재킷 입어요. 추워요.",
+              "c": [
+                [
+                  "Put on",
+                  "V"
+                ],
+                [
+                  "your jacket.",
+                  "O"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "cold.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "I put on some sunscreen before going out.",
+              "ko": "나가기 전에 선크림을 발랐어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put on",
+                  "V"
+                ],
+                [
+                  "some sunscreen",
+                  "O"
+                ],
+                [
+                  "before going out.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It took me two hours to put together the desk.",
+              "ko": "책상 조립하는 데 두 시간 걸렸어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "two hours",
+                  "O"
+                ],
+                [
+                  "to put together the desk.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "I put on a few kilos during the holidays.",
+              "ko": "연휴 동안 몇 킬로 쪘어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put on",
+                  "V"
+                ],
+                [
+                  "a few kilos",
+                  "O"
+                ],
+                [
+                  "during the holidays.",
+                  "M"
+                ]
+              ],
+              "n": "put on weight = 살이 찌다."
+            }
+          ]
+        },
+        {
+          "id": "v-put-3",
+          "type": "구동사 (일·감정)",
+          "q": "put off / put up with / put out",
+          "qKo": "미루다 · 참다 · (불을) 끄다",
+          "d": "일을 저쪽으로 놓아 두면(put off) 미루기, 위로 받쳐 들고 있으면(put up with) 참기예요.",
+          "answer": [
+            {
+              "en": "I always put off my homework.",
+              "ko": "저는 늘 숙제를 미뤄요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always put off",
+                  "V"
+                ],
+                [
+                  "my homework.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "The meeting was put off until next week.",
+              "ko": "회의가 다음 주로 미뤄졌어요.",
+              "c": [
+                [
+                  "The meeting",
+                  "S"
+                ],
+                [
+                  "was put off",
+                  "V"
+                ],
+                [
+                  "until next week.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I can't put up with the noise anymore.",
+              "ko": "그 소음 더는 못 참겠어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can't put up with",
+                  "V"
+                ],
+                [
+                  "the noise",
+                  "O"
+                ],
+                [
+                  "anymore.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The firefighters put out the fire quickly.",
+              "ko": "소방관들이 불을 빨리 껐어요.",
+              "c": [
+                [
+                  "The firefighters",
+                  "S"
+                ],
+                [
+                  "put out",
+                  "V"
+                ],
+                [
+                  "the fire",
+                  "O"
+                ],
+                [
+                  "quickly.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-keep",
+      "name": "keep",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 그대로 '유지하다' — 갖고 있고, 계속하고, 지켜요",
+      "questions": [
+        {
+          "id": "v-keep-1",
+          "type": "보관하다 · 지키다",
+          "q": "keep + 명사",
+          "qKo": "가지고 있다, 지키다",
+          "d": "돌려주지 않고 계속 가지고 있거나, 약속·비밀을 깨지 않고 지킬 때 써요.",
+          "answer": [
+            {
+              "en": "Keep the change.",
+              "ko": "잔돈은 가지세요.",
+              "c": [
+                [
+                  "Keep",
+                  "V"
+                ],
+                [
+                  "the change.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I keep a diary every night.",
+              "ko": "매일 밤 일기를 써요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "keep",
+                  "V"
+                ],
+                [
+                  "a diary",
+                  "O"
+                ],
+                [
+                  "every night.",
+                  "M"
+                ]
+              ],
+              "n": "keep a diary = 일기를 쓰다(꾸준히)."
+            },
+            {
+              "en": "Can you keep a secret?",
+              "ko": "비밀 지킬 수 있어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "keep",
+                  "V"
+                ],
+                [
+                  "a secret?",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "He always keeps his promises.",
+              "ko": "그는 항상 약속을 지켜요.",
+              "c": [
+                [
+                  "He",
+                  "S"
+                ],
+                [
+                  "always keeps",
+                  "V"
+                ],
+                [
+                  "his promises.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-keep-2",
+          "type": "계속하다",
+          "q": "keep + -ing",
+          "qKo": "계속 ~하다",
+          "d": "멈추지 않고 이어지는 동작이에요. 반복돼서 짜증나는 일에도 자주 써요.",
+          "answer": [
+            {
+              "en": "Keep going! You are almost there.",
+              "ko": "계속 가요! 거의 다 왔어요.",
+              "c": [
+                [
+                  "Keep going!",
+                  "V"
+                ],
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "almost there.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "My phone keeps turning off.",
+              "ko": "휴대폰이 자꾸 꺼져요.",
+              "c": [
+                [
+                  "My phone",
+                  "S"
+                ],
+                [
+                  "keeps turning off.",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "I keep forgetting his name.",
+              "ko": "그 사람 이름을 자꾸 까먹어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "keep forgetting",
+                  "V"
+                ],
+                [
+                  "his name.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She kept talking about her trip.",
+              "ko": "그녀는 여행 이야기를 계속했어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "kept talking",
+                  "V"
+                ],
+                [
+                  "about her trip.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-keep-3",
+          "type": "유지하다",
+          "q": "keep + 목적어 + 형용사 / keep in touch",
+          "qKo": "~한 상태로 두다",
+          "d": "상태를 그대로 유지시킬 때 써요. keep in touch 는 '연락하며 지내다'예요.",
+          "answer": [
+            {
+              "en": "Exercise keeps me healthy.",
+              "ko": "운동 덕분에 건강해요.",
+              "c": [
+                [
+                  "Exercise",
+                  "S"
+                ],
+                [
+                  "keeps",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "healthy.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "Keep the window closed, please.",
+              "ko": "창문 닫아 두세요.",
+              "c": [
+                [
+                  "Keep",
+                  "V"
+                ],
+                [
+                  "the window",
+                  "O"
+                ],
+                [
+                  "closed,",
+                  "C"
+                ],
+                [
+                  "please.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Let's keep in touch.",
+              "ko": "계속 연락하고 지내요.",
+              "c": [
+                [
+                  "Let's keep in touch.",
+                  "V"
+                ]
+              ]
+            },
+            {
+              "en": "Keep up the good work!",
+              "ko": "지금처럼 계속 잘해요!",
+              "c": [
+                [
+                  "Keep up",
+                  "V"
+                ],
+                [
+                  "the good work!",
+                  "O"
+                ]
+              ],
+              "n": "keep up = 계속 유지하다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-bring",
+      "name": "bring",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 여기로 '가져오다' — 물건, 사람, 결과를 내 쪽으로 데려와요",
+      "questions": [
+        {
+          "id": "v-bring-1",
+          "type": "가져오다",
+          "q": "bring + 물건 / 사람 (+ to 장소)",
+          "qKo": "가져오다, 데려오다",
+          "d": "말하는 사람이나 듣는 사람 쪽으로 가져오면 bring, 멀리 가져가면 take 예요.",
+          "answer": [
+            {
+              "en": "Bring your laptop to the meeting.",
+              "ko": "회의에 노트북 가져오세요.",
+              "c": [
+                [
+                  "Bring",
+                  "V"
+                ],
+                [
+                  "your laptop",
+                  "O"
+                ],
+                [
+                  "to the meeting.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Can I bring a friend?",
+              "ko": "친구 데려가도 돼요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "bring",
+                  "V"
+                ],
+                [
+                  "a friend?",
+                  "O"
+                ]
+              ],
+              "n": "상대방이 있는 파티에 가는 것도 bring."
+            },
+            {
+              "en": "I forgot to bring my wallet.",
+              "ko": "지갑을 깜빡하고 안 가져왔어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "forgot to bring",
+                  "V"
+                ],
+                [
+                  "my wallet.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She brought some cookies for everyone.",
+              "ko": "그녀가 모두를 위해 쿠키를 가져왔어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "brought",
+                  "V"
+                ],
+                [
+                  "some cookies",
+                  "O"
+                ],
+                [
+                  "for everyone.",
+                  "M"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-bring-2",
+          "type": "구동사",
+          "q": "bring up / bring back / bring about",
+          "qKo": "(화제를) 꺼내다·키우다 · 되살리다 · 일으키다",
+          "d": "bring up 은 '위로 끌어올리다' → 이야기를 꺼내거나 아이를 키우다 두 가지 뜻이 있어요.",
+          "answer": [
+            {
+              "en": "Please don't bring up that topic again.",
+              "ko": "그 얘기 다시 꺼내지 마세요.",
+              "c": [
+                [
+                  "Please",
+                  "M"
+                ],
+                [
+                  "don't bring up",
+                  "V"
+                ],
+                [
+                  "that topic",
+                  "O"
+                ],
+                [
+                  "again.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I was brought up by my grandparents.",
+              "ko": "저는 조부모님 손에서 자랐어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was brought up",
+                  "V"
+                ],
+                [
+                  "by my grandparents.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "This song brings back a lot of memories.",
+              "ko": "이 노래를 들으면 옛 추억이 많이 떠올라요.",
+              "c": [
+                [
+                  "This song",
+                  "S"
+                ],
+                [
+                  "brings back",
+                  "V"
+                ],
+                [
+                  "a lot of memories.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "The internet brought about big changes.",
+              "ko": "인터넷은 큰 변화를 가져왔어요.",
+              "c": [
+                [
+                  "The internet",
+                  "S"
+                ],
+                [
+                  "brought about",
+                  "V"
+                ],
+                [
+                  "big changes.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-look",
+      "name": "look",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 눈을 '돌려 보다' — 보고, 찾고, ~해 보여요",
+      "questions": [
+        {
+          "id": "v-look-1",
+          "type": "보다 · 보이다",
+          "q": "look at + 대상 / look + 형용사",
+          "qKo": "~을 보다 · ~해 보이다",
+          "d": "look 은 일부러 눈을 돌려 보는 거라 대상 앞에 at 이 필요해요. 뒤에 형용사가 오면 '~해 보이다'가 돼요.",
+          "answer": [
+            {
+              "en": "Look at this picture.",
+              "ko": "이 사진 좀 봐요.",
+              "c": [
+                [
+                  "Look at",
+                  "V"
+                ],
+                [
+                  "this picture.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "You look great today.",
+              "ko": "오늘 멋져 보여요.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "look",
+                  "V"
+                ],
+                [
+                  "great",
+                  "C"
+                ],
+                [
+                  "today.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "He looks like his mom.",
+              "ko": "그는 엄마를 닮았어요.",
+              "c": [
+                [
+                  "He",
+                  "S"
+                ],
+                [
+                  "looks like",
+                  "V"
+                ],
+                [
+                  "his mom.",
+                  "O"
+                ]
+              ],
+              "n": "look like + 명사 = ~처럼 보이다, 닮다."
+            },
+            {
+              "en": "It looks like it is going to rain.",
+              "ko": "비가 올 것 같아요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "looks like",
+                  "V"
+                ],
+                [
+                  "it is going to rain.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-look-2",
+          "type": "구동사",
+          "q": "look for / look after / look forward to / look up",
+          "qKo": "찾다 · 돌보다 · 기대하다 · (정보를) 찾아보다",
+          "d": "look 과 짧은 말이 붙은 구동사는 회화의 기본이에요. look forward to 뒤에는 명사나 -ing 가 와요.",
+          "answer": [
+            {
+              "en": "I am looking for my glasses.",
+              "ko": "안경을 찾고 있어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am looking for",
+                  "V"
+                ],
+                [
+                  "my glasses.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She looks after her grandmother.",
+              "ko": "그녀는 할머니를 돌봐요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "looks after",
+                  "V"
+                ],
+                [
+                  "her grandmother.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I am looking forward to the weekend.",
+              "ko": "주말이 기다려져요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "am looking forward to",
+                  "V"
+                ],
+                [
+                  "the weekend.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I looked up the word in the dictionary.",
+              "ko": "사전에서 그 단어를 찾아봤어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "looked up",
+                  "V"
+                ],
+                [
+                  "the word",
+                  "O"
+                ],
+                [
+                  "in the dictionary.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Look out! A car is coming.",
+              "ko": "조심해요! 차 와요.",
+              "c": [
+                [
+                  "Look out!",
+                  "V"
+                ],
+                [
+                  "A car",
+                  "S"
+                ],
+                [
+                  "is coming.",
+                  "V"
+                ]
+              ],
+              "n": "look out = 조심하다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v-turn",
+      "name": "turn",
+      "category": "기본동사",
+      "desc": "핵심 이미지: 방향을 '돌리다' — 돌고, 바뀌고, 켜고 꺼요",
+      "questions": [
+        {
+          "id": "v-turn-1",
+          "type": "돌다 · 되다",
+          "q": "turn + 방향 / turn + 형용사·나이",
+          "qKo": "돌다 · ~이 되다",
+          "d": "방향을 바꾸는 것도, 상태가 바뀌는 것도 turn 이에요. 나이가 바뀔 때 turn 30 처럼 써요.",
+          "answer": [
+            {
+              "en": "Turn left at the next corner.",
+              "ko": "다음 모퉁이에서 왼쪽으로 도세요.",
+              "c": [
+                [
+                  "Turn",
+                  "V"
+                ],
+                [
+                  "left",
+                  "M"
+                ],
+                [
+                  "at the next corner.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I turned 30 this year.",
+              "ko": "올해 서른이 됐어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "turned",
+                  "V"
+                ],
+                [
+                  "30",
+                  "C"
+                ],
+                [
+                  "this year.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The leaves turn red in the fall.",
+              "ko": "가을엔 잎이 빨갛게 물들어요.",
+              "c": [
+                [
+                  "The leaves",
+                  "S"
+                ],
+                [
+                  "turn",
+                  "V"
+                ],
+                [
+                  "red",
+                  "C"
+                ],
+                [
+                  "in the fall.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is your turn.",
+              "ko": "네 차례야.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "your turn.",
+                  "C"
+                ]
+              ],
+              "n": "turn 은 명사로 '차례'예요."
+            }
+          ]
+        },
+        {
+          "id": "v-turn-2",
+          "type": "켜다 · 끄다",
+          "q": "turn on / turn off / turn up / turn down",
+          "qKo": "켜다 · 끄다 · 소리를 키우다 · 줄이다·거절하다",
+          "d": "스위치나 손잡이를 '돌리는' 장면이에요. turn down 은 소리를 줄이는 것 외에 '제안을 거절하다'도 돼요.",
+          "answer": [
+            {
+              "en": "Turn on the lights, please.",
+              "ko": "불 좀 켜 주세요.",
+              "c": [
+                [
+                  "Turn on",
+                  "V"
+                ],
+                [
+                  "the lights,",
+                  "O"
+                ],
+                [
+                  "please.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I forgot to turn off the stove.",
+              "ko": "가스레인지 끄는 걸 깜빡했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "forgot to turn off",
+                  "V"
+                ],
+                [
+                  "the stove.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Can you turn down the music?",
+              "ko": "음악 소리 좀 줄여 줄래요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "turn down",
+                  "V"
+                ],
+                [
+                  "the music?",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "She turned down the job offer.",
+              "ko": "그녀는 그 일자리 제안을 거절했어요.",
+              "c": [
+                [
+                  "She",
+                  "S"
+                ],
+                [
+                  "turned down",
+                  "V"
+                ],
+                [
+                  "the job offer.",
+                  "O"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "v-turn-3",
+          "type": "구동사",
+          "q": "turn out / turn into / turn in",
+          "qKo": "(결과가) ~로 드러나다 · ~로 변하다 · 제출하다",
+          "d": "turn out 은 '끝에 가 보니 ~였다'는 결과를 말할 때 유용해요.",
+          "answer": [
+            {
+              "en": "It turned out to be a great day.",
+              "ko": "결과적으로 정말 좋은 하루였어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "turned out",
+                  "V"
+                ],
+                [
+                  "to be a great day.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "The rain turned into snow.",
+              "ko": "비가 눈으로 바뀌었어요.",
+              "c": [
+                [
+                  "The rain",
+                  "S"
+                ],
+                [
+                  "turned into",
+                  "V"
+                ],
+                [
+                  "snow.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Please turn in your report by Friday.",
+              "ko": "금요일까지 보고서를 제출해 주세요.",
+              "c": [
+                [
+                  "Please",
+                  "M"
+                ],
+                [
+                  "turn in",
+                  "V"
+                ],
+                [
+                  "your report",
+                  "O"
+                ],
+                [
+                  "by Friday.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The plan turned out well.",
+              "ko": "계획이 잘 풀렸어요.",
+              "c": [
+                [
+                  "The plan",
+                  "S"
+                ],
+                [
+                  "turned out",
+                  "V"
+                ],
+                [
+                  "well.",
+                  "C"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

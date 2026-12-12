@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { enabledParts, getPart } from '../parts/registry';
@@ -8,9 +8,23 @@ import { ErrorBox, ICON, Loading, Segmented, TopBar } from '../components/ui';
 import { VocabHome } from './Vocab';
 
 export function StudyIndex() {
-  // 지금은 활성 파트가 오픽 하나 → 바로 이동. 파트가 늘면 여기서 파트 목록을 보여 주면 된다.
-  const first = enabledParts()[0];
-  return <Navigate to={`/study/${first.id}`} replace />;
+  // 마지막으로 공부한 파트로, 없으면 첫 파트로
+  const last = useStore((s) => s.last?.partId);
+  const target = enabledParts().find((p) => p.id === last) ?? enabledParts()[0];
+  return <Navigate to={`/study/${target.id}`} replace />;
+}
+
+/** 상단 큰 제목 자리에 파트 이름들을 탭처럼 */
+function PartTabs({ current }: { current: string }) {
+  return (
+    <nav className="part-tabs" aria-label="파트">
+      {enabledParts().map((p) => (
+        <Link key={p.id} to={`/study/${p.id}`} replace className={p.id === current ? 'on' : ''} aria-current={p.id === current ? 'page' : undefined}>
+          {p.name}
+        </Link>
+      ))}
+    </nav>
+  );
 }
 
 export default function Topics() {
@@ -19,38 +33,39 @@ export default function Topics() {
   const { data, error } = usePart(partId);
   const seen = useStore((s) => s.seenQuestions);
   const [filter, setFilter] = useState('전체');
+  useEffect(() => setFilter('전체'), [partId]);
   const [params, setParams] = useSearchParams();
   const hasVocab = !!part?.vocabFiles?.length;
   const view = hasVocab && params.get('view') === 'vocab' ? 'vocab' : 'topics';
 
   if (!part) return <Navigate to="/" replace />;
-  const chips = ['전체', ...(part.categories ?? [])];
+  const chips = part.categories?.length ? ['전체', ...part.categories] : [];
   const topics = data?.topics.filter((t) => filter === '전체' || t.category === filter ||
     // 자기소개는 '서베이' 칩에서도 보이게
     (filter === '서베이' && t.category === '자기소개')) ?? [];
 
   return (
     <>
-      <TopBar large title={part.name} />
+      <TopBar large title={<PartTabs current={partId} />} />
       <main className="page">
         {hasVocab && (
           <div style={{ marginBottom: 12 }}>
             <Segmented
               label="학습 종류"
               value={view}
-              options={[{ value: 'topics', label: '주제별 답변' }, { value: 'vocab', label: '보카' }]}
+              options={[{ value: 'topics', label: part.ui.topicsTab }, { value: 'vocab', label: '보카' }]}
               onChange={(v) => setParams(v === 'vocab' ? { view: 'vocab' } : {}, { replace: true })}
             />
           </div>
         )}
         {view === 'vocab' ? <VocabHome partId={partId} /> : <>
-        <div className="chips" role="tablist">
+        {chips.length > 0 && <div className="chips" role="tablist">
           {chips.map((c) => (
             <button key={c} role="tab" aria-selected={filter === c} className={`chip${filter === c ? ' on' : ''}`} onClick={() => setFilter(c)}>
               {c}
             </button>
           ))}
-        </div>
+        </div>}
         {error && <ErrorBox message={error} />}
         {!data && !error && <Loading />}
         {data && (
@@ -63,11 +78,12 @@ export default function Topics() {
                   <span className="grow">
                     <span style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                       <span className="title">{t.name}</span>
-                      <span className="caption">{t.category}</span>
+                      {chips.length > 0 && <span className="caption">{t.category}</span>}
                     </span>
+                    {t.desc && <span className="caption" style={{ display: 'block', marginTop: 2 }}>{t.desc}</span>}
                     <span style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 8 }}>
                       <span className="progress" style={{ flex: 1 }}><i style={{ width: `${total ? (done / total) * 100 : 0}%` }} /></span>
-                      <span className="caption" style={{ minWidth: 72, textAlign: 'right' }}>{done} / {total}문제</span>
+                      <span className="caption" style={{ minWidth: 72, textAlign: 'right' }}>{done} / {total}{part.ui.unit}</span>
                     </span>
                   </span>
                   <ChevronRight size={20} {...ICON} color="#6B7684" />

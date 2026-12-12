@@ -57,6 +57,10 @@ a { color: inherit; text-decoration: none; }
 }
 .topbar .tb-title { flex: 1; font-size: var(--fs-section); font-weight: 700; padding: 0 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .topbar .tb-title.large { font-size: var(--fs-title); }
+.part-tabs { display: flex; gap: 18px; overflow-x: auto; scrollbar-width: none; }
+.part-tabs::-webkit-scrollbar { display: none; }
+.part-tabs a { color: var(--text-3); text-decoration: none; flex: none; transition: color .15s; }
+.part-tabs a.on { color: var(--text); }
 .icon-btn {
   width: 44px; height: 44px; border-radius: 12px;
   display: inline-flex; align-items: center; justify-content: center;

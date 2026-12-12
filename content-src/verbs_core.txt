@@ -1,0 +1,254 @@
+# 기본동사 12개 — node scripts/build-content.mjs 로 data/verbs_core.json 생성
+# T 동사id | 동사 | 분류 | 핵심 이미지
+# Q 용법id | 태그 | 모양 | 뜻 | d=설명
+@file verbs_core.json
+@cats 기본동사
+@freetypes
+
+T v-get | get | 기본동사 | 핵심 이미지: 없던 것이 '생기다' — 물건이 생기고, 상태가 바뀌고, 어딘가에 도착해요
+Q v-get-1 | 얻다 | get + 명사 | 얻다, 받다, 사다, 구하다 | d=가지고 있지 않던 것이 내 손에 들어오는 모든 경우에 get 을 써요. buy, receive, find 대신 말할 때는 get 이 훨씬 자연스러워요.
+- [S]I [V]got [O]a text [M]from my mom. | 엄마한테서 문자가 왔어요. | n=receive 대신 get.
+- [M]Where [V]did [S]you [V]get [O]that shirt? | 그 셔츠 어디서 샀어요? | n=buy 대신 get.
+- [S]I [V]need to get [O]some sleep. | 잠 좀 자야겠어요.
+- [S]She [V]got [O]a new job [M]last month. | 그녀는 지난달에 새 직장을 구했어요.
+- [V]Can [S]I [V]get [O]an iced latte? | 아이스 라테 하나 주세요. | n=주문할 때 Can I get ~? 이 가장 흔해요.
+
+Q v-get-2 | 되다 | get + 형용사 / p.p. | (어떤 상태가) 되다 | d=상태가 바뀌는 순간을 말해요. become 보다 훨씬 자주 써요. get angry, get tired, get married, get lost 처럼 덩어리로 익혀요.
+- [S]It [V]is getting [C]cold [M]outside. | 밖이 추워지고 있어요.
+- [S]I [V]get [C]nervous [M]before presentations. | 발표 전에는 긴장돼요.
+- [S]They [V]got [C]married [M]last year. | 그들은 작년에 결혼했어요.
+- [S]We [V]got [C]lost [M]on the way. | 오는 길에 길을 잃었어요.
+- [V]Get [C]ready! [S]We [V]are leaving [M]soon. | 준비해요! 곧 출발해요.
+
+Q v-get-3 | 도착하다 | get + to 장소 / home / there | 도착하다, 가다 | d=어딘가에 '도착하는' 순간을 말해요. home, here, there 앞에는 to 를 쓰지 않아요.
+- [S]I [V]got [M]home [M]around nine. | 9시쯤 집에 도착했어요.
+- [M]How [V]do [S]I [V]get [M]to the station? | 역에 어떻게 가요? | n=길을 물을 때 쓰는 기본 질문이에요.
+- [S]It [V]takes [O]30 minutes [S]to get there. | 거기 가는 데 30분 걸려요.
+- [V]Let [O]me [C]know [M]when you get here. | 여기 도착하면 알려 주세요.
+
+Q v-get-4 | 구동사 | get up / get along / get over / get on | 일어나다 · 잘 지내다 · 극복하다 · 타다 | d=get 뒤에 짧은 말이 붙어 새로운 뜻을 만들어요. 일상 대화에서 매우 자주 나와요.
+- [S]I [V]usually get up [M]at seven. | 보통 7시에 일어나요.
+- [S]I [V]get along [M]well [M]with my coworkers. | 동료들이랑 사이좋게 지내요. | n=get along with = ~와 잘 지내다.
+- [S]It [V]took [O]me [O]a long time [S]to get over the breakup. | 이별을 극복하는 데 오래 걸렸어요.
+- [S]We [V]got on [O]the bus [M]at the last stop. | 우리는 마지막 정류장에서 버스를 탔어요. | n=버스·지하철은 get on, 택시·자동차는 get in.
+
+T v-take | take | 기본동사 | 핵심 이미지: 손을 뻗어 '가져가다' — 잡고, 데려가고, 시간·노력을 가져가요
+Q v-take-1 | 타다 · 데려가다 | take + 교통수단 / 사람 + to 장소 | 타다, 데려가다, 가져가다 | d=교통수단을 '이용하다'는 take 예요. 사람이나 물건을 어딘가로 데려가거나 가져갈 때도 take 를 써요(가까이 가져오는 건 bring).
+- [S]I [V]take [O]the subway [M]to work. | 지하철 타고 출근해요.
+- [V]Let's take [O]a taxi. | 택시 타요.
+- [S]My dad [V]took [O]me [M]to the zoo. | 아빠가 동물원에 데려가 주셨어요.
+- [V]Take [O]an umbrella [M]with you. | 우산 가져가세요.
+
+Q v-take-2 | 시간이 걸리다 | It takes + (사람) + 시간 + to 동사 | (시간이) 걸리다 | d=시간이나 노력을 '가져간다'는 느낌이에요. It takes 시간 to ~ 를 통째로 익혀 두면 오픽 루틴 답변에서 아주 유용해요.
+- [S]It [V]takes [O]about an hour [S]to get to work. | 출근하는 데 한 시간쯤 걸려요.
+- [M]How long [V]does [S]it [V]take? | 얼마나 걸려요?
+- [S]It [V]took [O]me [O]two years [S]to save that money. | 그 돈을 모으는 데 2년 걸렸어요.
+- [S]Good things [V]take [O]time. | 좋은 일에는 시간이 걸려요.
+
+Q v-take-3 | 하다 | take + a shower / a break / a walk / a picture | (행동을) 하다 | d=한 번의 동작을 '취하다'는 느낌이에요. take a shower, take a break, take a nap, take a picture, take a class 를 덩어리로 기억해요.
+- [S]I [V]take [O]a shower [M]every morning. | 매일 아침 샤워해요.
+- [V]Let's take [O]a short break. | 잠깐 쉬어요.
+- [V]Can [S]you [V]take [O]a picture [M]of us? | 저희 사진 좀 찍어 주실래요?
+- [S]I [V]am taking [O]a cooking class [M]these days. | 요즘 요리 수업을 들어요.
+- [S]I [V]took [O]a nap [M]after lunch. | 점심 먹고 낮잠을 잤어요.
+
+Q v-take-4 | 구동사 | take off / take care of / take out / take after | 벗다·이륙하다 · 돌보다 · 꺼내다 · 닮다 | d=take 와 짧은 말이 만나면 뜻이 넓어져요. 특히 take care of 는 일상에서 정말 자주 써요.
+- [V]Please take off [O]your shoes. | 신발 벗어 주세요.
+- [S]The plane [V]took off [M]on time. | 비행기가 제시간에 이륙했어요.
+- [S]I [V]take care of [O]my little sister [M]on weekends. | 주말에는 여동생을 돌봐요.
+- [S]I [V]need to take out [O]the trash. | 쓰레기 내놔야 해요.
+- [S]He [V]takes after [O]his father. | 그는 아빠를 닮았어요.
+
+T v-have | have | 기본동사 | 핵심 이미지: 내 쪽에 '가지고 있다' — 물건, 시간, 경험, 먹는 것까지
+Q v-have-1 | 가지다 | have + 명사 | 가지고 있다, 있다 | d=물건뿐 아니라 가족, 시간, 계획, 문제까지 '있다'면 have 예요. 한국어 '~이 있다'를 영어로는 '내가 have 한다'로 바꿔 말해요.
+- [S]I [V]have [O]two brothers. | 형제가 두 명 있어요.
+- [S]I [V]do not have [O]time [M]today. | 오늘은 시간이 없어요.
+- [S]We [V]have [O]a meeting [M]at three. | 3시에 회의가 있어요.
+- [V]Do [S]you [V]have [O]any plans [M]for the weekend? | 주말에 계획 있어요?
+- [S]I [V]have [O]a headache. | 머리가 아파요. | n=아픈 증상도 have 로 말해요: have a cold, have a fever.
+
+Q v-have-2 | 먹다 · 보내다 | have + 식사 / 음식 / a good time | 먹다, 마시다, (시간을) 보내다 | d=eat 대신 have 를 쓰면 더 부드럽고 자연스러워요. have breakfast, have coffee, have a good time, have fun 처럼 써요.
+- [S]I [V]usually have [O]cereal [M]for breakfast. | 아침으로 보통 시리얼을 먹어요.
+- [V]Let's have [O]lunch [M]together. | 같이 점심 먹어요.
+- [S]We [V]had [O]a great time [M]at the party. | 파티에서 정말 즐거웠어요.
+- [V]Have [O]a nice day! | 좋은 하루 보내세요!
+
+Q v-have-3 | 겪다 | have + trouble / a hard time + -ing | ~하는 데 어려움을 겪다 | d=어려운 일을 '가지게 되다' → 겪다. have trouble -ing, have a hard time -ing 는 문제를 설명할 때 아주 유용해요.
+- [S]I [V]had [O]trouble [M]finding a parking spot. | 주차 자리를 찾느라 애먹었어요.
+- [S]I [V]am having [O]a hard time [M]sleeping [M]these days. | 요즘 잠을 잘 못 자요.
+- [S]We [V]had [O]a problem [M]with the internet. | 인터넷에 문제가 있었어요.
+- [S]She [V]had [O]an accident [M]last year. | 그녀는 작년에 사고를 당했어요.
+
+T v-make | make | 기본동사 | 핵심 이미지: 손을 써서 '만들어 내다' — 물건, 결과, 상태를 만들어요
+Q v-make-1 | 만들다 | make + 명사 | 만들다, 준비하다 | d=음식, 물건, 계획, 돈처럼 새로 생겨나게 하는 것이면 make 예요.
+- [S]I [V]made [O]pasta [M]for dinner. | 저녁으로 파스타를 만들었어요.
+- [V]Let's make [O]a plan [M]for the trip. | 여행 계획을 세워요.
+- [S]He [V]makes [O]a lot of money. | 그는 돈을 많이 벌어요. | n=make money = 돈을 벌다.
+- [S]I [V]will make [O]some coffee. | 커피 좀 탈게요.
+
+Q v-make-2 | (행동을) 하다 | make + a decision / a mistake / a reservation / a call | 결정하다, 실수하다, 예약하다 | d=말이나 결정처럼 '결과물'을 내는 행동은 make 와 짝을 이뤄요. do 와 헷갈리기 쉬우니 덩어리로 외워요.
+- [S]I [V]made [O]a reservation [M]for two. | 두 명 예약했어요.
+- [S]Everyone [V]makes [O]mistakes. | 누구나 실수해요.
+- [S]It [V]was [C]a hard decision [S]to make. | 쉽지 않은 결정이었어요.
+- [S]I [V]need to make [O]a phone call. | 전화 한 통 해야 해요.
+- [V]Don't make [O]noise [M]in the library. | 도서관에서 떠들지 마세요.
+
+Q v-make-3 | ~하게 만들다 | make + 사람 + 형용사 / 동사원형 | ~을 …하게 만들다 | d=무언가가 사람의 기분이나 행동을 바꿀 때 써요. 오픽에서 감정을 설명할 때 아주 많이 써요.
+- [S]Rainy days [V]make [O]me [C]sleepy. | 비 오는 날엔 졸려요.
+- [S]His joke [V]made [O]everyone [C]laugh. | 그의 농담에 모두 웃었어요.
+- [S]What [V]makes [O]you [C]happy? | 뭐가 당신을 행복하게 해요?
+- [S]The traffic [V]made [O]me [C]late. | 차가 막혀서 늦었어요.
+
+Q v-make-4 | 구동사 | make it / make sense / make up / make friends | 해내다·제시간에 가다 · 말이 되다 · 화해하다 · 친구를 사귀다 | d=make 로 만드는 관용 표현은 회화에서 아주 자주 들려요.
+- [S]I [V]can't make [O]it [M]tonight. | 오늘 밤엔 못 가요. | n=make it = (약속에) 가다, 해내다.
+- [S]We [V]made [O]it! | 해냈어요!
+- [S]That [V]makes [O]sense. | 말이 되네요. 이해돼요.
+- [S]They [V]had [O]a fight [L]but [V]made up [M]the next day. | 그들은 싸웠지만 다음 날 화해했어요.
+- [S]It [V]is [C]easy [S]to make friends there. | 거기선 친구 사귀기 쉬워요.
+
+T v-go | go | 기본동사 | 핵심 이미지: 지금 있는 곳에서 '멀어지다' — 가고, 진행되고, 변해 가요
+Q v-go-1 | 가다 | go + to 장소 / go + -ing | 가다, ~하러 가다 | d=go -ing 는 '~하러 가다'예요. go shopping, go hiking, go swimming 처럼 활동에 써요.
+- [S]I [V]go [M]to the gym [M]three times a week. | 일주일에 세 번 헬스장에 가요.
+- [S]We [V]went [M]hiking [M]last Sunday. | 지난 일요일에 등산 갔어요.
+- [S]I [V]am going [M]to bed. | 이제 자러 갈게요.
+- [V]Let's go [M]out [M]for dinner. | 저녁 먹으러 나가요. | n=go out = 외출하다.
+
+Q v-go-2 | 진행되다 | 일 + go + well / badly | (일이) 되어 가다 | d=일이 어떻게 '흘러갔는지' 말해요. How did it go? 는 결과를 묻는 질문이에요.
+- [M]How [V]did [S]the interview [V]go? | 면접 어떻게 됐어요?
+- [S]Everything [V]went [M]well. | 다 잘됐어요.
+- [S]The trip [V]did not go [M]as planned. | 여행이 계획대로 되지 않았어요.
+- [M]How [V]is [S]it [V]going? | 잘 지내요? | n=How's it going? 은 친한 사이의 인사예요.
+
+Q v-go-3 | 변하다 | go + 형용사 | (나쁜 쪽으로) 변하다 | d=주로 원래 상태에서 '벗어나는' 변화를 말해요. go bad(상하다), go wrong(잘못되다), go crazy(미치다).
+- [S]The milk [V]went [C]bad. | 우유가 상했어요.
+- [S]Something [V]went [C]wrong [M]with my computer. | 컴퓨터에 뭔가 문제가 생겼어요.
+- [S]Everyone [V]went [C]crazy [M]when he scored. | 그가 골을 넣자 모두 열광했어요.
+- [S]Her face [V]went [C]red. | 그녀의 얼굴이 빨개졌어요.
+
+Q v-go-4 | 구동사 | go on / go through / go over / go with | 계속되다 · 겪다 · 검토하다 · 어울리다 | d=go 와 함께 쓰는 구동사들은 '어디를 지나가는지'를 그려 보면 뜻이 잡혀요.
+- [S]The party [V]went on [M]until midnight. | 파티가 자정까지 계속됐어요.
+- [S]She [V]went through [O]a hard time [M]last year. | 그녀는 작년에 힘든 시간을 겪었어요.
+- [V]Let's go over [O]the plan [M]one more time. | 계획을 한 번 더 검토해요.
+- [S]This bag [V]goes [M]well [M]with your shoes. | 이 가방 신발이랑 잘 어울려요.
+
+T v-come | come | 기본동사 | 핵심 이미지: 말하는 사람 쪽으로 '다가오다' — 오고, 생기고, 결과에 이르러요
+Q v-come-1 | 오다 | come + to 장소 / home / back | 오다, (상대 쪽으로) 가다 | d=상대방이 있는 곳으로 가는 것도 영어에서는 come 이에요. I'm coming! = (지금 너한테) 갈게!
+- [V]Can [S]you [V]come [M]to my party? | 제 파티에 올 수 있어요?
+- [S]I [V]am coming! | 지금 가요!
+- [S]She [V]came back [M]from her trip [M]yesterday. | 그녀는 어제 여행에서 돌아왔어요.
+- [V]Come [M]in [L]and [V]have [O]a seat. | 들어와서 앉으세요.
+
+Q v-come-2 | 생기다 · 되다 | come + true / out / from | 이루어지다 · 나오다 · 출신이다 | d=무언가가 '나타나는' 느낌이에요. come true(이루어지다), come out(출시되다), come from(~출신이다).
+- [S]My dream [V]came [C]true. | 꿈이 이루어졌어요.
+- [S]Their new album [V]comes out [M]next week. | 그들의 새 앨범이 다음 주에 나와요.
+- [M]Where [V]do [S]you [V]come from? | 어디 출신이에요?
+- [S]A good idea [V]came [M]to me [M]in the shower. | 샤워하다가 좋은 생각이 떠올랐어요.
+
+Q v-come-3 | 구동사 | come up with / come across / come over / come up | 생각해 내다 · 우연히 발견하다 · 들르다 · 생기다 | d=come 구동사는 '무언가가 내 쪽으로 다가오는' 장면을 떠올리면 쉬워요.
+- [S]She [V]came up with [O]a great idea. | 그녀가 좋은 아이디어를 생각해 냈어요.
+- [S]I [V]came across [O]an old photo [M]while cleaning. | 청소하다가 옛날 사진을 발견했어요.
+- [L]Why don't [S]you [V]come over [M]for dinner? | 저녁 먹으러 우리 집에 올래요? | n=Why don't you ~? = ~하는 게 어때요?
+- [S]Something [V]came up, [L]so [S]I [V]can't go. | 일이 생겨서 못 가요. | n=약속을 취소할 때 자주 쓰는 말이에요.
+
+T v-give | give | 기본동사 | 핵심 이미지: 내 것을 상대에게 '건네다' — 물건, 도움, 기회, 행동까지
+Q v-give-1 | 주다 | give + 사람 + 물건 / give + 물건 + to 사람 | 주다 | d=사람과 물건을 연달아 쓸 수 있어요. 물건을 먼저 말하면 to 를 넣어요.
+- [S]My friend [V]gave [O]me [O]this book. | 친구가 이 책을 줬어요.
+- [V]Give [O]it [M]to me. | 그거 저 주세요.
+- [S]He [V]gives [O]money [M]to charity [M]every month. | 그는 매달 자선 단체에 기부해요.
+- [V]Can [S]you [V]give [O]me [O]a hand? | 좀 도와줄래요? | n=give someone a hand = 도와주다.
+
+Q v-give-2 | (행동을) 하다 | give + a call / a ride / a try / advice | 전화하다 · 태워 주다 · 해 보다 · 조언하다 | d=동작을 상대에게 '건넨다'는 느낌으로 give 를 써요. give it a try 는 '한번 해 보다'예요.
+- [S]I [V]will give [O]you [O]a call [M]tomorrow. | 내일 전화할게요.
+- [V]Can [S]you [V]give [O]me [O]a ride [M]home? | 집까지 태워 줄 수 있어요?
+- [S]I [V]have never done [O]it, [L]but [S]I [V]will give [O]it [O]a try. | 해 본 적은 없지만 한번 해 볼게요.
+- [S]My teacher [V]gave [O]me [O]some good advice. | 선생님이 좋은 조언을 해 주셨어요.
+
+Q v-give-3 | 구동사 | give up / give back / give away / give in | 포기하다 · 돌려주다 · 나눠 주다 · 굴복하다 | d=give 뒤에 방향을 붙이면 '어디로 건네는지'가 정해져요. give up = 손을 들고 내주다 → 포기하다.
+- [V]Don't give up! | 포기하지 마!
+- [S]I [V]gave up [O]smoking [M]two years ago. | 2년 전에 담배를 끊었어요.
+- [S]I [V]will give back [O]your charger [M]tomorrow. | 충전기 내일 돌려줄게요.
+- [S]They [V]are giving away [O]free samples. | 무료 샘플을 나눠 주고 있어요.
+
+T v-put | put | 기본동사 | 핵심 이미지: 어딘가에 '놓다' — 물건을 두고, 몸에 걸치고, 일을 미뤄 둬요
+Q v-put-1 | 놓다 | put + 물건 + 장소 | 놓다, 넣다, 두다 | d=put 뒤에는 무엇을, 어디에 를 함께 말해요. 과거형도 put 그대로예요.
+- [S]I [V]put [O]my keys [M]on the table. | 열쇠를 테이블 위에 뒀어요.
+- [M]Where [V]should [S]I [V]put [O]this box? | 이 상자 어디에 둘까요?
+- [S]She [V]put [O]some sugar [M]in her coffee. | 그녀는 커피에 설탕을 넣었어요.
+- [V]Put [O]your phone [M]away [M]during dinner. | 저녁 먹을 때는 휴대폰 치워요. | n=put away = 치우다.
+
+Q v-put-2 | 구동사 (몸·물건) | put on / put away / put together | 입다·바르다 · 치우다 · 조립하다 | d=put on 은 '입는 동작', wear 는 '입고 있는 상태'예요.
+- [V]Put on [O]your jacket. [S]It [V]is [C]cold. | 재킷 입어요. 추워요.
+- [S]I [V]put on [O]some sunscreen [M]before going out. | 나가기 전에 선크림을 발랐어요.
+- [S]It [V]took [O]me [O]two hours [S]to put together the desk. | 책상 조립하는 데 두 시간 걸렸어요.
+- [S]I [V]put on [O]a few kilos [M]during the holidays. | 연휴 동안 몇 킬로 쪘어요. | n=put on weight = 살이 찌다.
+
+Q v-put-3 | 구동사 (일·감정) | put off / put up with / put out | 미루다 · 참다 · (불을) 끄다 | d=일을 저쪽으로 놓아 두면(put off) 미루기, 위로 받쳐 들고 있으면(put up with) 참기예요.
+- [S]I [V]always put off [O]my homework. | 저는 늘 숙제를 미뤄요.
+- [S]The meeting [V]was put off [M]until next week. | 회의가 다음 주로 미뤄졌어요.
+- [S]I [V]can't put up with [O]the noise [M]anymore. | 그 소음 더는 못 참겠어요.
+- [S]The firefighters [V]put out [O]the fire [M]quickly. | 소방관들이 불을 빨리 껐어요.
+
+T v-keep | keep | 기본동사 | 핵심 이미지: 그대로 '유지하다' — 갖고 있고, 계속하고, 지켜요
+Q v-keep-1 | 보관하다 · 지키다 | keep + 명사 | 가지고 있다, 지키다 | d=돌려주지 않고 계속 가지고 있거나, 약속·비밀을 깨지 않고 지킬 때 써요.
+- [V]Keep [O]the change. | 잔돈은 가지세요.
+- [S]I [V]keep [O]a diary [M]every night. | 매일 밤 일기를 써요. | n=keep a diary = 일기를 쓰다(꾸준히).
+- [V]Can [S]you [V]keep [O]a secret? | 비밀 지킬 수 있어요?
+- [S]He [V]always keeps [O]his promises. | 그는 항상 약속을 지켜요.
+
+Q v-keep-2 | 계속하다 | keep + -ing | 계속 ~하다 | d=멈추지 않고 이어지는 동작이에요. 반복돼서 짜증나는 일에도 자주 써요.
+- [V]Keep going! [S]You [V]are [C]almost there. | 계속 가요! 거의 다 왔어요.
+- [S]My phone [V]keeps turning off. | 휴대폰이 자꾸 꺼져요.
+- [S]I [V]keep forgetting [O]his name. | 그 사람 이름을 자꾸 까먹어요.
+- [S]She [V]kept talking [M]about her trip. | 그녀는 여행 이야기를 계속했어요.
+
+Q v-keep-3 | 유지하다 | keep + 목적어 + 형용사 / keep in touch | ~한 상태로 두다 | d=상태를 그대로 유지시킬 때 써요. keep in touch 는 '연락하며 지내다'예요.
+- [S]Exercise [V]keeps [O]me [C]healthy. | 운동 덕분에 건강해요.
+- [V]Keep [O]the window [C]closed, [M]please. | 창문 닫아 두세요.
+- [V]Let's keep in touch. | 계속 연락하고 지내요.
+- [V]Keep up [O]the good work! | 지금처럼 계속 잘해요! | n=keep up = 계속 유지하다.
+
+T v-bring | bring | 기본동사 | 핵심 이미지: 여기로 '가져오다' — 물건, 사람, 결과를 내 쪽으로 데려와요
+Q v-bring-1 | 가져오다 | bring + 물건 / 사람 (+ to 장소) | 가져오다, 데려오다 | d=말하는 사람이나 듣는 사람 쪽으로 가져오면 bring, 멀리 가져가면 take 예요.
+- [V]Bring [O]your laptop [M]to the meeting. | 회의에 노트북 가져오세요.
+- [V]Can [S]I [V]bring [O]a friend? | 친구 데려가도 돼요? | n=상대방이 있는 파티에 가는 것도 bring.
+- [S]I [V]forgot to bring [O]my wallet. | 지갑을 깜빡하고 안 가져왔어요.
+- [S]She [V]brought [O]some cookies [M]for everyone. | 그녀가 모두를 위해 쿠키를 가져왔어요.
+
+Q v-bring-2 | 구동사 | bring up / bring back / bring about | (화제를) 꺼내다·키우다 · 되살리다 · 일으키다 | d=bring up 은 '위로 끌어올리다' → 이야기를 꺼내거나 아이를 키우다 두 가지 뜻이 있어요.
+- [M]Please [V]don't bring up [O]that topic [M]again. | 그 얘기 다시 꺼내지 마세요.
+- [S]I [V]was brought up [M]by my grandparents. | 저는 조부모님 손에서 자랐어요.
+- [S]This song [V]brings back [O]a lot of memories. | 이 노래를 들으면 옛 추억이 많이 떠올라요.
+- [S]The internet [V]brought about [O]big changes. | 인터넷은 큰 변화를 가져왔어요.
+
+T v-look | look | 기본동사 | 핵심 이미지: 눈을 '돌려 보다' — 보고, 찾고, ~해 보여요
+Q v-look-1 | 보다 · 보이다 | look at + 대상 / look + 형용사 | ~을 보다 · ~해 보이다 | d=look 은 일부러 눈을 돌려 보는 거라 대상 앞에 at 이 필요해요. 뒤에 형용사가 오면 '~해 보이다'가 돼요.
+- [V]Look at [O]this picture. | 이 사진 좀 봐요.
+- [S]You [V]look [C]great [M]today. | 오늘 멋져 보여요.
+- [S]He [V]looks like [O]his mom. | 그는 엄마를 닮았어요. | n=look like + 명사 = ~처럼 보이다, 닮다.
+- [S]It [V]looks like [O]it is going to rain. | 비가 올 것 같아요.
+
+Q v-look-2 | 구동사 | look for / look after / look forward to / look up | 찾다 · 돌보다 · 기대하다 · (정보를) 찾아보다 | d=look 과 짧은 말이 붙은 구동사는 회화의 기본이에요. look forward to 뒤에는 명사나 -ing 가 와요.
+- [S]I [V]am looking for [O]my glasses. | 안경을 찾고 있어요.
+- [S]She [V]looks after [O]her grandmother. | 그녀는 할머니를 돌봐요.
+- [S]I [V]am looking forward to [O]the weekend. | 주말이 기다려져요.
+- [S]I [V]looked up [O]the word [M]in the dictionary. | 사전에서 그 단어를 찾아봤어요.
+- [V]Look out! [S]A car [V]is coming. | 조심해요! 차 와요. | n=look out = 조심하다.
+
+T v-turn | turn | 기본동사 | 핵심 이미지: 방향을 '돌리다' — 돌고, 바뀌고, 켜고 꺼요
+Q v-turn-1 | 돌다 · 되다 | turn + 방향 / turn + 형용사·나이 | 돌다 · ~이 되다 | d=방향을 바꾸는 것도, 상태가 바뀌는 것도 turn 이에요. 나이가 바뀔 때 turn 30 처럼 써요.
+- [V]Turn [M]left [M]at the next corner. | 다음 모퉁이에서 왼쪽으로 도세요.
+- [S]I [V]turned [C]30 [M]this year. | 올해 서른이 됐어요.
+- [S]The leaves [V]turn [C]red [M]in the fall. | 가을엔 잎이 빨갛게 물들어요.
+- [S]It [V]is [C]your turn. | 네 차례야. | n=turn 은 명사로 '차례'예요.
+
+Q v-turn-2 | 켜다 · 끄다 | turn on / turn off / turn up / turn down | 켜다 · 끄다 · 소리를 키우다 · 줄이다·거절하다 | d=스위치나 손잡이를 '돌리는' 장면이에요. turn down 은 소리를 줄이는 것 외에 '제안을 거절하다'도 돼요.
+- [V]Turn on [O]the lights, [M]please. | 불 좀 켜 주세요.
+- [S]I [V]forgot to turn off [O]the stove. | 가스레인지 끄는 걸 깜빡했어요.
+- [V]Can [S]you [V]turn down [O]the music? | 음악 소리 좀 줄여 줄래요?
+- [S]She [V]turned down [O]the job offer. | 그녀는 그 일자리 제안을 거절했어요.
+
+Q v-turn-3 | 구동사 | turn out / turn into / turn in | (결과가) ~로 드러나다 · ~로 변하다 · 제출하다 | d=turn out 은 '끝에 가 보니 ~였다'는 결과를 말할 때 유용해요.
+- [S]It [V]turned out [C]to be a great day. | 결과적으로 정말 좋은 하루였어요.
+- [S]The rain [V]turned into [O]snow. | 비가 눈으로 바뀌었어요.
+- [M]Please [V]turn in [O]your report [M]by Friday. | 금요일까지 보고서를 제출해 주세요.
+- [S]The plan [V]turned out [C]well. | 계획이 잘 풀렸어요.

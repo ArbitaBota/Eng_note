@@ -5,8 +5,10 @@
  * 원고 형식
  *   @file 파일이름.json
  *   @frame 유형 = 답변 뼈대
- *   T 주제id | 주제이름 | 분류(자기소개|서베이|돌발|롤플레이)
- *   Q 질문id | 유형 | 영어 질문 | 한국어 해석
+ *   @cats 분류1, 분류2      (없으면 오픽 분류: 자기소개|서베이|돌발|롤플레이)
+ *   @freetypes             (유형 이름 자유, @frame 없어도 됨 — 문법·동사 파트)
+ *   T 주제id | 주제이름 | 분류 | (주제 설명)
+ *   Q 질문id | 유형 | 영어 질문 | 한국어 해석 | (d=설명)
  *   - [S]덩어리 [V]덩어리 ... | 해석 | n=포인트 설명 | x=만능 표현
  *   # 주석
  *
@@ -40,23 +42,28 @@ for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.txt') && !f.endsW
     const at = `${f}:${i + 1}`;
     if (!line || line.startsWith('#')) return;
     if (line.startsWith('@file ')) {
-      doc = { file: line.slice(6).trim(), json: { roles: ROLES, frames: {}, topics: [] } };
+      doc = { file: line.slice(6).trim(), cats: CATS, free: false, json: { roles: ROLES, frames: {}, topics: [] } };
       docs.push(doc);
+    } else if (line.startsWith('@cats ')) {
+      doc.cats = line.slice(6).split(',').map((s) => s.trim());
+    } else if (line === '@freetypes') {
+      doc.free = true;
     } else if (line.startsWith('@frame ')) {
       const [k, v] = line.slice(7).split('=').map((s) => s.trim());
       doc.json.frames[k] = v;
     } else if (line.startsWith('T ')) {
-      const [id, name, category] = line.slice(2).split(' | ').map((s) => s.trim());
-      if (!CATS.includes(category)) errors.push(`${at} 분류 오류: ${category}`);
-      topic = { id, name, category, questions: [] };
+      const [id, name, category, desc] = line.slice(2).split(' | ').map((s) => s.trim());
+      if (!doc.cats.includes(category)) errors.push(`${at} 분류 오류: ${category}`);
+      topic = { id, name, category, ...(desc ? { desc } : {}), questions: [] };
       doc.json.topics.push(topic);
     } else if (line.startsWith('Q ')) {
-      const [id, type, q, qKo] = line.slice(2).split(' | ').map((s) => s.trim());
-      if (!TYPES.includes(type)) errors.push(`${at} 유형 오류: ${type}`);
+      const [id, type, q, qKo, d] = line.slice(2).split(' | ').map((s) => s.trim());
+      if (!doc.free && !TYPES.includes(type)) errors.push(`${at} 유형 오류: ${type}`);
       if (!qKo) errors.push(`${at} 질문 칸 부족`);
+      if (d && !d.startsWith('d=')) errors.push(`${at} 다섯째 칸은 d=설명 이어야 해요`);
       if (ids.has(id)) errors.push(`${at} 질문 id 중복: ${id}`);
       ids.add(id);
-      question = { id, type, q, qKo, answer: [] };
+      question = { id, type, q, qKo, ...(d ? { d: d.slice(2).trim() } : {}), answer: [] };
       topic.questions.push(question);
     } else if (line.startsWith('- ')) {
       const parts = line.slice(2).split(' | ').map((s) => s.trim());
@@ -90,7 +97,7 @@ for (const d of docs) {
     for (const q of t.questions) {
       stats.questions++;
       if (!q.answer.length) errors.push(`${q.id}: 답변 문장이 없어요`);
-      if (!d.json.frames[q.type]) errors.push(`${d.file}: '${q.type}' 유형의 답변 뼈대(@frame)가 없어요`);
+      if (!d.free && !d.json.frames[q.type]) errors.push(`${d.file}: '${q.type}' 유형의 답변 뼈대(@frame)가 없어요`);
     }
   }
 }

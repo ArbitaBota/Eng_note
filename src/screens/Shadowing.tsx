@@ -50,7 +50,7 @@ export default function Shadowing() {
         <Segmented
           label="문장 출처"
           value={src}
-          options={[{ value: 'question', label: '질문 답변' }, { value: 'saved', label: '저장한 문장' }]}
+          options={[{ value: 'question', label: '학습 문장' }, { value: 'saved', label: '저장한 문장' }]}
           onChange={(v) => setParams(v === 'saved' ? { src: 'saved' } : {}, { replace: true })}
         />
         {error && <ErrorBox message={error} />}

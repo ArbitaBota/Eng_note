@@ -19,6 +19,8 @@ export interface Question {
   type: string;
   q: string;
   qKo: string;
+  /** 설명 (있으면 유형별 frame 대신 보여 준다) */
+  d?: string;
   answer: SentenceCard[];
 }
 
@@ -26,6 +28,8 @@ export interface Topic {
   id: string;
   name: string;
   category: string;
+  /** 주제 한 줄 설명 */
+  desc?: string;
   questions: Question[];
 }
 
