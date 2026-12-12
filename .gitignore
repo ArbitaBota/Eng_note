@@ -2,3 +2,9 @@ node_modules
 dist
 dev-dist
 *.local
+
+# 안드로이드 서명 키 — 절대 커밋 금지
+android-signing/
+*.jks
+*.keystore
+*.tsbuildinfo

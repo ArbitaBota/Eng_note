@@ -1,0 +1,96 @@
+name: Android APK
+
+# main 에 push 하면 APK 를 만들어 GitHub Releases 에 올린다.
+# 고정 다운로드 주소: https://github.com/<owner>/<repo>/releases/latest/download/eng-note.apk
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' && secrets.ANDROID_KEYSTORE_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - run: npm ci
+
+      # 앱 안에 넣을 웹 빌드 (APK 는 루트 경로에서 열림)
+      - run: npm run build
+        env:
+          BASE_PATH: /
+
+      - run: npx cap sync android
+
+      - name: 서명 키 꺼내기
+        if: env.HAS_KEY == 'true'
+        run: echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/release.jks"
+
+      - name: APK 빌드 (서명된 release)
+        if: env.HAS_KEY == 'true'
+        working-directory: android
+        run: ./gradlew --no-daemon assembleRelease
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          ANDROID_KEYSTORE_PATH: ${{ runner.temp }}/release.jks
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: engnote
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+
+      # 서명 키가 아직 없으면 빌드가 되는지만 확인하는 debug APK
+      - name: APK 빌드 (서명 키 없음 → debug)
+        if: env.HAS_KEY != 'true'
+        working-directory: android
+        run: |
+          echo "::warning::ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_PASSWORD 비밀값이 없어서 debug APK 만 만듭니다 (Releases 에는 올리지 않음)."
+          ./gradlew --no-daemon assembleDebug
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+
+      - name: APK 모으기
+        run: |
+          mkdir -p out
+          if [ "$HAS_KEY" = "true" ]; then
+            cp android/app/build/outputs/apk/release/app-release.apk out/eng-note.apk
+          else
+            cp android/app/build/outputs/apk/debug/app-debug.apk out/eng-note-debug.apk
+          fi
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: out/*.apk
+
+      - name: Releases 에 올리기
+        if: env.HAS_KEY == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: 영어 노트 APK ${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          files: out/eng-note.apk
+          body: |
+            폰에서 eng-note.apk 를 받아 설치하세요.
+            고정 주소: https://github.com/${{ github.repository }}/releases/latest/download/eng-note.apk
