@@ -223,7 +223,7 @@ function CardSession({ vocab, mode, groupId }: { vocab: PartVocab; mode: string;
   return (
     <div className="stack">
       <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-        <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
+        <span className="progress" style={{ flex: 1, background: '#E5E8EB' }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
         <span className="caption">{Math.min(pos + 1, queue.length)} / {queue.length}</span>
       </div>
       <Segmented

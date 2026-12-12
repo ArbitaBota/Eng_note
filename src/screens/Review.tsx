@@ -65,7 +65,7 @@ export default function Review() {
           <>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <span className="tag gray">{cur.kind === 'word' ? '단어' : '문장'}</span>
-              <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
+              <span className="progress" style={{ flex: 1, background: '#E5E8EB' }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
             </div>
             {cur.kind === 'word' ? (
               <WordFlashcard key={cur.ref.key + pos} wkey={cur.ref.key} word={cur.ref.word} flipped={flipped} onFlip={() => setFlipped(true)} />
