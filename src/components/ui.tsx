@@ -1,7 +1,16 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, type NavigateFunction } from 'react-router-dom';
 import { ChevronLeft, Volume2, Square, LoaderCircle } from 'lucide-react';
 import { speak, stop } from '../lib/tts';
+
+/** 앱 안에서 이전 화면이 있는지 (라우터가 history.state.idx 에 순번을 적어 둔다) */
+export const canGoBack = () => ((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0;
+
+/** 이전 화면으로. 이전 화면이 없으면(앱을 바로 이 화면에서 열었을 때) fallback 으로 */
+export function goBack(nav: NavigateFunction, fallback = '/') {
+  if (canGoBack()) nav(-1);
+  else nav(fallback, { replace: true });
+}
 
 export const ICON = { strokeWidth: 2, absoluteStrokeWidth: false } as const;
 
@@ -13,7 +22,7 @@ export function TopBar({ title, back, right, large }: { title?: ReactNode; back?
         <button
           className="icon-btn"
           aria-label="뒤로"
-          onClick={() => (typeof back === 'string' ? nav(back) : window.history.length > 1 ? nav(-1) : nav('/'))}
+          onClick={() => goBack(nav, typeof back === 'string' ? back : '/')}
         >
           <ChevronLeft size={24} {...ICON} />
         </button>

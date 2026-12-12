@@ -1,4 +1,8 @@
-import { HashRouter, Route, Routes, useLocation, Navigate } from 'react-router-dom';
+import { useEffect, useRef } from 'react';
+import { HashRouter, Route, Routes, useLocation, useNavigate, Navigate } from 'react-router-dom';
+import { Capacitor } from '@capacitor/core';
+import { App as CapApp } from '@capacitor/app';
+import { goBack } from './components/ui';
 import { TabBar } from './components/TabBar';
 import Home from './screens/Home';
 import Topics, { StudyIndex } from './screens/Topics';
@@ -18,6 +22,7 @@ const TAB_PATHS = [/^\/$/, /^\/study(\/[^/]+)?$/, /^\/shadow$/, /^\/saved$/];
 function Shell() {
   const { pathname } = useLocation();
   const showTabs = TAB_PATHS.some((r) => r.test(pathname));
+  useAndroidBack(pathname);
   return (
     <div className="app">
       <Routes>
@@ -39,6 +44,21 @@ function Shell() {
       {showTabs && <TabBar />}
     </div>
   );
+}
+
+/** 안드로이드 뒤로가기: 이전 화면 → (없으면) 홈 → 홈에서 누르면 앱 종료 */
+function useAndroidBack(pathname: string) {
+  const nav = useNavigate();
+  const path = useRef(pathname);
+  path.current = pathname;
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    const sub = CapApp.addListener('backButton', () => {
+      if (path.current === '/' && ((window.history.state as { idx?: number } | null)?.idx ?? 0) === 0) CapApp.exitApp();
+      else goBack(nav, '/');
+    });
+    return () => { sub.then((h) => h.remove()); };
+  }, [nav]);
 }
 
 export default function App() {
