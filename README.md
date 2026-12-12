@@ -64,3 +64,23 @@ src/screens/                홈 · 주제 · 질문 · 문장 분석 · 쉐도�
 ## 폰에 설치 (안드로이드 크롬)
 
 위 주소 접속 → 오른쪽 위 ⋮ → **홈 화면에 추가** (또는 "앱 설치").
+
+## 안드로이드 APK
+
+`main` 에 push 하면 `.github/workflows/android.yml` 이 APK 를 만들어 **GitHub Releases** 에 올립니다.
+
+- 다운로드 (항상 최신): `https://github.com/ArbitaBota/Eng_note/releases/latest/download/eng-note.apk`
+- 앱 안에 웹 빌드가 들어 있어서 오프라인으로 동작하고, 읽어주기는 폰의 기본 TTS(Google 음성 등)를 씁니다.
+- 콘텐츠를 바꾸면 새 APK 를 받아 덮어 설치하면 됩니다 (학습 기록은 유지).
+
+### 서명 키 (한 번만)
+
+GitHub 저장소 → Settings → Secrets and variables → Actions → New repository secret
+
+| 이름 | 값 |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | 서명 키(.jks)를 base64 로 바꾼 글자 |
+| `ANDROID_KEYSTORE_PASSWORD` | 서명 키 비밀번호 (별칭 `engnote`, 키 비밀번호도 같음) |
+
+비밀값이 없으면 빌드 확인용 debug APK 만 만들고 Releases 에는 올리지 않습니다.
+**서명 키 파일과 비밀번호는 따로 백업해 두세요.** 잃어버리면 같은 앱으로 업데이트할 수 없어서, 앱을 지우고 다시 깔아야 합니다 (이때 학습 기록이 지워짐).
