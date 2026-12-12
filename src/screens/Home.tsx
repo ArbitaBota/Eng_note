@@ -1,9 +1,9 @@
 import { Link, useNavigate } from 'react-router-dom';
-import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck } from 'lucide-react';
+import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck, Languages } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { parts } from '../parts/registry';
-import { findQuestion, useAllParts } from '../content/loader';
-import { dueCards, todaySavedCount, todaySeenCount, useStore } from '../lib/storage';
+import { findQuestion, useAllParts, useAllVocab, wordsOf } from '../content/loader';
+import { dueCards, dueWords, todaySavedCount, todaySeenCount, useStore, wordStatus } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { ICON, TopBar } from '../components/ui';
 
@@ -18,7 +18,11 @@ export default function Home() {
   const last = useStore((s) => s.last);
   const seen = useStore(todaySeenCount);
   const saved = useStore(todaySavedCount);
-  const due = useStore((s) => dueCards(s).length);
+  const due = useStore((s) => dueCards(s).length + dueWords(s).length);
+  const vocab = useAllVocab();
+  const wordProgress = useStore((s) => s.words);
+  const vocabTotal = vocab.data?.reduce((n, v) => n + wordsOf(v).length, 0) ?? 0;
+  const vocabKnown = Object.values(wordProgress).filter((e) => wordStatus(e) === 'known').length;
 
   const lastInfo = last && data?.find((c) => c.partId === last.partId);
   const lastQ = lastInfo ? findQuestion(lastInfo, last!.questionId) : undefined;
@@ -67,6 +71,20 @@ export default function Home() {
             <Link to="/review" className="stat link"><div className="v">{due}</div><div className="k">복습할 카드</div></Link>
           </div>
         </section>
+
+        {vocabTotal > 0 && (
+          <Link to="/study/opic?view=vocab" className="card" style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '16px 20px' }}>
+            <span className="icon-box"><Languages size={20} {...ICON} /></span>
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span style={{ display: 'block', fontWeight: 600 }}>오픽 보카</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 6 }}>
+                <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(vocabKnown / vocabTotal) * 100}%` }} /></span>
+                <span className="caption">외움 {vocabKnown} / {vocabTotal}</span>
+              </span>
+            </span>
+            <ChevronRight size={20} {...ICON} color="#6B7684" />
+          </Link>
+        )}
 
         <div className="section-label">파트</div>
         <section className="card tight">

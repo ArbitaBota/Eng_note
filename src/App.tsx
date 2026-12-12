@@ -10,6 +10,7 @@ import Saved from './screens/Saved';
 import ExpressionDetail from './screens/ExpressionDetail';
 import Review from './screens/Review';
 import SettingsScreen from './screens/SettingsScreen';
+import { VocabCardsScreen, VocabGroupScreen } from './screens/Vocab';
 
 /** 하단 탭을 보여 줄 화면 */
 const TAB_PATHS = [/^\/$/, /^\/study(\/[^/]+)?$/, /^\/shadow$/, /^\/saved$/];
@@ -29,6 +30,8 @@ function Shell() {
         <Route path="/shadow" element={<Shadowing />} />
         <Route path="/saved" element={<Saved />} />
         <Route path="/saved/expr" element={<ExpressionDetail />} />
+        <Route path="/vocab/:partId/g/:groupId" element={<VocabGroupScreen />} />
+        <Route path="/vocab/:partId/cards" element={<VocabCardsScreen />} />
         <Route path="/review" element={<Review />} />
         <Route path="/settings" element={<SettingsScreen />} />
         <Route path="*" element={<Navigate to="/" replace />} />

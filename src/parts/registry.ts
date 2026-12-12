@@ -9,6 +9,8 @@ export interface PartDef {
   /** data/ 폴더 기준 파일 이름. 여러 파일이면 topics 를 이어 붙이고 frames/roles 는 합친다. */
   files: string[];
   enabled: boolean;
+  /** 단어장(보카) 파일. 있으면 학습 화면에 [보카] 탭이 생긴다. */
+  vocabFiles?: string[];
   /** 주제 목록 필터 칩 (category 값). '전체'는 자동으로 붙는다. */
   categories?: string[];
 }
@@ -19,6 +21,7 @@ export const parts: PartDef[] = [
     name: '오픽',
     description: 'IH 목표 · 서베이 · 돌발 · 롤플레이',
     files: ['opic_survey_IH.json', 'opic_unexpected_roleplay_IH.json'],
+    vocabFiles: ['opic_vocab_IH.json'],
     enabled: true,
     categories: ['서베이', '돌발', '롤플레이'],
   },

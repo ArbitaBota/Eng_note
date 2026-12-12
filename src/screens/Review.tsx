@@ -1,31 +1,44 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PartyPopper, Layers } from 'lucide-react';
-import { findSentence, useAllParts } from '../content/loader';
-import type { SentenceRef } from '../content/types';
-import { dueCards, getState, gradeCard } from '../lib/storage';
+import { findSentence, findWord, useAllParts, useAllVocab } from '../content/loader';
+import type { SentenceRef, WordRef } from '../content/types';
+import { dueCards, dueWords, getState, gradeCard, gradeWord } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { Empty, ErrorBox, ICON, Loading, SpeakButton, TopBar } from '../components/ui';
+import { WordFlashcard } from '../components/WordViews';
 
-/** 복습: 앞면 = 한국어, 뒷면 = 영어. 몰랐어 → 내일, 알았어 → 간격 2배 */
+type Item = { kind: 'sentence'; ref: SentenceRef } | { kind: 'word'; ref: WordRef };
+
+/**
+ * 오늘의 복습: 저장한 문장 + 단어 카드
+ *  문장: 앞면 = 한국어, 뒷면 = 영어 / 단어: 앞면 = 영어, 뒷면 = 뜻
+ *  몰랐어 → 내일 다시, 알았어 → 간격 2배
+ */
 export default function Review() {
-  const { data, error } = useAllParts();
+  const parts = useAllParts();
+  const vocab = useAllVocab();
   const fill = useFill();
   // 화면에 들어온 시점의 복습 대상으로 고정
-  const [queueIds] = useState(() => dueCards(getState()));
-  const queue = useMemo(
-    () => (data ? (queueIds.map((sid) => findSentence(data, sid)).filter(Boolean) as SentenceRef[]) : []),
-    [data, queueIds],
-  );
+  const [ids] = useState(() => ({ sentences: dueCards(getState()), words: dueWords(getState()) }));
+  const queue = useMemo<Item[]>(() => {
+    if (!parts.data || !vocab.data) return [];
+    const s = ids.sentences.map((sid) => findSentence(parts.data!, sid)).filter(Boolean).map((ref) => ({ kind: 'sentence' as const, ref: ref! }));
+    const w = ids.words.map((k) => findWord(vocab.data!, k)).filter(Boolean).map((ref) => ({ kind: 'word' as const, ref: ref! }));
+    return [...w, ...s];
+  }, [parts.data, vocab.data, ids]);
   const [pos, setPos] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [stats, setStats] = useState({ known: 0, unknown: 0 });
 
   const cur = queue[pos];
+  const error = parts.error ?? vocab.error;
+  const loaded = !!parts.data && !!vocab.data;
 
   function grade(known: boolean) {
     if (!cur) return;
-    gradeCard(cur.sid, known);
+    if (cur.kind === 'sentence') gradeCard(cur.ref.sid, known);
+    else gradeWord(cur.ref.key, known);
     setStats((s) => (known ? { ...s, known: s.known + 1 } : { ...s, unknown: s.unknown + 1 }));
     setFlipped(false);
     setPos(pos + 1);
@@ -33,14 +46,14 @@ export default function Review() {
 
   return (
     <>
-      <TopBar back title={queue.length ? `복습 카드 · ${Math.min(pos + 1, queue.length)}/${queue.length}` : '복습 카드'} />
+      <TopBar back title={queue.length ? `복습 · ${Math.min(pos + 1, queue.length)}/${queue.length}` : '복습'} />
       <main className="page no-tab stack">
         {error && <ErrorBox message={error} />}
-        {!data && !error && <Loading />}
-        {data && !queue.length && (
-          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="문장을 저장하면 복습 카드가 만들어져요." />
+        {!loaded && !error && <Loading />}
+        {loaded && !queue.length && (
+          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="문장을 저장하거나 보카 카드를 외우면 복습 카드가 생겨요." />
         )}
-        {data && queue.length > 0 && !cur && (
+        {loaded && queue.length > 0 && !cur && (
           <div className="card center-msg">
             <span className="icon-box" style={{ width: 56, height: 56, borderRadius: 16 }}><PartyPopper size={24} {...ICON} /></span>
             <div className="h-section">오늘 복습 끝!</div>
@@ -50,18 +63,26 @@ export default function Review() {
         )}
         {cur && (
           <>
-            <div className="card flash fade-in" role="button" tabIndex={0} key={cur.sid + flipped} onClick={() => setFlipped(true)} aria-label="카드 뒤집기">
-              <div className="caption">{flipped ? '영어' : '한국어 → 영어로 말해 보세요'}</div>
-              <div className="front">{fill(cur.card.ko)}</div>
-              {flipped ? (
-                <>
-                  <div className="back">{fill(cur.card.en)}</div>
-                  <SpeakButton text={fill(cur.card.en)} />
-                </>
-              ) : (
-                <div className="hint">탭해서 정답 보기</div>
-              )}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <span className="tag gray">{cur.kind === 'word' ? '단어' : '문장'}</span>
+              <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
             </div>
+            {cur.kind === 'word' ? (
+              <WordFlashcard key={cur.ref.key + pos} wkey={cur.ref.key} word={cur.ref.word} flipped={flipped} onFlip={() => setFlipped(true)} />
+            ) : (
+              <div className="card flash fade-in" role="button" tabIndex={0} key={cur.ref.sid + flipped} onClick={() => setFlipped(true)} aria-label="카드 뒤집기">
+                <div className="caption">{flipped ? '영어' : '한국어 → 영어로 말해 보세요'}</div>
+                <div className="front">{fill(cur.ref.card.ko)}</div>
+                {flipped ? (
+                  <>
+                    <div className="back">{fill(cur.ref.card.en)}</div>
+                    <SpeakButton text={fill(cur.ref.card.en)} />
+                  </>
+                ) : (
+                  <div className="hint">탭해서 정답 보기</div>
+                )}
+              </div>
+            )}
             {flipped ? (
               <div className="btn-row">
                 <button className="btn secondary" onClick={() => grade(false)}>몰랐어</button>

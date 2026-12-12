@@ -9,6 +9,11 @@
  *   Q 질문id | 유형 | 영어 질문 | 한국어 해석
  *   - [S]덩어리 [V]덩어리 ... | 해석 | n=포인트 설명 | x=만능 표현
  *   # 주석
+ *
+ * 단어장 원고 (*.vocab.txt)
+ *   @file 파일이름.json
+ *   G 그룹id | 그룹이름 | 설명
+ *   단어 | 품사 | 뜻 | 예문 | 예문 해석
  * 영어 문장(en)은 덩어리를 공백으로 이어서 만든다.
  */
 import fs from 'node:fs';
@@ -27,7 +32,7 @@ const ids = new Set();
 let stats = { files: 0, topics: 0, questions: 0, sentences: 0 };
 const xs = new Map();
 
-for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.txt')).sort()) {
+for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.txt') && !f.endsWith('.vocab.txt')).sort()) {
   const lines = fs.readFileSync(path.join(SRC, f), 'utf8').split('\n');
   let doc, topic, question;
   lines.forEach((raw, i) => {
@@ -90,6 +95,38 @@ for (const d of docs) {
   }
 }
 
+/* ---------- 단어장 ---------- */
+const POS = ['명', '동', '형', '부', '구', '접', '전'];
+const vocabStats = [];
+for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.vocab.txt')).sort()) {
+  const lines = fs.readFileSync(path.join(SRC, f), 'utf8').split('\n');
+  let doc, group;
+  const seen = new Map();
+  lines.forEach((raw, i) => {
+    const line = raw.trim();
+    const at = `${f}:${i + 1}`;
+    if (!line || line.startsWith('#')) return;
+    if (line.startsWith('@file ')) {
+      doc = { file: line.slice(6).trim(), json: { groups: [] } };
+      docs.push(doc);
+      vocabStats.push(doc);
+    } else if (line.startsWith('G ')) {
+      const [id, name, desc] = line.slice(2).split(' | ').map((x) => x.trim());
+      group = { id, name, desc: desc ?? '', words: [] };
+      doc.json.groups.push(group);
+    } else {
+      const parts = line.split(' | ').map((x) => x.trim());
+      if (parts.length !== 5 || parts.some((x) => !x)) return errors.push(`${at} 칸이 5개가 아니에요: ${line}`);
+      const [w, pos, ko, ex, exKo] = parts;
+      if (!POS.includes(pos)) errors.push(`${at} 품사 오류: ${pos}`);
+      const id = w.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      if (seen.has(id)) errors.push(`${at} 단어 중복: ${w} (${seen.get(id)})`);
+      seen.set(id, at);
+      group.words.push({ id, w, pos, ko, ex, exKo });
+    }
+  });
+}
+
 if (errors.length) {
   console.error([...new Set(errors)].join('\n'));
   process.exit(1);
@@ -99,5 +136,8 @@ for (const d of docs) {
   stats.files++;
 }
 console.log(stats);
+for (const d of vocabStats)
+  console.log(`${d.file}: ${d.json.groups.length}개 그룹, ${d.json.groups.reduce((n, g) => n + g.words.length, 0)}단어`,
+    d.json.groups.map((g) => `${g.name} ${g.words.length}`).join(' · '));
 console.log('만능 표현', xs.size, '개:');
 for (const [x, n] of [...xs].sort((a, b) => b[1] - a[1])) console.log(`  ${n}× ${x}`);

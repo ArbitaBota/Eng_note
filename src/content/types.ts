@@ -54,3 +54,41 @@ export interface PartContent {
   roles: Record<string, string>;
   frames: Record<string, string>;
 }
+
+/* ---------- 단어장 (보카) ---------- */
+
+export interface VocabWord {
+  /** 파트 안에서 유일한 id (단어를 소문자·하이픈으로) */
+  id: string;
+  /** 단어·표현 */
+  w: string;
+  /** 품사: 명 동 형 부 구 접 전 */
+  pos: string;
+  ko: string;
+  ex: string;
+  exKo: string;
+}
+
+export interface VocabGroup {
+  id: string;
+  name: string;
+  desc?: string;
+  words: VocabWord[];
+}
+
+export interface VocabFile {
+  groups: VocabGroup[];
+}
+
+export interface PartVocab {
+  partId: string;
+  groups: VocabGroup[];
+}
+
+/** 앱 안에서 쓰는 단어 (위치 정보 포함). 학습 기록 키는 `{파트id}:{단어id}` */
+export interface WordRef {
+  key: string;
+  partId: string;
+  groupId: string;
+  word: VocabWord;
+}

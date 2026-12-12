@@ -1,0 +1,4426 @@
+{
+  "groups": [
+    {
+      "id": "intro",
+      "name": "자기소개·성격",
+      "desc": "나와 내 일상을 소개할 때",
+      "words": [
+        {
+          "id": "outgoing",
+          "w": "outgoing",
+          "pos": "형",
+          "ko": "외향적인, 사교적인",
+          "ex": "I am outgoing, so I make friends easily.",
+          "exKo": "저는 외향적이라 친구를 쉽게 사귀어요."
+        },
+        {
+          "id": "introverted",
+          "w": "introverted",
+          "pos": "형",
+          "ko": "내향적인",
+          "ex": "I am a little introverted, but I enjoy small gatherings.",
+          "exKo": "조금 내향적이지만 작은 모임은 좋아해요."
+        },
+        {
+          "id": "laid-back",
+          "w": "laid-back",
+          "pos": "형",
+          "ko": "느긋한, 여유로운",
+          "ex": "My friends say I am pretty laid-back.",
+          "exKo": "친구들은 제가 꽤 느긋하다고 해요."
+        },
+        {
+          "id": "easygoing",
+          "w": "easygoing",
+          "pos": "형",
+          "ko": "무던한, 털털한",
+          "ex": "I am easygoing, so I get along with everyone.",
+          "exKo": "저는 무던해서 누구와도 잘 지내요."
+        },
+        {
+          "id": "active",
+          "w": "active",
+          "pos": "형",
+          "ko": "활동적인",
+          "ex": "I try to stay active on weekends.",
+          "exKo": "주말에는 활동적으로 지내려고 해요."
+        },
+        {
+          "id": "hardworking",
+          "w": "hardworking",
+          "pos": "형",
+          "ko": "성실한, 부지런한",
+          "ex": "My coworkers think I am hardworking.",
+          "exKo": "동료들은 제가 성실하다고 생각해요."
+        },
+        {
+          "id": "curious",
+          "w": "curious",
+          "pos": "형",
+          "ko": "호기심이 많은",
+          "ex": "I am curious about new places.",
+          "exKo": "저는 새로운 장소에 호기심이 많아요."
+        },
+        {
+          "id": "responsible",
+          "w": "responsible",
+          "pos": "형",
+          "ko": "책임감 있는",
+          "ex": "I am a responsible person, so I always keep my promises.",
+          "exKo": "저는 책임감 있는 사람이라 약속을 꼭 지켜요."
+        },
+        {
+          "id": "patient",
+          "w": "patient",
+          "pos": "형",
+          "ko": "참을성 있는",
+          "ex": "You have to be patient when you learn a language.",
+          "exKo": "언어를 배울 때는 참을성이 있어야 해요."
+        },
+        {
+          "id": "cheerful",
+          "w": "cheerful",
+          "pos": "형",
+          "ko": "쾌활한, 밝은",
+          "ex": "People say I have a cheerful personality.",
+          "exKo": "사람들은 제 성격이 밝다고 해요."
+        },
+        {
+          "id": "shy",
+          "w": "shy",
+          "pos": "형",
+          "ko": "수줍음을 타는",
+          "ex": "I was shy when I was a child.",
+          "exKo": "어렸을 때는 수줍음이 많았어요."
+        },
+        {
+          "id": "personality",
+          "w": "personality",
+          "pos": "명",
+          "ko": "성격",
+          "ex": "My personality is similar to my dad's.",
+          "exKo": "제 성격은 아빠랑 비슷해요."
+        },
+        {
+          "id": "get-along-with",
+          "w": "get along with",
+          "pos": "구",
+          "ko": "~와 잘 지내다",
+          "ex": "I get along with my coworkers.",
+          "exKo": "저는 동료들과 잘 지내요."
+        },
+        {
+          "id": "office-worker",
+          "w": "office worker",
+          "pos": "명",
+          "ko": "회사원",
+          "ex": "I have been an office worker for three years.",
+          "exKo": "저는 3년째 회사원이에요."
+        },
+        {
+          "id": "coworker",
+          "w": "coworker",
+          "pos": "명",
+          "ko": "직장 동료",
+          "ex": "I often have lunch with my coworkers.",
+          "exKo": "동료들과 자주 점심을 먹어요."
+        },
+        {
+          "id": "company",
+          "w": "company",
+          "pos": "명",
+          "ko": "회사",
+          "ex": "I work for a small IT company.",
+          "exKo": "작은 IT 회사에서 일해요."
+        },
+        {
+          "id": "be-in-charge-of",
+          "w": "be in charge of",
+          "pos": "구",
+          "ko": "~을 담당하다",
+          "ex": "I am in charge of marketing.",
+          "exKo": "저는 마케팅을 담당하고 있어요."
+        },
+        {
+          "id": "graduate",
+          "w": "graduate",
+          "pos": "동",
+          "ko": "졸업하다",
+          "ex": "I graduated from college two years ago.",
+          "exKo": "2년 전에 대학을 졸업했어요."
+        },
+        {
+          "id": "major",
+          "w": "major",
+          "pos": "명",
+          "ko": "전공",
+          "ex": "My major was business.",
+          "exKo": "제 전공은 경영학이었어요."
+        },
+        {
+          "id": "hometown",
+          "w": "hometown",
+          "pos": "명",
+          "ko": "고향",
+          "ex": "My hometown is a small city in the south.",
+          "exKo": "제 고향은 남쪽의 작은 도시예요."
+        },
+        {
+          "id": "grow-up",
+          "w": "grow up",
+          "pos": "구",
+          "ko": "자라다",
+          "ex": "I grew up in the countryside.",
+          "exKo": "저는 시골에서 자랐어요."
+        },
+        {
+          "id": "hobby",
+          "w": "hobby",
+          "pos": "명",
+          "ko": "취미",
+          "ex": "My hobby is watching movies.",
+          "exKo": "제 취미는 영화 보기예요."
+        },
+        {
+          "id": "free-time",
+          "w": "free time",
+          "pos": "명",
+          "ko": "여가 시간",
+          "ex": "In my free time, I read books.",
+          "exKo": "여가 시간에는 책을 읽어요."
+        },
+        {
+          "id": "stay-in-shape",
+          "w": "stay in shape",
+          "pos": "구",
+          "ko": "건강·몸매를 유지하다",
+          "ex": "I go jogging to stay in shape.",
+          "exKo": "건강을 유지하려고 조깅을 해요."
+        },
+        {
+          "id": "commute",
+          "w": "commute",
+          "pos": "동",
+          "ko": "통근하다",
+          "ex": "I commute to work by subway.",
+          "exKo": "지하철로 출퇴근해요."
+        },
+        {
+          "id": "live-with",
+          "w": "live with",
+          "pos": "구",
+          "ko": "~와 함께 살다",
+          "ex": "I live with my parents and my younger brother.",
+          "exKo": "부모님, 남동생과 함께 살아요."
+        },
+        {
+          "id": "single",
+          "w": "single",
+          "pos": "형",
+          "ko": "미혼인, 혼자인",
+          "ex": "I am single, so I have a lot of free time.",
+          "exKo": "미혼이라 여가 시간이 많아요."
+        },
+        {
+          "id": "busy",
+          "w": "busy",
+          "pos": "형",
+          "ko": "바쁜",
+          "ex": "I am usually busy on weekdays.",
+          "exKo": "평일에는 보통 바빠요."
+        },
+        {
+          "id": "the-kind-of-person-who",
+          "w": "the kind of person who",
+          "pos": "구",
+          "ko": "~하는 타입의 사람",
+          "ex": "I am the kind of person who plans everything.",
+          "exKo": "저는 모든 걸 계획하는 타입이에요."
+        },
+        {
+          "id": "nice-to-meet-you",
+          "w": "nice to meet you",
+          "pos": "구",
+          "ko": "만나서 반가워요",
+          "ex": "Hi, nice to meet you. My name is [NAME].",
+          "exKo": "안녕하세요, 만나서 반가워요. 제 이름은 [NAME]이에요."
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name": "집·집안일",
+      "desc": "집 묘사, 집에서의 루틴",
+      "words": [
+        {
+          "id": "apartment",
+          "w": "apartment",
+          "pos": "명",
+          "ko": "아파트",
+          "ex": "I live in an apartment near the station.",
+          "exKo": "역 근처 아파트에 살아요."
+        },
+        {
+          "id": "floor",
+          "w": "floor",
+          "pos": "명",
+          "ko": "층; 바닥",
+          "ex": "My apartment is on the fifth floor.",
+          "exKo": "우리 집은 5층이에요."
+        },
+        {
+          "id": "living-room",
+          "w": "living room",
+          "pos": "명",
+          "ko": "거실",
+          "ex": "We watch TV together in the living room.",
+          "exKo": "거실에서 같이 TV를 봐요."
+        },
+        {
+          "id": "bedroom",
+          "w": "bedroom",
+          "pos": "명",
+          "ko": "침실",
+          "ex": "My bedroom is small but cozy.",
+          "exKo": "제 침실은 작지만 아늑해요."
+        },
+        {
+          "id": "kitchen",
+          "w": "kitchen",
+          "pos": "명",
+          "ko": "부엌",
+          "ex": "The kitchen is next to the living room.",
+          "exKo": "부엌은 거실 옆에 있어요."
+        },
+        {
+          "id": "bathroom",
+          "w": "bathroom",
+          "pos": "명",
+          "ko": "화장실, 욕실",
+          "ex": "We have two bathrooms.",
+          "exKo": "화장실이 두 개 있어요."
+        },
+        {
+          "id": "balcony",
+          "w": "balcony",
+          "pos": "명",
+          "ko": "발코니, 베란다",
+          "ex": "I grow some plants on the balcony.",
+          "exKo": "베란다에서 식물을 키워요."
+        },
+        {
+          "id": "furniture",
+          "w": "furniture",
+          "pos": "명",
+          "ko": "가구",
+          "ex": "I bought new furniture last year.",
+          "exKo": "작년에 새 가구를 샀어요."
+        },
+        {
+          "id": "sofa",
+          "w": "sofa",
+          "pos": "명",
+          "ko": "소파",
+          "ex": "I like lying on the sofa after work.",
+          "exKo": "퇴근 후에 소파에 누워 있는 걸 좋아해요."
+        },
+        {
+          "id": "closet",
+          "w": "closet",
+          "pos": "명",
+          "ko": "옷장, 붙박이장",
+          "ex": "My closet is full of clothes.",
+          "exKo": "제 옷장은 옷으로 가득해요."
+        },
+        {
+          "id": "bookshelf",
+          "w": "bookshelf",
+          "pos": "명",
+          "ko": "책장",
+          "ex": "There is a bookshelf next to my desk.",
+          "exKo": "책상 옆에 책장이 있어요."
+        },
+        {
+          "id": "spacious",
+          "w": "spacious",
+          "pos": "형",
+          "ko": "넓은",
+          "ex": "The living room is bright and spacious.",
+          "exKo": "거실이 밝고 넓어요."
+        },
+        {
+          "id": "cozy",
+          "w": "cozy",
+          "pos": "형",
+          "ko": "아늑한",
+          "ex": "My room is small but cozy.",
+          "exKo": "제 방은 작지만 아늑해요."
+        },
+        {
+          "id": "neighborhood",
+          "w": "neighborhood",
+          "pos": "명",
+          "ko": "동네",
+          "ex": "My neighborhood is quiet and safe.",
+          "exKo": "우리 동네는 조용하고 안전해요."
+        },
+        {
+          "id": "neighbor",
+          "w": "neighbor",
+          "pos": "명",
+          "ko": "이웃 사람",
+          "ex": "My neighbors are very friendly.",
+          "exKo": "이웃들이 아주 친절해요."
+        },
+        {
+          "id": "move",
+          "w": "move",
+          "pos": "동",
+          "ko": "이사하다",
+          "ex": "We moved to this apartment five years ago.",
+          "exKo": "5년 전에 이 아파트로 이사 왔어요."
+        },
+        {
+          "id": "rent",
+          "w": "rent",
+          "pos": "명",
+          "ko": "집세, 월세",
+          "ex": "The rent in Seoul is very expensive.",
+          "exKo": "서울은 월세가 아주 비싸요."
+        },
+        {
+          "id": "decorate",
+          "w": "decorate",
+          "pos": "동",
+          "ko": "꾸미다, 장식하다",
+          "ex": "I decorated my room with posters.",
+          "exKo": "포스터로 방을 꾸몄어요."
+        },
+        {
+          "id": "renovate",
+          "w": "renovate",
+          "pos": "동",
+          "ko": "리모델링하다, 보수하다",
+          "ex": "We renovated the kitchen last year.",
+          "exKo": "작년에 부엌을 리모델링했어요."
+        },
+        {
+          "id": "do-the-dishes",
+          "w": "do the dishes",
+          "pos": "구",
+          "ko": "설거지하다",
+          "ex": "I do the dishes after dinner.",
+          "exKo": "저녁 먹고 설거지를 해요."
+        },
+        {
+          "id": "do-the-laundry",
+          "w": "do the laundry",
+          "pos": "구",
+          "ko": "빨래하다",
+          "ex": "I do the laundry on Saturdays.",
+          "exKo": "토요일마다 빨래를 해요."
+        },
+        {
+          "id": "vacuum",
+          "w": "vacuum",
+          "pos": "동",
+          "ko": "청소기를 돌리다",
+          "ex": "I vacuum the floor twice a week.",
+          "exKo": "일주일에 두 번 청소기를 돌려요."
+        },
+        {
+          "id": "take-out-the-trash",
+          "w": "take out the trash",
+          "pos": "구",
+          "ko": "쓰레기를 내다 버리다",
+          "ex": "It is my job to take out the trash.",
+          "exKo": "쓰레기 버리는 건 제 일이에요."
+        },
+        {
+          "id": "tidy-up",
+          "w": "tidy up",
+          "pos": "구",
+          "ko": "정리하다",
+          "ex": "I tidy up my room every morning.",
+          "exKo": "매일 아침 방을 정리해요."
+        },
+        {
+          "id": "chore",
+          "w": "chore",
+          "pos": "명",
+          "ko": "집안일",
+          "ex": "We share the chores at home.",
+          "exKo": "집안일은 나눠서 해요."
+        },
+        {
+          "id": "messy",
+          "w": "messy",
+          "pos": "형",
+          "ko": "지저분한, 어질러진",
+          "ex": "My room gets messy when I am busy.",
+          "exKo": "바쁠 때는 방이 지저분해져요."
+        },
+        {
+          "id": "air-conditioner",
+          "w": "air conditioner",
+          "pos": "명",
+          "ko": "에어컨",
+          "ex": "We turn on the air conditioner in summer.",
+          "exKo": "여름에는 에어컨을 켜요."
+        },
+        {
+          "id": "fridge",
+          "w": "fridge",
+          "pos": "명",
+          "ko": "냉장고",
+          "ex": "The fridge is always full of food.",
+          "exKo": "냉장고는 항상 음식으로 가득해요."
+        },
+        {
+          "id": "washing-machine",
+          "w": "washing machine",
+          "pos": "명",
+          "ko": "세탁기",
+          "ex": "Our washing machine broke last week.",
+          "exKo": "지난주에 세탁기가 고장 났어요."
+        },
+        {
+          "id": "view",
+          "w": "view",
+          "pos": "명",
+          "ko": "전망, 경치",
+          "ex": "I can see a nice view from my window.",
+          "exKo": "창문에서 멋진 경치가 보여요."
+        },
+        {
+          "id": "quiet",
+          "w": "quiet",
+          "pos": "형",
+          "ko": "조용한",
+          "ex": "My street is quiet at night.",
+          "exKo": "우리 동네 길은 밤에 조용해요."
+        },
+        {
+          "id": "convenient",
+          "w": "convenient",
+          "pos": "형",
+          "ko": "편리한",
+          "ex": "My home is convenient because it is near the subway.",
+          "exKo": "지하철이 가까워서 우리 집은 편리해요."
+        },
+        {
+          "id": "in-front-of",
+          "w": "in front of",
+          "pos": "구",
+          "ko": "~ 앞에",
+          "ex": "There is a big TV in front of the sofa.",
+          "exKo": "소파 앞에 큰 TV가 있어요."
+        },
+        {
+          "id": "next-to",
+          "w": "next to",
+          "pos": "구",
+          "ko": "~ 옆에",
+          "ex": "My desk is next to the window.",
+          "exKo": "제 책상은 창문 옆에 있어요."
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "name": "영화·드라마",
+      "desc": "좋아하는 영화, 영화 보는 습관",
+      "words": [
+        {
+          "id": "genre",
+          "w": "genre",
+          "pos": "명",
+          "ko": "장르",
+          "ex": "My favorite genre is comedy.",
+          "exKo": "제가 좋아하는 장르는 코미디예요."
+        },
+        {
+          "id": "action-movie",
+          "w": "action movie",
+          "pos": "명",
+          "ko": "액션 영화",
+          "ex": "Action movies help me relieve stress.",
+          "exKo": "액션 영화는 스트레스 푸는 데 도움이 돼요."
+        },
+        {
+          "id": "horror-movie",
+          "w": "horror movie",
+          "pos": "명",
+          "ko": "공포 영화",
+          "ex": "I cannot watch horror movies alone.",
+          "exKo": "공포 영화는 혼자 못 봐요."
+        },
+        {
+          "id": "romantic-comedy",
+          "w": "romantic comedy",
+          "pos": "명",
+          "ko": "로맨틱 코미디",
+          "ex": "I watch romantic comedies when I feel down.",
+          "exKo": "기분이 처질 때 로맨틱 코미디를 봐요."
+        },
+        {
+          "id": "documentary",
+          "w": "documentary",
+          "pos": "명",
+          "ko": "다큐멘터리",
+          "ex": "I watched a documentary about the ocean.",
+          "exKo": "바다에 관한 다큐멘터리를 봤어요."
+        },
+        {
+          "id": "movie-theater",
+          "w": "movie theater",
+          "pos": "명",
+          "ko": "영화관",
+          "ex": "The movie theater is in the shopping mall.",
+          "exKo": "영화관은 쇼핑몰 안에 있어요."
+        },
+        {
+          "id": "actor",
+          "w": "actor",
+          "pos": "명",
+          "ko": "배우",
+          "ex": "My favorite actor is very funny.",
+          "exKo": "제가 좋아하는 배우는 아주 웃겨요."
+        },
+        {
+          "id": "director",
+          "w": "director",
+          "pos": "명",
+          "ko": "감독",
+          "ex": "The director is famous for his unique style.",
+          "exKo": "그 감독은 독특한 스타일로 유명해요."
+        },
+        {
+          "id": "plot",
+          "w": "plot",
+          "pos": "명",
+          "ko": "줄거리",
+          "ex": "The plot was hard to understand.",
+          "exKo": "줄거리가 이해하기 어려웠어요."
+        },
+        {
+          "id": "ending",
+          "w": "ending",
+          "pos": "명",
+          "ko": "결말",
+          "ex": "I did not expect the ending at all.",
+          "exKo": "결말을 전혀 예상하지 못했어요."
+        },
+        {
+          "id": "scene",
+          "w": "scene",
+          "pos": "명",
+          "ko": "장면",
+          "ex": "The last scene made me cry.",
+          "exKo": "마지막 장면에서 울었어요."
+        },
+        {
+          "id": "character",
+          "w": "character",
+          "pos": "명",
+          "ko": "등장인물",
+          "ex": "The main character is a young doctor.",
+          "exKo": "주인공은 젊은 의사예요."
+        },
+        {
+          "id": "review",
+          "w": "review",
+          "pos": "명",
+          "ko": "후기, 평",
+          "ex": "I always check the reviews before I watch a movie.",
+          "exKo": "영화 보기 전에 항상 후기를 확인해요."
+        },
+        {
+          "id": "book-tickets",
+          "w": "book tickets",
+          "pos": "구",
+          "ko": "표를 예매하다",
+          "ex": "I book tickets on an app.",
+          "exKo": "앱으로 표를 예매해요."
+        },
+        {
+          "id": "seat",
+          "w": "seat",
+          "pos": "명",
+          "ko": "좌석",
+          "ex": "I like to sit in the middle seats.",
+          "exKo": "가운데 좌석에 앉는 걸 좋아해요."
+        },
+        {
+          "id": "popcorn",
+          "w": "popcorn",
+          "pos": "명",
+          "ko": "팝콘",
+          "ex": "I always buy popcorn at the theater.",
+          "exKo": "영화관에서 항상 팝콘을 사요."
+        },
+        {
+          "id": "release",
+          "w": "release",
+          "pos": "동",
+          "ko": "개봉하다, 공개하다",
+          "ex": "The movie was released last month.",
+          "exKo": "그 영화는 지난달에 개봉했어요."
+        },
+        {
+          "id": "streaming-service",
+          "w": "streaming service",
+          "pos": "명",
+          "ko": "스트리밍 서비스",
+          "ex": "These days, I use streaming services like Netflix.",
+          "exKo": "요즘은 넷플릭스 같은 스트리밍 서비스를 써요."
+        },
+        {
+          "id": "binge-watch",
+          "w": "binge-watch",
+          "pos": "동",
+          "ko": "몰아 보다",
+          "ex": "I binge-watched a drama all weekend.",
+          "exKo": "주말 내내 드라마를 몰아 봤어요."
+        },
+        {
+          "id": "episode",
+          "w": "episode",
+          "pos": "명",
+          "ko": "(드라마) 회, 편",
+          "ex": "I watch one episode every night.",
+          "exKo": "매일 밤 한 편씩 봐요."
+        },
+        {
+          "id": "subtitles",
+          "w": "subtitles",
+          "pos": "명",
+          "ko": "자막",
+          "ex": "I watch American dramas with English subtitles.",
+          "exKo": "미국 드라마를 영어 자막으로 봐요."
+        },
+        {
+          "id": "special-effects",
+          "w": "special effects",
+          "pos": "명",
+          "ko": "특수 효과",
+          "ex": "The special effects were amazing.",
+          "exKo": "특수 효과가 굉장했어요."
+        },
+        {
+          "id": "touching",
+          "w": "touching",
+          "pos": "형",
+          "ko": "감동적인",
+          "ex": "It was a touching story about a family.",
+          "exKo": "가족에 관한 감동적인 이야기였어요."
+        },
+        {
+          "id": "boring",
+          "w": "boring",
+          "pos": "형",
+          "ko": "지루한",
+          "ex": "The first half was a little boring.",
+          "exKo": "전반부는 조금 지루했어요."
+        },
+        {
+          "id": "thrilling",
+          "w": "thrilling",
+          "pos": "형",
+          "ko": "스릴 넘치는",
+          "ex": "The car chase was really thrilling.",
+          "exKo": "자동차 추격 장면이 정말 스릴 넘쳤어요."
+        },
+        {
+          "id": "be-based-on",
+          "w": "be based on",
+          "pos": "구",
+          "ko": "~을 바탕으로 하다",
+          "ex": "The movie is based on a true story.",
+          "exKo": "그 영화는 실화를 바탕으로 해요."
+        },
+        {
+          "id": "recommend",
+          "w": "recommend",
+          "pos": "동",
+          "ko": "추천하다",
+          "ex": "I highly recommend this movie.",
+          "exKo": "이 영화를 강력 추천해요."
+        },
+        {
+          "id": "sold-out",
+          "w": "sold out",
+          "pos": "형",
+          "ko": "매진된",
+          "ex": "The tickets were sold out in minutes.",
+          "exKo": "표가 몇 분 만에 매진됐어요."
+        }
+      ]
+    },
+    {
+      "id": "park",
+      "name": "공원·자연",
+      "desc": "공원 묘사, 공원에서 하는 일",
+      "words": [
+        {
+          "id": "park",
+          "w": "park",
+          "pos": "명",
+          "ko": "공원",
+          "ex": "There is a big park near my house.",
+          "exKo": "집 근처에 큰 공원이 있어요."
+        },
+        {
+          "id": "trail",
+          "w": "trail",
+          "pos": "명",
+          "ko": "산책로, 오솔길",
+          "ex": "I walk along the trail every morning.",
+          "exKo": "매일 아침 산책로를 따라 걸어요."
+        },
+        {
+          "id": "lake",
+          "w": "lake",
+          "pos": "명",
+          "ko": "호수",
+          "ex": "There is a lake in the middle of the park.",
+          "exKo": "공원 가운데에 호수가 있어요."
+        },
+        {
+          "id": "bench",
+          "w": "bench",
+          "pos": "명",
+          "ko": "벤치",
+          "ex": "I sat on a bench and read a book.",
+          "exKo": "벤치에 앉아서 책을 읽었어요."
+        },
+        {
+          "id": "fountain",
+          "w": "fountain",
+          "pos": "명",
+          "ko": "분수",
+          "ex": "Kids play near the fountain in summer.",
+          "exKo": "여름엔 아이들이 분수 근처에서 놀아요."
+        },
+        {
+          "id": "playground",
+          "w": "playground",
+          "pos": "명",
+          "ko": "놀이터",
+          "ex": "There is a playground for children.",
+          "exKo": "아이들을 위한 놀이터가 있어요."
+        },
+        {
+          "id": "picnic",
+          "w": "picnic",
+          "pos": "명",
+          "ko": "소풍, 피크닉",
+          "ex": "We had a picnic under the trees.",
+          "exKo": "나무 아래서 피크닉을 했어요."
+        },
+        {
+          "id": "mat",
+          "w": "mat",
+          "pos": "명",
+          "ko": "돗자리",
+          "ex": "Do not forget to bring a mat.",
+          "exKo": "돗자리 가져오는 거 잊지 마."
+        },
+        {
+          "id": "grass",
+          "w": "grass",
+          "pos": "명",
+          "ko": "잔디, 풀",
+          "ex": "People lie on the grass and relax.",
+          "exKo": "사람들이 잔디에 누워 쉬어요."
+        },
+        {
+          "id": "cherry-blossoms",
+          "w": "cherry blossoms",
+          "pos": "명",
+          "ko": "벚꽃",
+          "ex": "The cherry blossoms are beautiful in April.",
+          "exKo": "4월에는 벚꽃이 아름다워요."
+        },
+        {
+          "id": "fresh-air",
+          "w": "fresh air",
+          "pos": "명",
+          "ko": "신선한 공기",
+          "ex": "I go to the park to get some fresh air.",
+          "exKo": "바람 쐬러 공원에 가요."
+        },
+        {
+          "id": "nature",
+          "w": "nature",
+          "pos": "명",
+          "ko": "자연",
+          "ex": "I feel relaxed when I am close to nature.",
+          "exKo": "자연 가까이 있으면 마음이 편해요."
+        },
+        {
+          "id": "peaceful",
+          "w": "peaceful",
+          "pos": "형",
+          "ko": "평화로운",
+          "ex": "The park is peaceful in the early morning.",
+          "exKo": "이른 아침의 공원은 평화로워요."
+        },
+        {
+          "id": "crowded",
+          "w": "crowded",
+          "pos": "형",
+          "ko": "붐비는",
+          "ex": "The park gets crowded on weekends.",
+          "exKo": "주말엔 공원이 붐벼요."
+        },
+        {
+          "id": "walk-my-dog",
+          "w": "walk my dog",
+          "pos": "구",
+          "ko": "개를 산책시키다",
+          "ex": "I walk my dog in the park every evening.",
+          "exKo": "매일 저녁 공원에서 개를 산책시켜요."
+        },
+        {
+          "id": "ride-a-bike",
+          "w": "ride a bike",
+          "pos": "구",
+          "ko": "자전거를 타다",
+          "ex": "Many people ride bikes along the river.",
+          "exKo": "많은 사람들이 강을 따라 자전거를 타요."
+        },
+        {
+          "id": "rent-a-bike",
+          "w": "rent a bike",
+          "pos": "구",
+          "ko": "자전거를 빌리다",
+          "ex": "You can rent a bike at the entrance.",
+          "exKo": "입구에서 자전거를 빌릴 수 있어요."
+        },
+        {
+          "id": "entrance",
+          "w": "entrance",
+          "pos": "명",
+          "ko": "입구",
+          "ex": "Let's meet at the main entrance.",
+          "exKo": "정문에서 만나자."
+        },
+        {
+          "id": "feed",
+          "w": "feed",
+          "pos": "동",
+          "ko": "먹이를 주다",
+          "ex": "Children like to feed the ducks.",
+          "exKo": "아이들은 오리에게 먹이 주는 걸 좋아해요."
+        },
+        {
+          "id": "clear-my-mind",
+          "w": "clear my mind",
+          "pos": "구",
+          "ko": "머리를 식히다",
+          "ex": "Walking in the park helps me clear my mind.",
+          "exKo": "공원을 걸으면 머리가 맑아져요."
+        },
+        {
+          "id": "hang-out",
+          "w": "hang out",
+          "pos": "구",
+          "ko": "어울려 놀다",
+          "ex": "I hang out with my friends at the park.",
+          "exKo": "공원에서 친구들이랑 놀아요."
+        },
+        {
+          "id": "outdoor",
+          "w": "outdoor",
+          "pos": "형",
+          "ko": "야외의",
+          "ex": "There is an outdoor concert in the park.",
+          "exKo": "공원에서 야외 콘서트가 있어요."
+        },
+        {
+          "id": "scenery",
+          "w": "scenery",
+          "pos": "명",
+          "ko": "경치, 풍경",
+          "ex": "The scenery was amazing in the fall.",
+          "exKo": "가을엔 경치가 끝내줬어요."
+        },
+        {
+          "id": "river",
+          "w": "river",
+          "pos": "명",
+          "ko": "강",
+          "ex": "The park is right next to the river.",
+          "exKo": "공원은 강 바로 옆에 있어요."
+        },
+        {
+          "id": "bloom",
+          "w": "bloom",
+          "pos": "동",
+          "ko": "(꽃이) 피다",
+          "ex": "Flowers bloom everywhere in the spring.",
+          "exKo": "봄에는 곳곳에 꽃이 펴요."
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "카페·음식",
+      "desc": "카페 묘사, 주문, 먹는 것",
+      "words": [
+        {
+          "id": "cafe",
+          "w": "cafe",
+          "pos": "명",
+          "ko": "카페",
+          "ex": "I go to a cafe almost every day.",
+          "exKo": "거의 매일 카페에 가요."
+        },
+        {
+          "id": "order",
+          "w": "order",
+          "pos": "동",
+          "ko": "주문하다",
+          "ex": "I usually order an iced Americano.",
+          "exKo": "보통 아이스 아메리카노를 시켜요."
+        },
+        {
+          "id": "menu",
+          "w": "menu",
+          "pos": "명",
+          "ko": "메뉴",
+          "ex": "The menu changes every season.",
+          "exKo": "메뉴가 계절마다 바뀌어요."
+        },
+        {
+          "id": "barista",
+          "w": "barista",
+          "pos": "명",
+          "ko": "바리스타",
+          "ex": "The barista remembers my order.",
+          "exKo": "바리스타가 제 주문을 기억해요."
+        },
+        {
+          "id": "latte",
+          "w": "latte",
+          "pos": "명",
+          "ko": "라떼",
+          "ex": "Their vanilla latte is the best.",
+          "exKo": "그 집 바닐라 라떼가 최고예요."
+        },
+        {
+          "id": "dessert",
+          "w": "dessert",
+          "pos": "명",
+          "ko": "디저트",
+          "ex": "I sometimes order cake for dessert.",
+          "exKo": "가끔 디저트로 케이크를 시켜요."
+        },
+        {
+          "id": "atmosphere",
+          "w": "atmosphere",
+          "pos": "명",
+          "ko": "분위기",
+          "ex": "I love the atmosphere of this cafe.",
+          "exKo": "이 카페 분위기가 정말 좋아요."
+        },
+        {
+          "id": "interior",
+          "w": "interior",
+          "pos": "명",
+          "ko": "인테리어, 내부",
+          "ex": "The interior is simple and modern.",
+          "exKo": "인테리어가 심플하고 모던해요."
+        },
+        {
+          "id": "take-out",
+          "w": "take out",
+          "pos": "구",
+          "ko": "포장해 가다",
+          "ex": "I usually take out my coffee in the morning.",
+          "exKo": "아침엔 보통 커피를 포장해 가요."
+        },
+        {
+          "id": "for-here-or-to-go",
+          "w": "for here or to go",
+          "pos": "구",
+          "ko": "드시고 가세요, 가져가세요?",
+          "ex": "The cashier asked, \"For here or to go?\"",
+          "exKo": "점원이 \"드시고 가세요, 가져가세요?\" 하고 물었어요."
+        },
+        {
+          "id": "refill",
+          "w": "refill",
+          "pos": "명",
+          "ko": "리필",
+          "ex": "This cafe gives free refills.",
+          "exKo": "이 카페는 무료 리필을 해 줘요."
+        },
+        {
+          "id": "kiosk",
+          "w": "kiosk",
+          "pos": "명",
+          "ko": "키오스크, 무인 주문기",
+          "ex": "You have to order at the kiosk.",
+          "exKo": "키오스크에서 주문해야 해요."
+        },
+        {
+          "id": "loyalty-card",
+          "w": "loyalty card",
+          "pos": "명",
+          "ko": "적립 카드",
+          "ex": "I got a free drink with my loyalty card.",
+          "exKo": "적립 카드로 음료 한 잔을 무료로 받았어요."
+        },
+        {
+          "id": "caffeine",
+          "w": "caffeine",
+          "pos": "명",
+          "ko": "카페인",
+          "ex": "I cannot sleep if I drink too much caffeine.",
+          "exKo": "카페인을 너무 많이 마시면 잠을 못 자요."
+        },
+        {
+          "id": "decaf",
+          "w": "decaf",
+          "pos": "명",
+          "ko": "디카페인 커피",
+          "ex": "I drink decaf in the evening.",
+          "exKo": "저녁엔 디카페인을 마셔요."
+        },
+        {
+          "id": "sweet",
+          "w": "sweet",
+          "pos": "형",
+          "ko": "단",
+          "ex": "This drink is too sweet for me.",
+          "exKo": "이 음료는 저한테 너무 달아요."
+        },
+        {
+          "id": "bitter",
+          "w": "bitter",
+          "pos": "형",
+          "ko": "쓴",
+          "ex": "Espresso is too bitter for me.",
+          "exKo": "에스프레소는 저한테 너무 써요."
+        },
+        {
+          "id": "franchise",
+          "w": "franchise",
+          "pos": "명",
+          "ko": "프랜차이즈, 체인점",
+          "ex": "There are many franchise cafes in Korea.",
+          "exKo": "한국엔 프랜차이즈 카페가 많아요."
+        },
+        {
+          "id": "plug",
+          "w": "plug",
+          "pos": "명",
+          "ko": "콘센트",
+          "ex": "I always look for a seat near a plug.",
+          "exKo": "항상 콘센트 근처 자리를 찾아요."
+        },
+        {
+          "id": "wi-fi",
+          "w": "Wi-Fi",
+          "pos": "명",
+          "ko": "와이파이",
+          "ex": "The Wi-Fi here is really fast.",
+          "exKo": "여기 와이파이가 정말 빨라요."
+        },
+        {
+          "id": "restaurant",
+          "w": "restaurant",
+          "pos": "명",
+          "ko": "식당",
+          "ex": "There are many restaurants near my office.",
+          "exKo": "회사 근처에 식당이 많아요."
+        },
+        {
+          "id": "delicious",
+          "w": "delicious",
+          "pos": "형",
+          "ko": "맛있는",
+          "ex": "The food was delicious and cheap.",
+          "exKo": "음식이 맛있고 쌌어요."
+        },
+        {
+          "id": "spicy",
+          "w": "spicy",
+          "pos": "형",
+          "ko": "매운",
+          "ex": "I love spicy Korean food.",
+          "exKo": "매운 한국 음식을 정말 좋아해요."
+        },
+        {
+          "id": "recipe",
+          "w": "recipe",
+          "pos": "명",
+          "ko": "요리법, 레시피",
+          "ex": "I found a new recipe online.",
+          "exKo": "온라인에서 새 레시피를 찾았어요."
+        },
+        {
+          "id": "cook",
+          "w": "cook",
+          "pos": "동",
+          "ko": "요리하다",
+          "ex": "I cook dinner at home on weekdays.",
+          "exKo": "평일엔 집에서 저녁을 해 먹어요."
+        },
+        {
+          "id": "eat-out",
+          "w": "eat out",
+          "pos": "구",
+          "ko": "외식하다",
+          "ex": "We eat out on special days.",
+          "exKo": "특별한 날에는 외식해요."
+        },
+        {
+          "id": "order-delivery",
+          "w": "order delivery",
+          "pos": "구",
+          "ko": "배달시키다",
+          "ex": "We order delivery when we are tired.",
+          "exKo": "피곤할 때는 배달시켜요."
+        },
+        {
+          "id": "grab-a-bite",
+          "w": "grab a bite",
+          "pos": "구",
+          "ko": "간단히 먹다",
+          "ex": "Let's grab a bite before the movie.",
+          "exKo": "영화 보기 전에 간단히 먹자."
+        },
+        {
+          "id": "catch-up",
+          "w": "catch up",
+          "pos": "구",
+          "ko": "밀린 얘기를 나누다",
+          "ex": "We meet at a cafe to catch up.",
+          "exKo": "밀린 얘기 하려고 카페에서 만나요."
+        },
+        {
+          "id": "study-at-a-cafe",
+          "w": "study at a cafe",
+          "pos": "구",
+          "ko": "카페에서 공부하다",
+          "ex": "Many students study at cafes.",
+          "exKo": "많은 학생들이 카페에서 공부해요."
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "name": "쇼핑",
+      "desc": "쇼핑 장소, 쇼핑 습관, 교환·환불",
+      "words": [
+        {
+          "id": "shopping-mall",
+          "w": "shopping mall",
+          "pos": "명",
+          "ko": "쇼핑몰",
+          "ex": "The shopping mall is always crowded on weekends.",
+          "exKo": "쇼핑몰은 주말에 항상 붐벼요."
+        },
+        {
+          "id": "department-store",
+          "w": "department store",
+          "pos": "명",
+          "ko": "백화점",
+          "ex": "Department stores are more expensive.",
+          "exKo": "백화점은 더 비싸요."
+        },
+        {
+          "id": "online-shopping",
+          "w": "online shopping",
+          "pos": "명",
+          "ko": "온라인 쇼핑",
+          "ex": "Online shopping is cheap and fast.",
+          "exKo": "온라인 쇼핑은 싸고 빨라요."
+        },
+        {
+          "id": "discount",
+          "w": "discount",
+          "pos": "명",
+          "ko": "할인",
+          "ex": "I got a 30 percent discount.",
+          "exKo": "30퍼센트 할인을 받았어요."
+        },
+        {
+          "id": "on-sale",
+          "w": "on sale",
+          "pos": "구",
+          "ko": "할인 중인",
+          "ex": "These shoes were on sale.",
+          "exKo": "이 신발은 할인 중이었어요."
+        },
+        {
+          "id": "price",
+          "w": "price",
+          "pos": "명",
+          "ko": "가격",
+          "ex": "The price was too high.",
+          "exKo": "가격이 너무 비쌌어요."
+        },
+        {
+          "id": "expensive",
+          "w": "expensive",
+          "pos": "형",
+          "ko": "비싼",
+          "ex": "The jacket was a little expensive.",
+          "exKo": "그 재킷은 좀 비쌌어요."
+        },
+        {
+          "id": "cheap",
+          "w": "cheap",
+          "pos": "형",
+          "ko": "싼",
+          "ex": "Clothes are cheaper online.",
+          "exKo": "옷은 온라인이 더 싸요."
+        },
+        {
+          "id": "reasonable",
+          "w": "reasonable",
+          "pos": "형",
+          "ko": "(가격이) 적당한, 합리적인",
+          "ex": "The prices here are reasonable.",
+          "exKo": "여기 가격은 합리적이에요."
+        },
+        {
+          "id": "try-on",
+          "w": "try on",
+          "pos": "구",
+          "ko": "입어 보다",
+          "ex": "I always try on clothes before I buy them.",
+          "exKo": "사기 전에 항상 옷을 입어 봐요."
+        },
+        {
+          "id": "fitting-room",
+          "w": "fitting room",
+          "pos": "명",
+          "ko": "탈의실",
+          "ex": "The fitting room is on the left.",
+          "exKo": "탈의실은 왼쪽에 있어요."
+        },
+        {
+          "id": "size",
+          "w": "size",
+          "pos": "명",
+          "ko": "사이즈",
+          "ex": "Do you have this in a smaller size?",
+          "exKo": "이거 더 작은 사이즈 있나요?"
+        },
+        {
+          "id": "look-around",
+          "w": "look around",
+          "pos": "구",
+          "ko": "둘러보다",
+          "ex": "I just looked around for an hour.",
+          "exKo": "한 시간 동안 그냥 둘러봤어요."
+        },
+        {
+          "id": "window-shop",
+          "w": "window-shop",
+          "pos": "동",
+          "ko": "아이쇼핑하다",
+          "ex": "I like to window-shop on weekends.",
+          "exKo": "주말엔 아이쇼핑하는 걸 좋아해요."
+        },
+        {
+          "id": "cashier",
+          "w": "cashier",
+          "pos": "명",
+          "ko": "계산원",
+          "ex": "The cashier was very kind.",
+          "exKo": "계산원이 아주 친절했어요."
+        },
+        {
+          "id": "receipt",
+          "w": "receipt",
+          "pos": "명",
+          "ko": "영수증",
+          "ex": "Keep the receipt in case you need a refund.",
+          "exKo": "환불이 필요할 수 있으니 영수증을 챙기세요."
+        },
+        {
+          "id": "refund",
+          "w": "refund",
+          "pos": "명",
+          "ko": "환불",
+          "ex": "I asked for a refund.",
+          "exKo": "환불을 요청했어요."
+        },
+        {
+          "id": "exchange",
+          "w": "exchange",
+          "pos": "동",
+          "ko": "교환하다",
+          "ex": "I exchanged the shirt for a bigger one.",
+          "exKo": "셔츠를 더 큰 걸로 교환했어요."
+        },
+        {
+          "id": "return",
+          "w": "return",
+          "pos": "동",
+          "ko": "반품하다",
+          "ex": "I returned the shoes because they were too small.",
+          "exKo": "너무 작아서 신발을 반품했어요."
+        },
+        {
+          "id": "delivery",
+          "w": "delivery",
+          "pos": "명",
+          "ko": "배송",
+          "ex": "The delivery took only one day.",
+          "exKo": "배송이 하루밖에 안 걸렸어요."
+        },
+        {
+          "id": "free-shipping",
+          "w": "free shipping",
+          "pos": "명",
+          "ko": "무료 배송",
+          "ex": "This store offers free shipping.",
+          "exKo": "이 가게는 무료 배송을 해 줘요."
+        },
+        {
+          "id": "shopping-list",
+          "w": "shopping list",
+          "pos": "명",
+          "ko": "쇼핑 목록",
+          "ex": "I make a shopping list before I go.",
+          "exKo": "가기 전에 쇼핑 목록을 만들어요."
+        },
+        {
+          "id": "spend-money",
+          "w": "spend money",
+          "pos": "구",
+          "ko": "돈을 쓰다",
+          "ex": "I try not to spend too much money.",
+          "exKo": "돈을 너무 많이 안 쓰려고 해요."
+        },
+        {
+          "id": "impulse-buy",
+          "w": "impulse buy",
+          "pos": "명",
+          "ko": "충동구매",
+          "ex": "That bag was an impulse buy.",
+          "exKo": "그 가방은 충동구매였어요."
+        },
+        {
+          "id": "brand",
+          "w": "brand",
+          "pos": "명",
+          "ko": "브랜드",
+          "ex": "I like sports brands.",
+          "exKo": "저는 스포츠 브랜드를 좋아해요."
+        },
+        {
+          "id": "clothes",
+          "w": "clothes",
+          "pos": "명",
+          "ko": "옷",
+          "ex": "I buy new clothes once a season.",
+          "exKo": "계절마다 한 번 새 옷을 사요."
+        },
+        {
+          "id": "in-stock",
+          "w": "in stock",
+          "pos": "구",
+          "ko": "재고가 있는",
+          "ex": "The item is not in stock right now.",
+          "exKo": "그 제품은 지금 재고가 없어요."
+        },
+        {
+          "id": "customer",
+          "w": "customer",
+          "pos": "명",
+          "ko": "손님, 고객",
+          "ex": "There were many customers at the store.",
+          "exKo": "가게에 손님이 많았어요."
+        },
+        {
+          "id": "staff",
+          "w": "staff",
+          "pos": "명",
+          "ko": "직원",
+          "ex": "The staff helped me find the right size.",
+          "exKo": "직원이 맞는 사이즈를 찾아 줬어요."
+        },
+        {
+          "id": "deal",
+          "w": "deal",
+          "pos": "명",
+          "ko": "좋은 조건의 거래",
+          "ex": "I got a great deal on this laptop.",
+          "exKo": "이 노트북을 아주 싸게 샀어요."
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "음악·공연",
+      "desc": "좋아하는 음악, 듣는 습관, 콘서트",
+      "words": [
+        {
+          "id": "singer",
+          "w": "singer",
+          "pos": "명",
+          "ko": "가수",
+          "ex": "My favorite singer is [SINGER].",
+          "exKo": "제가 제일 좋아하는 가수는 [SINGER]예요."
+        },
+        {
+          "id": "band",
+          "w": "band",
+          "pos": "명",
+          "ko": "밴드",
+          "ex": "I like rock bands from the 90s.",
+          "exKo": "90년대 록 밴드를 좋아해요."
+        },
+        {
+          "id": "song",
+          "w": "song",
+          "pos": "명",
+          "ko": "노래",
+          "ex": "This song always makes me happy.",
+          "exKo": "이 노래를 들으면 항상 기분이 좋아요."
+        },
+        {
+          "id": "lyrics",
+          "w": "lyrics",
+          "pos": "명",
+          "ko": "가사",
+          "ex": "The lyrics are really meaningful.",
+          "exKo": "가사가 정말 의미 있어요."
+        },
+        {
+          "id": "melody",
+          "w": "melody",
+          "pos": "명",
+          "ko": "멜로디",
+          "ex": "The melody is easy to remember.",
+          "exKo": "멜로디가 기억하기 쉬워요."
+        },
+        {
+          "id": "ballad",
+          "w": "ballad",
+          "pos": "명",
+          "ko": "발라드",
+          "ex": "I listen to ballads on rainy days.",
+          "exKo": "비 오는 날엔 발라드를 들어요."
+        },
+        {
+          "id": "hip-hop",
+          "w": "hip-hop",
+          "pos": "명",
+          "ko": "힙합",
+          "ex": "I listen to hip-hop when I work out.",
+          "exKo": "운동할 때 힙합을 들어요."
+        },
+        {
+          "id": "classical-music",
+          "w": "classical music",
+          "pos": "명",
+          "ko": "클래식 음악",
+          "ex": "Classical music helps me focus.",
+          "exKo": "클래식 음악은 집중하는 데 도움이 돼요."
+        },
+        {
+          "id": "album",
+          "w": "album",
+          "pos": "명",
+          "ko": "앨범",
+          "ex": "Their new album came out last week.",
+          "exKo": "그 가수의 새 앨범이 지난주에 나왔어요."
+        },
+        {
+          "id": "playlist",
+          "w": "playlist",
+          "pos": "명",
+          "ko": "재생 목록",
+          "ex": "I made a playlist for jogging.",
+          "exKo": "조깅용 재생 목록을 만들었어요."
+        },
+        {
+          "id": "music-app",
+          "w": "music app",
+          "pos": "명",
+          "ko": "음악 앱",
+          "ex": "I use a music app on my phone.",
+          "exKo": "휴대폰 음악 앱을 써요."
+        },
+        {
+          "id": "earphones",
+          "w": "earphones",
+          "pos": "명",
+          "ko": "이어폰",
+          "ex": "I always carry my earphones.",
+          "exKo": "이어폰을 항상 가지고 다녀요."
+        },
+        {
+          "id": "speaker",
+          "w": "speaker",
+          "pos": "명",
+          "ko": "스피커",
+          "ex": "I play music on a speaker at home.",
+          "exKo": "집에서는 스피커로 음악을 틀어요."
+        },
+        {
+          "id": "concert",
+          "w": "concert",
+          "pos": "명",
+          "ko": "콘서트",
+          "ex": "I went to a concert last year.",
+          "exKo": "작년에 콘서트에 갔어요."
+        },
+        {
+          "id": "live-performance",
+          "w": "live performance",
+          "pos": "명",
+          "ko": "라이브 공연",
+          "ex": "Live performances are more exciting.",
+          "exKo": "라이브 공연이 더 신나요."
+        },
+        {
+          "id": "stage",
+          "w": "stage",
+          "pos": "명",
+          "ko": "무대",
+          "ex": "The singer came out on the stage.",
+          "exKo": "가수가 무대에 나왔어요."
+        },
+        {
+          "id": "audience",
+          "w": "audience",
+          "pos": "명",
+          "ko": "관객",
+          "ex": "The audience cheered loudly.",
+          "exKo": "관객들이 크게 환호했어요."
+        },
+        {
+          "id": "sing-along",
+          "w": "sing along",
+          "pos": "구",
+          "ko": "따라 부르다",
+          "ex": "Everyone sang along to the last song.",
+          "exKo": "모두 마지막 곡을 따라 불렀어요."
+        },
+        {
+          "id": "musical-instrument",
+          "w": "musical instrument",
+          "pos": "명",
+          "ko": "악기",
+          "ex": "I want to learn a musical instrument.",
+          "exKo": "악기를 하나 배우고 싶어요."
+        },
+        {
+          "id": "play-the-guitar",
+          "w": "play the guitar",
+          "pos": "구",
+          "ko": "기타를 치다",
+          "ex": "I played the guitar in high school.",
+          "exKo": "고등학교 때 기타를 쳤어요."
+        },
+        {
+          "id": "fan",
+          "w": "fan",
+          "pos": "명",
+          "ko": "팬",
+          "ex": "I have been a big fan of this band for ten years.",
+          "exKo": "10년째 이 밴드의 열성 팬이에요."
+        },
+        {
+          "id": "catchy",
+          "w": "catchy",
+          "pos": "형",
+          "ko": "귀에 쏙 들어오는, 중독성 있는",
+          "ex": "The chorus is really catchy.",
+          "exKo": "후렴이 정말 중독성 있어요."
+        },
+        {
+          "id": "calm",
+          "w": "calm",
+          "pos": "형",
+          "ko": "차분한, 잔잔한",
+          "ex": "I listen to calm music before bed.",
+          "exKo": "자기 전에 잔잔한 음악을 들어요."
+        },
+        {
+          "id": "upbeat",
+          "w": "upbeat",
+          "pos": "형",
+          "ko": "경쾌한, 신나는",
+          "ex": "Upbeat songs give me energy.",
+          "exKo": "신나는 노래는 힘을 줘요."
+        },
+        {
+          "id": "relieve-stress",
+          "w": "relieve stress",
+          "pos": "구",
+          "ko": "스트레스를 풀다",
+          "ex": "Music helps me relieve stress.",
+          "exKo": "음악은 스트레스를 푸는 데 도움이 돼요."
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "name": "운동·걷기·건강",
+      "desc": "걷기·조깅 장소, 루틴, 경험",
+      "words": [
+        {
+          "id": "go-jogging",
+          "w": "go jogging",
+          "pos": "구",
+          "ko": "조깅하러 가다",
+          "ex": "I go jogging three times a week.",
+          "exKo": "일주일에 세 번 조깅해요."
+        },
+        {
+          "id": "go-for-a-walk",
+          "w": "go for a walk",
+          "pos": "구",
+          "ko": "산책하러 가다",
+          "ex": "I go for a walk after dinner.",
+          "exKo": "저녁 먹고 산책하러 가요."
+        },
+        {
+          "id": "work-out",
+          "w": "work out",
+          "pos": "구",
+          "ko": "운동하다",
+          "ex": "I work out at the gym after work.",
+          "exKo": "퇴근 후에 헬스장에서 운동해요."
+        },
+        {
+          "id": "gym",
+          "w": "gym",
+          "pos": "명",
+          "ko": "헬스장",
+          "ex": "There is a gym in my building.",
+          "exKo": "우리 건물에 헬스장이 있어요."
+        },
+        {
+          "id": "stretch",
+          "w": "stretch",
+          "pos": "동",
+          "ko": "스트레칭하다",
+          "ex": "I stretch before I run.",
+          "exKo": "뛰기 전에 스트레칭해요."
+        },
+        {
+          "id": "warm-up",
+          "w": "warm up",
+          "pos": "구",
+          "ko": "준비운동을 하다",
+          "ex": "Always warm up before jogging.",
+          "exKo": "조깅 전엔 꼭 준비운동을 하세요."
+        },
+        {
+          "id": "sweat",
+          "w": "sweat",
+          "pos": "동",
+          "ko": "땀을 흘리다",
+          "ex": "I sweat a lot in summer.",
+          "exKo": "여름엔 땀을 많이 흘려요."
+        },
+        {
+          "id": "running-shoes",
+          "w": "running shoes",
+          "pos": "명",
+          "ko": "러닝화",
+          "ex": "I bought new running shoes.",
+          "exKo": "새 러닝화를 샀어요."
+        },
+        {
+          "id": "distance",
+          "w": "distance",
+          "pos": "명",
+          "ko": "거리",
+          "ex": "I check the distance on my phone.",
+          "exKo": "휴대폰으로 거리를 확인해요."
+        },
+        {
+          "id": "pace",
+          "w": "pace",
+          "pos": "명",
+          "ko": "속도, 페이스",
+          "ex": "I run at a slow pace.",
+          "exKo": "저는 느린 속도로 뛰어요."
+        },
+        {
+          "id": "track",
+          "w": "track",
+          "pos": "명",
+          "ko": "트랙, 경주로",
+          "ex": "I jog on the track at the school.",
+          "exKo": "학교 트랙에서 조깅해요."
+        },
+        {
+          "id": "steps",
+          "w": "steps",
+          "pos": "명",
+          "ko": "걸음 수",
+          "ex": "I try to walk 10,000 steps a day.",
+          "exKo": "하루에 만 보를 걸으려고 해요."
+        },
+        {
+          "id": "healthy",
+          "w": "healthy",
+          "pos": "형",
+          "ko": "건강한",
+          "ex": "Jogging helps me stay healthy.",
+          "exKo": "조깅 덕분에 건강을 유지해요."
+        },
+        {
+          "id": "lose-weight",
+          "w": "lose weight",
+          "pos": "구",
+          "ko": "살을 빼다",
+          "ex": "I started jogging to lose weight.",
+          "exKo": "살을 빼려고 조깅을 시작했어요."
+        },
+        {
+          "id": "energy",
+          "w": "energy",
+          "pos": "명",
+          "ko": "에너지, 기운",
+          "ex": "I have more energy after exercise.",
+          "exKo": "운동하고 나면 기운이 더 나요."
+        },
+        {
+          "id": "get-hurt",
+          "w": "get hurt",
+          "pos": "구",
+          "ko": "다치다",
+          "ex": "I stretch so that I do not get hurt.",
+          "exKo": "다치지 않으려고 스트레칭해요."
+        },
+        {
+          "id": "injury",
+          "w": "injury",
+          "pos": "명",
+          "ko": "부상",
+          "ex": "I stopped running because of a knee injury.",
+          "exKo": "무릎 부상 때문에 달리기를 쉬었어요."
+        },
+        {
+          "id": "out-of-breath",
+          "w": "out of breath",
+          "pos": "구",
+          "ko": "숨이 찬",
+          "ex": "I was out of breath after the hill.",
+          "exKo": "언덕을 오르고 나니 숨이 찼어요."
+        },
+        {
+          "id": "sore",
+          "w": "sore",
+          "pos": "형",
+          "ko": "(근육이) 아픈, 쑤시는",
+          "ex": "My legs were sore the next day.",
+          "exKo": "다음 날 다리가 쑤셨어요."
+        },
+        {
+          "id": "routine",
+          "w": "routine",
+          "pos": "명",
+          "ko": "일과, 루틴",
+          "ex": "Jogging is part of my daily routine.",
+          "exKo": "조깅은 제 일과의 일부예요."
+        },
+        {
+          "id": "regularly",
+          "w": "regularly",
+          "pos": "부",
+          "ko": "규칙적으로",
+          "ex": "I try to exercise regularly.",
+          "exKo": "규칙적으로 운동하려고 해요."
+        },
+        {
+          "id": "sleep-well",
+          "w": "sleep well",
+          "pos": "구",
+          "ko": "잘 자다",
+          "ex": "I sleep well when I exercise.",
+          "exKo": "운동하면 잠을 잘 자요."
+        },
+        {
+          "id": "hiking",
+          "w": "hiking",
+          "pos": "명",
+          "ko": "등산",
+          "ex": "I go hiking with my dad once a month.",
+          "exKo": "한 달에 한 번 아빠랑 등산 가요."
+        },
+        {
+          "id": "yoga",
+          "w": "yoga",
+          "pos": "명",
+          "ko": "요가",
+          "ex": "I do yoga at home in the morning.",
+          "exKo": "아침에 집에서 요가를 해요."
+        },
+        {
+          "id": "marathon",
+          "w": "marathon",
+          "pos": "명",
+          "ko": "마라톤",
+          "ex": "I want to run a marathon someday.",
+          "exKo": "언젠가 마라톤을 뛰고 싶어요."
+        },
+        {
+          "id": "running-app",
+          "w": "running app",
+          "pos": "명",
+          "ko": "러닝 앱",
+          "ex": "My running app records my distance.",
+          "exKo": "러닝 앱이 거리를 기록해 줘요."
+        },
+        {
+          "id": "drink-water",
+          "w": "drink water",
+          "pos": "구",
+          "ko": "물을 마시다",
+          "ex": "I drink a lot of water after jogging.",
+          "exKo": "조깅 후에 물을 많이 마셔요."
+        },
+        {
+          "id": "take-a-shower",
+          "w": "take a shower",
+          "pos": "구",
+          "ko": "샤워하다",
+          "ex": "I take a shower when I get home.",
+          "exKo": "집에 오면 샤워해요."
+        },
+        {
+          "id": "fit",
+          "w": "fit",
+          "pos": "형",
+          "ko": "건강한, 몸이 좋은",
+          "ex": "My brother is very fit.",
+          "exKo": "제 동생은 몸이 아주 좋아요."
+        },
+        {
+          "id": "motivation",
+          "w": "motivation",
+          "pos": "명",
+          "ko": "동기, 의욕",
+          "ex": "Music gives me motivation to run.",
+          "exKo": "음악은 뛸 의욕을 줘요."
+        }
+      ]
+    },
+    {
+      "id": "vacation",
+      "name": "휴가·여가",
+      "desc": "집에서 보내는 휴가, 쉬는 날",
+      "words": [
+        {
+          "id": "vacation",
+          "w": "vacation",
+          "pos": "명",
+          "ko": "휴가",
+          "ex": "I have a week-long vacation in summer.",
+          "exKo": "여름에 일주일 휴가가 있어요."
+        },
+        {
+          "id": "holiday",
+          "w": "holiday",
+          "pos": "명",
+          "ko": "공휴일, 명절",
+          "ex": "Chuseok is a big holiday in Korea.",
+          "exKo": "추석은 한국의 큰 명절이에요."
+        },
+        {
+          "id": "day-off",
+          "w": "day off",
+          "pos": "명",
+          "ko": "쉬는 날",
+          "ex": "I clean my room on my day off.",
+          "exKo": "쉬는 날엔 방 청소를 해요."
+        },
+        {
+          "id": "time-off",
+          "w": "time off",
+          "pos": "명",
+          "ko": "휴가, 쉬는 시간",
+          "ex": "I need some time off from work.",
+          "exKo": "일에서 좀 쉬고 싶어요."
+        },
+        {
+          "id": "staycation",
+          "w": "staycation",
+          "pos": "명",
+          "ko": "집에서 보내는 휴가",
+          "ex": "This year, I had a staycation.",
+          "exKo": "올해는 집에서 휴가를 보냈어요."
+        },
+        {
+          "id": "sleep-in",
+          "w": "sleep in",
+          "pos": "구",
+          "ko": "늦잠 자다",
+          "ex": "I sleep in on vacation.",
+          "exKo": "휴가 땐 늦잠을 자요."
+        },
+        {
+          "id": "take-a-rest",
+          "w": "take a rest",
+          "pos": "구",
+          "ko": "쉬다",
+          "ex": "I just want to take a rest at home.",
+          "exKo": "그냥 집에서 쉬고 싶어요."
+        },
+        {
+          "id": "relax",
+          "w": "relax",
+          "pos": "동",
+          "ko": "쉬다, 긴장을 풀다",
+          "ex": "I relax on the sofa and watch TV.",
+          "exKo": "소파에서 쉬면서 TV를 봐요."
+        },
+        {
+          "id": "recharge",
+          "w": "recharge",
+          "pos": "동",
+          "ko": "재충전하다",
+          "ex": "Vacations help me recharge.",
+          "exKo": "휴가는 재충전에 도움이 돼요."
+        },
+        {
+          "id": "spend-time-with",
+          "w": "spend time with",
+          "pos": "구",
+          "ko": "~와 시간을 보내다",
+          "ex": "I spend time with my family on holidays.",
+          "exKo": "명절엔 가족과 시간을 보내요."
+        },
+        {
+          "id": "invite-over",
+          "w": "invite ~ over",
+          "pos": "구",
+          "ko": "~을 집으로 초대하다",
+          "ex": "I invited my friends over for dinner.",
+          "exKo": "친구들을 저녁 식사에 초대했어요."
+        },
+        {
+          "id": "board-game",
+          "w": "board game",
+          "pos": "명",
+          "ko": "보드게임",
+          "ex": "We played board games all night.",
+          "exKo": "밤새 보드게임을 했어요."
+        },
+        {
+          "id": "video-game",
+          "w": "video game",
+          "pos": "명",
+          "ko": "비디오 게임",
+          "ex": "I play video games on weekends.",
+          "exKo": "주말엔 비디오 게임을 해요."
+        },
+        {
+          "id": "read-a-book",
+          "w": "read a book",
+          "pos": "구",
+          "ko": "책을 읽다",
+          "ex": "I read a book in bed.",
+          "exKo": "침대에서 책을 읽어요."
+        },
+        {
+          "id": "nap",
+          "w": "nap",
+          "pos": "명",
+          "ko": "낮잠",
+          "ex": "I take a short nap in the afternoon.",
+          "exKo": "오후에 짧게 낮잠을 자요."
+        },
+        {
+          "id": "plan",
+          "w": "plan",
+          "pos": "동",
+          "ko": "계획하다",
+          "ex": "I planned to travel, but I stayed home.",
+          "exKo": "여행을 계획했지만 집에 있었어요."
+        },
+        {
+          "id": "fully-booked",
+          "w": "fully booked",
+          "pos": "형",
+          "ko": "예약이 꽉 찬",
+          "ex": "All the hotels were fully booked.",
+          "exKo": "호텔이 전부 예약이 꽉 찼어요."
+        },
+        {
+          "id": "long-weekend",
+          "w": "long weekend",
+          "pos": "명",
+          "ko": "연휴",
+          "ex": "We have a long weekend next week.",
+          "exKo": "다음 주에 연휴가 있어요."
+        },
+        {
+          "id": "get-together",
+          "w": "get together",
+          "pos": "구",
+          "ko": "모이다",
+          "ex": "My family gets together on holidays.",
+          "exKo": "명절엔 가족이 모여요."
+        },
+        {
+          "id": "relatives",
+          "w": "relatives",
+          "pos": "명",
+          "ko": "친척",
+          "ex": "I visited my relatives during Chuseok.",
+          "exKo": "추석에 친척들을 찾아갔어요."
+        },
+        {
+          "id": "look-forward-to",
+          "w": "look forward to",
+          "pos": "구",
+          "ko": "~을 기대하다",
+          "ex": "I am looking forward to my vacation.",
+          "exKo": "휴가가 기대돼요."
+        },
+        {
+          "id": "lazy",
+          "w": "lazy",
+          "pos": "형",
+          "ko": "게으른, 느긋한",
+          "ex": "I had a lazy Sunday at home.",
+          "exKo": "집에서 느긋한 일요일을 보냈어요."
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "여행·숙소",
+      "desc": "국내여행, 여행 준비, 여행 경험",
+      "words": [
+        {
+          "id": "trip",
+          "w": "trip",
+          "pos": "명",
+          "ko": "여행",
+          "ex": "I took a trip to Busan last summer.",
+          "exKo": "작년 여름에 부산 여행을 갔어요."
+        },
+        {
+          "id": "travel",
+          "w": "travel",
+          "pos": "동",
+          "ko": "여행하다",
+          "ex": "I love to travel with my friends.",
+          "exKo": "친구들이랑 여행하는 걸 좋아해요."
+        },
+        {
+          "id": "destination",
+          "w": "destination",
+          "pos": "명",
+          "ko": "목적지, 여행지",
+          "ex": "Jeju is a popular destination.",
+          "exKo": "제주는 인기 있는 여행지예요."
+        },
+        {
+          "id": "domestic",
+          "w": "domestic",
+          "pos": "형",
+          "ko": "국내의",
+          "ex": "I prefer domestic trips.",
+          "exKo": "저는 국내 여행이 더 좋아요."
+        },
+        {
+          "id": "abroad",
+          "w": "abroad",
+          "pos": "부",
+          "ko": "해외로",
+          "ex": "I have never traveled abroad.",
+          "exKo": "해외여행을 해 본 적이 없어요."
+        },
+        {
+          "id": "pack",
+          "w": "pack",
+          "pos": "동",
+          "ko": "(짐을) 싸다",
+          "ex": "I pack my bag the night before.",
+          "exKo": "전날 밤에 짐을 싸요."
+        },
+        {
+          "id": "luggage",
+          "w": "luggage",
+          "pos": "명",
+          "ko": "짐",
+          "ex": "My luggage was too heavy.",
+          "exKo": "짐이 너무 무거웠어요."
+        },
+        {
+          "id": "suitcase",
+          "w": "suitcase",
+          "pos": "명",
+          "ko": "여행 가방, 캐리어",
+          "ex": "I bought a new suitcase for the trip.",
+          "exKo": "여행용 캐리어를 새로 샀어요."
+        },
+        {
+          "id": "reservation",
+          "w": "reservation",
+          "pos": "명",
+          "ko": "예약",
+          "ex": "I made a reservation online.",
+          "exKo": "온라인으로 예약했어요."
+        },
+        {
+          "id": "book",
+          "w": "book",
+          "pos": "동",
+          "ko": "예약하다",
+          "ex": "We booked a hotel near the beach.",
+          "exKo": "해변 근처 호텔을 예약했어요."
+        },
+        {
+          "id": "accommodation",
+          "w": "accommodation",
+          "pos": "명",
+          "ko": "숙소",
+          "ex": "Accommodation is expensive in summer.",
+          "exKo": "여름엔 숙소가 비싸요."
+        },
+        {
+          "id": "guesthouse",
+          "w": "guesthouse",
+          "pos": "명",
+          "ko": "게스트하우스",
+          "ex": "We stayed at a guesthouse.",
+          "exKo": "게스트하우스에 묵었어요."
+        },
+        {
+          "id": "check-in",
+          "w": "check in",
+          "pos": "구",
+          "ko": "체크인하다",
+          "ex": "We checked in at three o'clock.",
+          "exKo": "3시에 체크인했어요."
+        },
+        {
+          "id": "check-out",
+          "w": "check out",
+          "pos": "구",
+          "ko": "체크아웃하다",
+          "ex": "We have to check out by eleven.",
+          "exKo": "11시까지 체크아웃해야 해요."
+        },
+        {
+          "id": "tourist-attraction",
+          "w": "tourist attraction",
+          "pos": "명",
+          "ko": "관광 명소",
+          "ex": "There are many tourist attractions in Gyeongju.",
+          "exKo": "경주에는 관광 명소가 많아요."
+        },
+        {
+          "id": "local-food",
+          "w": "local food",
+          "pos": "명",
+          "ko": "현지 음식",
+          "ex": "I always try the local food.",
+          "exKo": "저는 항상 현지 음식을 먹어 봐요."
+        },
+        {
+          "id": "famous-restaurant",
+          "w": "famous restaurant",
+          "pos": "명",
+          "ko": "맛집",
+          "ex": "We found a famous restaurant on social media.",
+          "exKo": "SNS에서 맛집을 찾았어요."
+        },
+        {
+          "id": "souvenir",
+          "w": "souvenir",
+          "pos": "명",
+          "ko": "기념품",
+          "ex": "I bought some souvenirs for my family.",
+          "exKo": "가족에게 줄 기념품을 샀어요."
+        },
+        {
+          "id": "sightseeing",
+          "w": "sightseeing",
+          "pos": "명",
+          "ko": "관광",
+          "ex": "We went sightseeing all day.",
+          "exKo": "하루 종일 관광했어요."
+        },
+        {
+          "id": "beach",
+          "w": "beach",
+          "pos": "명",
+          "ko": "해변",
+          "ex": "We swam at the beach.",
+          "exKo": "해변에서 수영했어요."
+        },
+        {
+          "id": "mountain",
+          "w": "mountain",
+          "pos": "명",
+          "ko": "산",
+          "ex": "We climbed a mountain to see the sunrise.",
+          "exKo": "일출을 보려고 산에 올랐어요."
+        },
+        {
+          "id": "island",
+          "w": "island",
+          "pos": "명",
+          "ko": "섬",
+          "ex": "Jeju is the biggest island in Korea.",
+          "exKo": "제주는 한국에서 가장 큰 섬이에요."
+        },
+        {
+          "id": "sunrise",
+          "w": "sunrise",
+          "pos": "명",
+          "ko": "일출",
+          "ex": "We woke up early to see the sunrise.",
+          "exKo": "일출을 보려고 일찍 일어났어요."
+        },
+        {
+          "id": "sunset",
+          "w": "sunset",
+          "pos": "명",
+          "ko": "일몰, 노을",
+          "ex": "The sunset over the sea was beautiful.",
+          "exKo": "바다 위 노을이 아름다웠어요."
+        },
+        {
+          "id": "road-trip",
+          "w": "road trip",
+          "pos": "명",
+          "ko": "자동차 여행",
+          "ex": "We went on a road trip along the coast.",
+          "exKo": "해안을 따라 자동차 여행을 했어요."
+        },
+        {
+          "id": "travel-agency",
+          "w": "travel agency",
+          "pos": "명",
+          "ko": "여행사",
+          "ex": "I called a travel agency to ask about a package.",
+          "exKo": "패키지에 대해 물어보려고 여행사에 전화했어요."
+        },
+        {
+          "id": "package-tour",
+          "w": "package tour",
+          "pos": "명",
+          "ko": "패키지여행",
+          "ex": "Package tours are convenient.",
+          "exKo": "패키지여행은 편해요."
+        },
+        {
+          "id": "itinerary",
+          "w": "itinerary",
+          "pos": "명",
+          "ko": "여행 일정",
+          "ex": "I made an itinerary for three days.",
+          "exKo": "3일 일정을 짰어요."
+        },
+        {
+          "id": "budget",
+          "w": "budget",
+          "pos": "명",
+          "ko": "예산",
+          "ex": "Our budget was about 500,000 won.",
+          "exKo": "예산은 50만 원 정도였어요."
+        },
+        {
+          "id": "round-trip",
+          "w": "round-trip",
+          "pos": "형",
+          "ko": "왕복의",
+          "ex": "I bought a round-trip ticket.",
+          "exKo": "왕복표를 샀어요."
+        },
+        {
+          "id": "flight",
+          "w": "flight",
+          "pos": "명",
+          "ko": "항공편, 비행기",
+          "ex": "Our flight was delayed for two hours.",
+          "exKo": "비행기가 두 시간 지연됐어요."
+        },
+        {
+          "id": "delayed",
+          "w": "delayed",
+          "pos": "형",
+          "ko": "지연된",
+          "ex": "The train was delayed because of the snow.",
+          "exKo": "눈 때문에 기차가 지연됐어요."
+        },
+        {
+          "id": "canceled",
+          "w": "canceled",
+          "pos": "형",
+          "ko": "취소된",
+          "ex": "My flight was canceled.",
+          "exKo": "제 비행기가 취소됐어요."
+        },
+        {
+          "id": "memorable",
+          "w": "memorable",
+          "pos": "형",
+          "ko": "기억에 남는",
+          "ex": "It was the most memorable trip of my life.",
+          "exKo": "제 인생에서 가장 기억에 남는 여행이었어요."
+        },
+        {
+          "id": "experience",
+          "w": "experience",
+          "pos": "명",
+          "ko": "경험",
+          "ex": "Traveling alone was a great experience.",
+          "exKo": "혼자 여행한 건 멋진 경험이었어요."
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "날씨·계절·환경",
+      "desc": "돌발: 날씨, 재활용, 환경",
+      "words": [
+        {
+          "id": "season",
+          "w": "season",
+          "pos": "명",
+          "ko": "계절",
+          "ex": "My favorite season is fall.",
+          "exKo": "제가 제일 좋아하는 계절은 가을이에요."
+        },
+        {
+          "id": "weather",
+          "w": "weather",
+          "pos": "명",
+          "ko": "날씨",
+          "ex": "The weather is nice today.",
+          "exKo": "오늘 날씨가 좋아요."
+        },
+        {
+          "id": "distinct",
+          "w": "distinct",
+          "pos": "형",
+          "ko": "뚜렷한",
+          "ex": "Korea has four distinct seasons.",
+          "exKo": "한국은 사계절이 뚜렷해요."
+        },
+        {
+          "id": "humid",
+          "w": "humid",
+          "pos": "형",
+          "ko": "습한",
+          "ex": "Summer in Korea is hot and humid.",
+          "exKo": "한국의 여름은 덥고 습해요."
+        },
+        {
+          "id": "dry",
+          "w": "dry",
+          "pos": "형",
+          "ko": "건조한",
+          "ex": "The air is very dry in winter.",
+          "exKo": "겨울엔 공기가 아주 건조해요."
+        },
+        {
+          "id": "chilly",
+          "w": "chilly",
+          "pos": "형",
+          "ko": "쌀쌀한",
+          "ex": "It gets chilly in the evening.",
+          "exKo": "저녁엔 쌀쌀해져요."
+        },
+        {
+          "id": "freezing",
+          "w": "freezing",
+          "pos": "형",
+          "ko": "몹시 추운",
+          "ex": "It was freezing this morning.",
+          "exKo": "오늘 아침 엄청 추웠어요."
+        },
+        {
+          "id": "mild",
+          "w": "mild",
+          "pos": "형",
+          "ko": "온화한",
+          "ex": "The weather is mild in spring.",
+          "exKo": "봄엔 날씨가 온화해요."
+        },
+        {
+          "id": "rainy-season",
+          "w": "rainy season",
+          "pos": "명",
+          "ko": "장마철",
+          "ex": "The rainy season starts in July.",
+          "exKo": "장마는 7월에 시작해요."
+        },
+        {
+          "id": "heavy-rain",
+          "w": "heavy rain",
+          "pos": "명",
+          "ko": "폭우",
+          "ex": "Heavy rain flooded the roads.",
+          "exKo": "폭우로 도로가 물에 잠겼어요."
+        },
+        {
+          "id": "snowstorm",
+          "w": "snowstorm",
+          "pos": "명",
+          "ko": "눈보라, 폭설",
+          "ex": "A snowstorm hit the city last winter.",
+          "exKo": "지난겨울 도시에 폭설이 내렸어요."
+        },
+        {
+          "id": "typhoon",
+          "w": "typhoon",
+          "pos": "명",
+          "ko": "태풍",
+          "ex": "A typhoon is coming this weekend.",
+          "exKo": "이번 주말에 태풍이 와요."
+        },
+        {
+          "id": "heat-wave",
+          "w": "heat wave",
+          "pos": "명",
+          "ko": "폭염",
+          "ex": "We had a terrible heat wave last summer.",
+          "exKo": "작년 여름에 폭염이 심했어요."
+        },
+        {
+          "id": "fine-dust",
+          "w": "fine dust",
+          "pos": "명",
+          "ko": "미세먼지",
+          "ex": "I wear a mask when there is a lot of fine dust.",
+          "exKo": "미세먼지가 많으면 마스크를 써요."
+        },
+        {
+          "id": "forecast",
+          "w": "forecast",
+          "pos": "명",
+          "ko": "일기예보",
+          "ex": "I check the forecast every morning.",
+          "exKo": "매일 아침 일기예보를 확인해요."
+        },
+        {
+          "id": "temperature",
+          "w": "temperature",
+          "pos": "명",
+          "ko": "기온, 온도",
+          "ex": "The temperature drops below zero in winter.",
+          "exKo": "겨울엔 기온이 영하로 떨어져요."
+        },
+        {
+          "id": "umbrella",
+          "w": "umbrella",
+          "pos": "명",
+          "ko": "우산",
+          "ex": "Do not forget your umbrella.",
+          "exKo": "우산 잊지 마세요."
+        },
+        {
+          "id": "slippery",
+          "w": "slippery",
+          "pos": "형",
+          "ko": "미끄러운",
+          "ex": "The roads were slippery because of the snow.",
+          "exKo": "눈 때문에 길이 미끄러웠어요."
+        },
+        {
+          "id": "climate-change",
+          "w": "climate change",
+          "pos": "명",
+          "ko": "기후 변화",
+          "ex": "Climate change is a serious problem.",
+          "exKo": "기후 변화는 심각한 문제예요."
+        },
+        {
+          "id": "environment",
+          "w": "environment",
+          "pos": "명",
+          "ko": "환경",
+          "ex": "We should protect the environment.",
+          "exKo": "우리는 환경을 보호해야 해요."
+        },
+        {
+          "id": "pollution",
+          "w": "pollution",
+          "pos": "명",
+          "ko": "오염",
+          "ex": "Air pollution is getting worse.",
+          "exKo": "대기 오염이 점점 심해지고 있어요."
+        },
+        {
+          "id": "recycle",
+          "w": "recycle",
+          "pos": "동",
+          "ko": "재활용하다",
+          "ex": "We recycle plastic and paper.",
+          "exKo": "플라스틱과 종이를 재활용해요."
+        },
+        {
+          "id": "separate",
+          "w": "separate",
+          "pos": "동",
+          "ko": "분리하다",
+          "ex": "You have to separate your trash.",
+          "exKo": "쓰레기를 분리해야 해요."
+        },
+        {
+          "id": "trash",
+          "w": "trash",
+          "pos": "명",
+          "ko": "쓰레기",
+          "ex": "Please throw your trash in the bin.",
+          "exKo": "쓰레기는 쓰레기통에 버려 주세요."
+        },
+        {
+          "id": "plastic",
+          "w": "plastic",
+          "pos": "명",
+          "ko": "플라스틱",
+          "ex": "We use too much plastic.",
+          "exKo": "우리는 플라스틱을 너무 많이 써요."
+        },
+        {
+          "id": "disposable",
+          "w": "disposable",
+          "pos": "형",
+          "ko": "일회용의",
+          "ex": "I try not to use disposable cups.",
+          "exKo": "일회용 컵을 안 쓰려고 해요."
+        },
+        {
+          "id": "reusable",
+          "w": "reusable",
+          "pos": "형",
+          "ko": "재사용할 수 있는",
+          "ex": "I carry a reusable bag.",
+          "exKo": "장바구니를 들고 다녀요."
+        },
+        {
+          "id": "throw-away",
+          "w": "throw away",
+          "pos": "구",
+          "ko": "버리다",
+          "ex": "Do not throw away food.",
+          "exKo": "음식을 버리지 마세요."
+        },
+        {
+          "id": "fine",
+          "w": "fine",
+          "pos": "명",
+          "ko": "벌금",
+          "ex": "You have to pay a fine if you do not separate your trash.",
+          "exKo": "쓰레기를 분리하지 않으면 벌금을 내야 해요."
+        },
+        {
+          "id": "garbage-bag",
+          "w": "garbage bag",
+          "pos": "명",
+          "ko": "쓰레기봉투",
+          "ex": "You must use a special garbage bag.",
+          "exKo": "전용 쓰레기봉투를 써야 해요."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "name": "교통",
+      "desc": "돌발: 대중교통, 통근",
+      "words": [
+        {
+          "id": "public-transportation",
+          "w": "public transportation",
+          "pos": "명",
+          "ko": "대중교통",
+          "ex": "Public transportation is cheap in Korea.",
+          "exKo": "한국은 대중교통이 싸요."
+        },
+        {
+          "id": "subway",
+          "w": "subway",
+          "pos": "명",
+          "ko": "지하철",
+          "ex": "I take the subway to work.",
+          "exKo": "지하철로 출근해요."
+        },
+        {
+          "id": "bus-stop",
+          "w": "bus stop",
+          "pos": "명",
+          "ko": "버스 정류장",
+          "ex": "The bus stop is right in front of my house.",
+          "exKo": "버스 정류장이 집 바로 앞에 있어요."
+        },
+        {
+          "id": "station",
+          "w": "station",
+          "pos": "명",
+          "ko": "역",
+          "ex": "Let's meet at the station.",
+          "exKo": "역에서 만나자."
+        },
+        {
+          "id": "transfer",
+          "w": "transfer",
+          "pos": "동",
+          "ko": "갈아타다",
+          "ex": "I transfer to line 2 at City Hall.",
+          "exKo": "시청에서 2호선으로 갈아타요."
+        },
+        {
+          "id": "transportation-card",
+          "w": "transportation card",
+          "pos": "명",
+          "ko": "교통카드",
+          "ex": "I charge my transportation card every month.",
+          "exKo": "매달 교통카드를 충전해요."
+        },
+        {
+          "id": "fare",
+          "w": "fare",
+          "pos": "명",
+          "ko": "요금",
+          "ex": "The bus fare went up this year.",
+          "exKo": "올해 버스 요금이 올랐어요."
+        },
+        {
+          "id": "rush-hour",
+          "w": "rush hour",
+          "pos": "명",
+          "ko": "출퇴근 시간",
+          "ex": "The subway is packed during rush hour.",
+          "exKo": "출퇴근 시간엔 지하철이 꽉 차요."
+        },
+        {
+          "id": "traffic-jam",
+          "w": "traffic jam",
+          "pos": "명",
+          "ko": "교통 체증",
+          "ex": "I was late because of a traffic jam.",
+          "exKo": "차가 막혀서 늦었어요."
+        },
+        {
+          "id": "get-on",
+          "w": "get on",
+          "pos": "구",
+          "ko": "(탈것에) 타다",
+          "ex": "I got on the wrong bus.",
+          "exKo": "버스를 잘못 탔어요."
+        },
+        {
+          "id": "get-off",
+          "w": "get off",
+          "pos": "구",
+          "ko": "내리다",
+          "ex": "I get off at the next stop.",
+          "exKo": "다음 정류장에서 내려요."
+        },
+        {
+          "id": "take-a-taxi",
+          "w": "take a taxi",
+          "pos": "구",
+          "ko": "택시를 타다",
+          "ex": "I took a taxi because I was late.",
+          "exKo": "늦어서 택시를 탔어요."
+        },
+        {
+          "id": "drive",
+          "w": "drive",
+          "pos": "동",
+          "ko": "운전하다",
+          "ex": "I drive to work on rainy days.",
+          "exKo": "비 오는 날엔 차로 출근해요."
+        },
+        {
+          "id": "parking-lot",
+          "w": "parking lot",
+          "pos": "명",
+          "ko": "주차장",
+          "ex": "The parking lot is always full.",
+          "exKo": "주차장이 항상 꽉 차 있어요."
+        },
+        {
+          "id": "on-time",
+          "w": "on time",
+          "pos": "구",
+          "ko": "제시간에",
+          "ex": "The subway always comes on time.",
+          "exKo": "지하철은 항상 제시간에 와요."
+        },
+        {
+          "id": "packed",
+          "w": "packed",
+          "pos": "형",
+          "ko": "꽉 찬",
+          "ex": "The bus was packed with students.",
+          "exKo": "버스가 학생들로 꽉 찼어요."
+        },
+        {
+          "id": "electric-scooter",
+          "w": "electric scooter",
+          "pos": "명",
+          "ko": "전동 킥보드",
+          "ex": "Many people ride electric scooters.",
+          "exKo": "많은 사람들이 전동 킥보드를 타요."
+        },
+        {
+          "id": "shared-bike",
+          "w": "shared bike",
+          "pos": "명",
+          "ko": "공유 자전거",
+          "ex": "I use shared bikes on sunny days.",
+          "exKo": "날씨 좋은 날엔 공유 자전거를 타요."
+        },
+        {
+          "id": "navigation",
+          "w": "navigation",
+          "pos": "명",
+          "ko": "내비게이션, 길 안내",
+          "ex": "I use a navigation app when I drive.",
+          "exKo": "운전할 때 내비게이션 앱을 써요."
+        },
+        {
+          "id": "arrival-time",
+          "w": "arrival time",
+          "pos": "명",
+          "ko": "도착 시간",
+          "ex": "I check the bus arrival time on an app.",
+          "exKo": "앱으로 버스 도착 시간을 확인해요."
+        },
+        {
+          "id": "opposite-direction",
+          "w": "opposite direction",
+          "pos": "명",
+          "ko": "반대 방향",
+          "ex": "I took the train in the opposite direction.",
+          "exKo": "반대 방향 기차를 탔어요."
+        },
+        {
+          "id": "miss-the-bus",
+          "w": "miss the bus",
+          "pos": "구",
+          "ko": "버스를 놓치다",
+          "ex": "I missed the bus this morning.",
+          "exKo": "오늘 아침 버스를 놓쳤어요."
+        },
+        {
+          "id": "commute-time",
+          "w": "commute time",
+          "pos": "명",
+          "ko": "통근 시간",
+          "ex": "My commute time is about an hour.",
+          "exKo": "통근 시간은 한 시간 정도예요."
+        },
+        {
+          "id": "crosswalk",
+          "w": "crosswalk",
+          "pos": "명",
+          "ko": "횡단보도",
+          "ex": "Wait for the green light at the crosswalk.",
+          "exKo": "횡단보도에서 초록불을 기다리세요."
+        },
+        {
+          "id": "highway",
+          "w": "highway",
+          "pos": "명",
+          "ko": "고속도로",
+          "ex": "The highway was crowded during the holiday.",
+          "exKo": "명절에 고속도로가 붐볐어요."
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "name": "은행·돈·기술",
+      "desc": "돌발: 은행, 돈, 스마트폰·기술",
+      "words": [
+        {
+          "id": "bank",
+          "w": "bank",
+          "pos": "명",
+          "ko": "은행",
+          "ex": "The bank is next to the subway station.",
+          "exKo": "은행은 지하철역 옆에 있어요."
+        },
+        {
+          "id": "account",
+          "w": "account",
+          "pos": "명",
+          "ko": "계좌",
+          "ex": "I opened a new account.",
+          "exKo": "새 계좌를 만들었어요."
+        },
+        {
+          "id": "savings-account",
+          "w": "savings account",
+          "pos": "명",
+          "ko": "적금·예금 계좌",
+          "ex": "I put money in my savings account every month.",
+          "exKo": "매달 적금 계좌에 돈을 넣어요."
+        },
+        {
+          "id": "deposit",
+          "w": "deposit",
+          "pos": "동",
+          "ko": "입금하다",
+          "ex": "I deposited some cash at the ATM.",
+          "exKo": "ATM에서 현금을 입금했어요."
+        },
+        {
+          "id": "withdraw",
+          "w": "withdraw",
+          "pos": "동",
+          "ko": "출금하다",
+          "ex": "I withdrew some cash for the trip.",
+          "exKo": "여행 가려고 현금을 좀 찾았어요."
+        },
+        {
+          "id": "transfer-money",
+          "w": "transfer money",
+          "pos": "구",
+          "ko": "송금하다",
+          "ex": "I transfer money with my phone.",
+          "exKo": "휴대폰으로 송금해요."
+        },
+        {
+          "id": "loan",
+          "w": "loan",
+          "pos": "명",
+          "ko": "대출",
+          "ex": "Many people get a loan to buy a house.",
+          "exKo": "많은 사람들이 집을 사려고 대출을 받아요."
+        },
+        {
+          "id": "interest-rate",
+          "w": "interest rate",
+          "pos": "명",
+          "ko": "이자율, 금리",
+          "ex": "Interest rates are high these days.",
+          "exKo": "요즘 금리가 높아요."
+        },
+        {
+          "id": "atm",
+          "w": "ATM",
+          "pos": "명",
+          "ko": "현금 인출기",
+          "ex": "There is an ATM at the convenience store.",
+          "exKo": "편의점에 ATM이 있어요."
+        },
+        {
+          "id": "id-card",
+          "w": "ID card",
+          "pos": "명",
+          "ko": "신분증",
+          "ex": "You need your ID card to open an account.",
+          "exKo": "계좌를 만들려면 신분증이 필요해요."
+        },
+        {
+          "id": "waiting-ticket",
+          "w": "waiting ticket",
+          "pos": "명",
+          "ko": "번호표",
+          "ex": "I took a waiting ticket at the entrance.",
+          "exKo": "입구에서 번호표를 뽑았어요."
+        },
+        {
+          "id": "counter",
+          "w": "counter",
+          "pos": "명",
+          "ko": "창구, 계산대",
+          "ex": "Please go to counter number three.",
+          "exKo": "3번 창구로 가세요."
+        },
+        {
+          "id": "wait-in-line",
+          "w": "wait in line",
+          "pos": "구",
+          "ko": "줄을 서다",
+          "ex": "I had to wait in line for an hour.",
+          "exKo": "한 시간 동안 줄을 서야 했어요."
+        },
+        {
+          "id": "mobile-banking",
+          "w": "mobile banking",
+          "pos": "명",
+          "ko": "모바일 뱅킹",
+          "ex": "Mobile banking is very convenient.",
+          "exKo": "모바일 뱅킹은 아주 편리해요."
+        },
+        {
+          "id": "cash",
+          "w": "cash",
+          "pos": "명",
+          "ko": "현금",
+          "ex": "I rarely carry cash these days.",
+          "exKo": "요즘은 현금을 거의 안 가지고 다녀요."
+        },
+        {
+          "id": "credit-card",
+          "w": "credit card",
+          "pos": "명",
+          "ko": "신용카드",
+          "ex": "I pay with my credit card.",
+          "exKo": "신용카드로 결제해요."
+        },
+        {
+          "id": "salary",
+          "w": "salary",
+          "pos": "명",
+          "ko": "월급",
+          "ex": "I save part of my salary every month.",
+          "exKo": "매달 월급의 일부를 저축해요."
+        },
+        {
+          "id": "save-money",
+          "w": "save money",
+          "pos": "구",
+          "ko": "돈을 모으다, 저축하다",
+          "ex": "I am saving money for a trip.",
+          "exKo": "여행 가려고 돈을 모으고 있어요."
+        },
+        {
+          "id": "smartphone",
+          "w": "smartphone",
+          "pos": "명",
+          "ko": "스마트폰",
+          "ex": "I use my smartphone for almost everything.",
+          "exKo": "거의 모든 걸 스마트폰으로 해요."
+        },
+        {
+          "id": "app",
+          "w": "app",
+          "pos": "명",
+          "ko": "앱",
+          "ex": "There is an app for everything these days.",
+          "exKo": "요즘은 뭐든지 앱이 있어요."
+        },
+        {
+          "id": "download",
+          "w": "download",
+          "pos": "동",
+          "ko": "내려받다",
+          "ex": "I downloaded a new app.",
+          "exKo": "새 앱을 내려받았어요."
+        },
+        {
+          "id": "password",
+          "w": "password",
+          "pos": "명",
+          "ko": "비밀번호",
+          "ex": "I forgot my password again.",
+          "exKo": "비밀번호를 또 잊어버렸어요."
+        },
+        {
+          "id": "technology",
+          "w": "technology",
+          "pos": "명",
+          "ko": "기술",
+          "ex": "Technology has changed our lives.",
+          "exKo": "기술이 우리 삶을 바꿨어요."
+        },
+        {
+          "id": "search",
+          "w": "search",
+          "pos": "동",
+          "ko": "검색하다",
+          "ex": "I searched for the information online.",
+          "exKo": "온라인에서 그 정보를 검색했어요."
+        },
+        {
+          "id": "social-media",
+          "w": "social media",
+          "pos": "명",
+          "ko": "SNS",
+          "ex": "I post pictures on social media.",
+          "exKo": "SNS에 사진을 올려요."
+        }
+      ]
+    },
+    {
+      "id": "roleplay",
+      "name": "전화·예약·문제해결",
+      "desc": "롤플레이: 질문하기, 문제 해결",
+      "words": [
+        {
+          "id": "call",
+          "w": "call",
+          "pos": "동",
+          "ko": "전화하다",
+          "ex": "I am calling to ask about your package.",
+          "exKo": "패키지에 대해 문의하려고 전화했어요."
+        },
+        {
+          "id": "ask-about",
+          "w": "ask about",
+          "pos": "구",
+          "ko": "~에 대해 묻다",
+          "ex": "I would like to ask about the price.",
+          "exKo": "가격에 대해 여쭤보고 싶어요."
+        },
+        {
+          "id": "available",
+          "w": "available",
+          "pos": "형",
+          "ko": "이용 가능한, 시간이 되는",
+          "ex": "Is this room available tomorrow?",
+          "exKo": "이 방 내일 이용 가능한가요?"
+        },
+        {
+          "id": "include",
+          "w": "include",
+          "pos": "동",
+          "ko": "포함하다",
+          "ex": "Does the price include breakfast?",
+          "exKo": "가격에 조식이 포함되나요?"
+        },
+        {
+          "id": "cancel",
+          "w": "cancel",
+          "pos": "동",
+          "ko": "취소하다",
+          "ex": "Can I cancel my reservation?",
+          "exKo": "예약을 취소할 수 있나요?"
+        },
+        {
+          "id": "change",
+          "w": "change",
+          "pos": "동",
+          "ko": "바꾸다, 변경하다",
+          "ex": "I need to change the date.",
+          "exKo": "날짜를 바꿔야 해요."
+        },
+        {
+          "id": "confirm",
+          "w": "confirm",
+          "pos": "동",
+          "ko": "확인하다",
+          "ex": "I would like to confirm my reservation.",
+          "exKo": "예약을 확인하고 싶어요."
+        },
+        {
+          "id": "problem",
+          "w": "problem",
+          "pos": "명",
+          "ko": "문제",
+          "ex": "There is a problem with my order.",
+          "exKo": "제 주문에 문제가 있어요."
+        },
+        {
+          "id": "broken",
+          "w": "broken",
+          "pos": "형",
+          "ko": "고장 난, 깨진",
+          "ex": "The screen is broken.",
+          "exKo": "화면이 깨졌어요."
+        },
+        {
+          "id": "not-working",
+          "w": "not working",
+          "pos": "구",
+          "ko": "작동하지 않는",
+          "ex": "The air conditioner is not working.",
+          "exKo": "에어컨이 작동하지 않아요."
+        },
+        {
+          "id": "wrong",
+          "w": "wrong",
+          "pos": "형",
+          "ko": "잘못된",
+          "ex": "You gave me the wrong size.",
+          "exKo": "사이즈를 잘못 주셨어요."
+        },
+        {
+          "id": "missing",
+          "w": "missing",
+          "pos": "형",
+          "ko": "빠진, 없어진",
+          "ex": "One item is missing from my order.",
+          "exKo": "주문한 것 중 하나가 빠졌어요."
+        },
+        {
+          "id": "replace",
+          "w": "replace",
+          "pos": "동",
+          "ko": "교체하다",
+          "ex": "Could you replace it with a new one?",
+          "exKo": "새것으로 교체해 주실 수 있나요?"
+        },
+        {
+          "id": "repair",
+          "w": "repair",
+          "pos": "동",
+          "ko": "수리하다",
+          "ex": "How long does it take to repair it?",
+          "exKo": "수리하는 데 얼마나 걸리나요?"
+        },
+        {
+          "id": "alternative",
+          "w": "alternative",
+          "pos": "명",
+          "ko": "대안",
+          "ex": "Let me give you some alternatives.",
+          "exKo": "몇 가지 대안을 드릴게요."
+        },
+        {
+          "id": "instead",
+          "w": "instead",
+          "pos": "부",
+          "ko": "대신에",
+          "ex": "Can I get a refund instead?",
+          "exKo": "대신 환불받을 수 있을까요?"
+        },
+        {
+          "id": "apologize",
+          "w": "apologize",
+          "pos": "동",
+          "ko": "사과하다",
+          "ex": "The manager apologized for the mistake.",
+          "exKo": "매니저가 실수에 대해 사과했어요."
+        },
+        {
+          "id": "inconvenience",
+          "w": "inconvenience",
+          "pos": "명",
+          "ko": "불편",
+          "ex": "Sorry for the inconvenience.",
+          "exKo": "불편을 드려 죄송합니다."
+        },
+        {
+          "id": "unfortunately",
+          "w": "unfortunately",
+          "pos": "부",
+          "ko": "안타깝게도",
+          "ex": "Unfortunately, I cannot come tonight.",
+          "exKo": "안타깝게도 오늘 밤에 못 가요."
+        },
+        {
+          "id": "i-m-afraid",
+          "w": "I'm afraid",
+          "pos": "구",
+          "ko": "유감이지만, 미안하지만",
+          "ex": "I'm afraid I have to cancel our plans.",
+          "exKo": "미안하지만 약속을 취소해야 할 것 같아."
+        },
+        {
+          "id": "by-any-chance",
+          "w": "by any chance",
+          "pos": "구",
+          "ko": "혹시",
+          "ex": "Do you have a table for two, by any chance?",
+          "exKo": "혹시 두 명 자리 있나요?"
+        },
+        {
+          "id": "as-soon-as-possible",
+          "w": "as soon as possible",
+          "pos": "구",
+          "ko": "가능한 한 빨리",
+          "ex": "Please call me back as soon as possible.",
+          "exKo": "가능한 한 빨리 다시 전화 주세요."
+        },
+        {
+          "id": "call-back",
+          "w": "call back",
+          "pos": "구",
+          "ko": "다시 전화하다",
+          "ex": "Can I call you back later?",
+          "exKo": "나중에 다시 전화해도 될까요?"
+        },
+        {
+          "id": "leave-a-message",
+          "w": "leave a message",
+          "pos": "구",
+          "ko": "메시지를 남기다",
+          "ex": "Can I leave a message?",
+          "exKo": "메시지를 남겨도 될까요?"
+        },
+        {
+          "id": "reschedule",
+          "w": "reschedule",
+          "pos": "동",
+          "ko": "일정을 다시 잡다",
+          "ex": "Can we reschedule for next week?",
+          "exKo": "다음 주로 다시 잡을 수 있을까?"
+        },
+        {
+          "id": "make-it",
+          "w": "make it",
+          "pos": "구",
+          "ko": "(약속에) 가다, 시간 맞춰 가다",
+          "ex": "I don't think I can make it tonight.",
+          "exKo": "오늘 밤엔 못 갈 것 같아."
+        },
+        {
+          "id": "come-down-with",
+          "w": "come down with",
+          "pos": "구",
+          "ko": "(병에) 걸리다",
+          "ex": "I came down with a cold.",
+          "exKo": "감기에 걸렸어요."
+        },
+        {
+          "id": "fever",
+          "w": "fever",
+          "pos": "명",
+          "ko": "열",
+          "ex": "I have a high fever.",
+          "exKo": "열이 많이 나요."
+        },
+        {
+          "id": "owe",
+          "w": "owe",
+          "pos": "동",
+          "ko": "빚지다",
+          "ex": "How much do I owe you?",
+          "exKo": "내가 얼마 주면 돼?"
+        },
+        {
+          "id": "treat",
+          "w": "treat",
+          "pos": "동",
+          "ko": "대접하다, 한턱내다",
+          "ex": "Let me treat you to dinner.",
+          "exKo": "내가 저녁 살게."
+        },
+        {
+          "id": "make-up-for",
+          "w": "make up for",
+          "pos": "구",
+          "ko": "보상하다, 만회하다",
+          "ex": "I will make up for it next time.",
+          "exKo": "다음에 꼭 보상할게."
+        },
+        {
+          "id": "deal-with",
+          "w": "deal with",
+          "pos": "구",
+          "ko": "처리하다, 다루다",
+          "ex": "How did you deal with the problem?",
+          "exKo": "그 문제를 어떻게 처리했어요?"
+        },
+        {
+          "id": "solve",
+          "w": "solve",
+          "pos": "동",
+          "ko": "해결하다",
+          "ex": "We solved the problem together.",
+          "exKo": "같이 문제를 해결했어요."
+        },
+        {
+          "id": "customer-service",
+          "w": "customer service",
+          "pos": "명",
+          "ko": "고객센터",
+          "ex": "I called customer service right away.",
+          "exKo": "바로 고객센터에 전화했어요."
+        },
+        {
+          "id": "warranty",
+          "w": "warranty",
+          "pos": "명",
+          "ko": "보증 (기간)",
+          "ex": "The laptop is still under warranty.",
+          "exKo": "노트북이 아직 보증 기간이에요."
+        }
+      ]
+    },
+    {
+      "id": "feeling",
+      "name": "감정·느낌",
+      "desc": "경험 이야기에서 감정 말하기",
+      "words": [
+        {
+          "id": "excited",
+          "w": "excited",
+          "pos": "형",
+          "ko": "신난, 들뜬",
+          "ex": "I was so excited before the concert.",
+          "exKo": "콘서트 전에 너무 신났어요."
+        },
+        {
+          "id": "nervous",
+          "w": "nervous",
+          "pos": "형",
+          "ko": "긴장한",
+          "ex": "I was nervous on my first day at work.",
+          "exKo": "첫 출근날 긴장했어요."
+        },
+        {
+          "id": "embarrassed",
+          "w": "embarrassed",
+          "pos": "형",
+          "ko": "창피한, 당황한",
+          "ex": "I was so embarrassed when I fell down.",
+          "exKo": "넘어졌을 때 너무 창피했어요."
+        },
+        {
+          "id": "disappointed",
+          "w": "disappointed",
+          "pos": "형",
+          "ko": "실망한",
+          "ex": "We were disappointed because it rained.",
+          "exKo": "비가 와서 실망했어요."
+        },
+        {
+          "id": "surprised",
+          "w": "surprised",
+          "pos": "형",
+          "ko": "놀란",
+          "ex": "I was surprised by the ending.",
+          "exKo": "결말에 놀랐어요."
+        },
+        {
+          "id": "shocked",
+          "w": "shocked",
+          "pos": "형",
+          "ko": "충격받은",
+          "ex": "Everyone was shocked by the news.",
+          "exKo": "모두 그 소식에 충격받았어요."
+        },
+        {
+          "id": "relieved",
+          "w": "relieved",
+          "pos": "형",
+          "ko": "안도한",
+          "ex": "I was relieved when I found my wallet.",
+          "exKo": "지갑을 찾았을 때 안도했어요."
+        },
+        {
+          "id": "upset",
+          "w": "upset",
+          "pos": "형",
+          "ko": "속상한, 화난",
+          "ex": "I was upset because the package was late.",
+          "exKo": "택배가 늦어서 속상했어요."
+        },
+        {
+          "id": "annoyed",
+          "w": "annoyed",
+          "pos": "형",
+          "ko": "짜증 난",
+          "ex": "I get annoyed when people are late.",
+          "exKo": "사람들이 늦으면 짜증 나요."
+        },
+        {
+          "id": "frustrated",
+          "w": "frustrated",
+          "pos": "형",
+          "ko": "답답한, 좌절한",
+          "ex": "I felt frustrated because I could not find the place.",
+          "exKo": "장소를 못 찾아서 답답했어요."
+        },
+        {
+          "id": "satisfied",
+          "w": "satisfied",
+          "pos": "형",
+          "ko": "만족한",
+          "ex": "I was satisfied with the service.",
+          "exKo": "서비스에 만족했어요."
+        },
+        {
+          "id": "grateful",
+          "w": "grateful",
+          "pos": "형",
+          "ko": "감사하는",
+          "ex": "I am grateful for my friends.",
+          "exKo": "친구들에게 고마워요."
+        },
+        {
+          "id": "proud",
+          "w": "proud",
+          "pos": "형",
+          "ko": "자랑스러운",
+          "ex": "I was proud of myself after the marathon.",
+          "exKo": "마라톤 뒤에 제 자신이 자랑스러웠어요."
+        },
+        {
+          "id": "scared",
+          "w": "scared",
+          "pos": "형",
+          "ko": "무서운, 겁먹은",
+          "ex": "I was scared during the horror movie.",
+          "exKo": "공포 영화 보는 동안 무서웠어요."
+        },
+        {
+          "id": "worried",
+          "w": "worried",
+          "pos": "형",
+          "ko": "걱정하는",
+          "ex": "My mom was worried about me.",
+          "exKo": "엄마가 저를 걱정하셨어요."
+        },
+        {
+          "id": "stressed-out",
+          "w": "stressed out",
+          "pos": "형",
+          "ko": "스트레스를 받은",
+          "ex": "I am stressed out because of work.",
+          "exKo": "일 때문에 스트레스를 받아요."
+        },
+        {
+          "id": "exhausted",
+          "w": "exhausted",
+          "pos": "형",
+          "ko": "기진맥진한",
+          "ex": "I was exhausted after the long trip.",
+          "exKo": "긴 여행 후에 녹초가 됐어요."
+        },
+        {
+          "id": "bored",
+          "w": "bored",
+          "pos": "형",
+          "ko": "지루해하는",
+          "ex": "I get bored easily at home.",
+          "exKo": "집에 있으면 금방 지루해져요."
+        },
+        {
+          "id": "lonely",
+          "w": "lonely",
+          "pos": "형",
+          "ko": "외로운",
+          "ex": "I felt lonely when I lived alone.",
+          "exKo": "혼자 살 때 외로웠어요."
+        },
+        {
+          "id": "moved",
+          "w": "moved",
+          "pos": "형",
+          "ko": "감동받은",
+          "ex": "I was moved by the singer's voice.",
+          "exKo": "가수 목소리에 감동받았어요."
+        },
+        {
+          "id": "thrilled",
+          "w": "thrilled",
+          "pos": "형",
+          "ko": "아주 기쁜, 신이 난",
+          "ex": "I was thrilled to get the tickets.",
+          "exKo": "표를 구해서 너무 기뻤어요."
+        },
+        {
+          "id": "confused",
+          "w": "confused",
+          "pos": "형",
+          "ko": "혼란스러운",
+          "ex": "I was confused by the subway map.",
+          "exKo": "지하철 노선도가 헷갈렸어요."
+        },
+        {
+          "id": "regret",
+          "w": "regret",
+          "pos": "동",
+          "ko": "후회하다",
+          "ex": "I regret not bringing a jacket.",
+          "exKo": "재킷을 안 가져온 게 후회돼요."
+        },
+        {
+          "id": "feel-down",
+          "w": "feel down",
+          "pos": "구",
+          "ko": "기분이 처지다",
+          "ex": "I eat sweets when I feel down.",
+          "exKo": "기분이 처지면 단것을 먹어요."
+        },
+        {
+          "id": "in-a-good-mood",
+          "w": "in a good mood",
+          "pos": "구",
+          "ko": "기분이 좋은",
+          "ex": "I am in a good mood today.",
+          "exKo": "오늘 기분이 좋아요."
+        },
+        {
+          "id": "calm-down",
+          "w": "calm down",
+          "pos": "구",
+          "ko": "진정하다",
+          "ex": "I took a deep breath to calm down.",
+          "exKo": "진정하려고 심호흡을 했어요."
+        },
+        {
+          "id": "miss",
+          "w": "miss",
+          "pos": "동",
+          "ko": "그리워하다",
+          "ex": "I miss my hometown sometimes.",
+          "exKo": "가끔 고향이 그리워요."
+        },
+        {
+          "id": "can-t-wait",
+          "w": "can't wait",
+          "pos": "구",
+          "ko": "몹시 기다려지다",
+          "ex": "I can't wait for the weekend.",
+          "exKo": "주말이 너무 기다려져요."
+        },
+        {
+          "id": "unforgettable",
+          "w": "unforgettable",
+          "pos": "형",
+          "ko": "잊을 수 없는",
+          "ex": "It was an unforgettable experience.",
+          "exKo": "잊을 수 없는 경험이었어요."
+        },
+        {
+          "id": "laugh",
+          "w": "laugh",
+          "pos": "동",
+          "ko": "웃다",
+          "ex": "We could not stop laughing.",
+          "exKo": "웃음이 멈추질 않았어요."
+        },
+        {
+          "id": "cry",
+          "w": "cry",
+          "pos": "동",
+          "ko": "울다",
+          "ex": "I almost cried at the end of the movie.",
+          "exKo": "영화 마지막에 거의 울 뻔했어요."
+        }
+      ]
+    },
+    {
+      "id": "describe",
+      "name": "묘사 형용사·위치",
+      "desc": "장소·물건을 묘사할 때",
+      "words": [
+        {
+          "id": "huge",
+          "w": "huge",
+          "pos": "형",
+          "ko": "거대한, 아주 큰",
+          "ex": "The park is huge.",
+          "exKo": "공원이 아주 커요."
+        },
+        {
+          "id": "tiny",
+          "w": "tiny",
+          "pos": "형",
+          "ko": "아주 작은",
+          "ex": "My first apartment was tiny.",
+          "exKo": "제 첫 아파트는 아주 작았어요."
+        },
+        {
+          "id": "modern",
+          "w": "modern",
+          "pos": "형",
+          "ko": "현대적인",
+          "ex": "The building looks very modern.",
+          "exKo": "건물이 아주 현대적으로 보여요."
+        },
+        {
+          "id": "traditional",
+          "w": "traditional",
+          "pos": "형",
+          "ko": "전통적인",
+          "ex": "We stayed in a traditional Korean house.",
+          "exKo": "한옥에 묵었어요."
+        },
+        {
+          "id": "stylish",
+          "w": "stylish",
+          "pos": "형",
+          "ko": "세련된",
+          "ex": "The cafe has a stylish interior.",
+          "exKo": "그 카페는 인테리어가 세련됐어요."
+        },
+        {
+          "id": "bright",
+          "w": "bright",
+          "pos": "형",
+          "ko": "밝은",
+          "ex": "My room is bright in the morning.",
+          "exKo": "제 방은 아침에 밝아요."
+        },
+        {
+          "id": "dark",
+          "w": "dark",
+          "pos": "형",
+          "ko": "어두운",
+          "ex": "The theater was dark and quiet.",
+          "exKo": "극장은 어둡고 조용했어요."
+        },
+        {
+          "id": "clean",
+          "w": "clean",
+          "pos": "형",
+          "ko": "깨끗한",
+          "ex": "The subway is always clean.",
+          "exKo": "지하철은 항상 깨끗해요."
+        },
+        {
+          "id": "lively",
+          "w": "lively",
+          "pos": "형",
+          "ko": "활기찬",
+          "ex": "The market is lively at night.",
+          "exKo": "시장은 밤에 활기차요."
+        },
+        {
+          "id": "noisy",
+          "w": "noisy",
+          "pos": "형",
+          "ko": "시끄러운",
+          "ex": "The street is noisy because of the traffic.",
+          "exKo": "차가 많아서 길이 시끄러워요."
+        },
+        {
+          "id": "famous",
+          "w": "famous",
+          "pos": "형",
+          "ko": "유명한",
+          "ex": "This place is famous for its view.",
+          "exKo": "이곳은 경치로 유명해요."
+        },
+        {
+          "id": "popular",
+          "w": "popular",
+          "pos": "형",
+          "ko": "인기 있는",
+          "ex": "This cafe is popular among students.",
+          "exKo": "이 카페는 학생들에게 인기 있어요."
+        },
+        {
+          "id": "unique",
+          "w": "unique",
+          "pos": "형",
+          "ko": "독특한",
+          "ex": "The design is really unique.",
+          "exKo": "디자인이 정말 독특해요."
+        },
+        {
+          "id": "comfortable",
+          "w": "comfortable",
+          "pos": "형",
+          "ko": "편안한",
+          "ex": "The chairs are very comfortable.",
+          "exKo": "의자가 아주 편해요."
+        },
+        {
+          "id": "beautiful",
+          "w": "beautiful",
+          "pos": "형",
+          "ko": "아름다운",
+          "ex": "The view from the top was beautiful.",
+          "exKo": "정상에서 본 경치가 아름다웠어요."
+        },
+        {
+          "id": "amazing",
+          "w": "amazing",
+          "pos": "형",
+          "ko": "굉장한, 놀라운",
+          "ex": "The night view was amazing.",
+          "exKo": "야경이 끝내줬어요."
+        },
+        {
+          "id": "impressive",
+          "w": "impressive",
+          "pos": "형",
+          "ko": "인상적인",
+          "ex": "The performance was impressive.",
+          "exKo": "공연이 인상적이었어요."
+        },
+        {
+          "id": "old-fashioned",
+          "w": "old-fashioned",
+          "pos": "형",
+          "ko": "구식의, 옛날식의",
+          "ex": "My grandma's house is a little old-fashioned.",
+          "exKo": "할머니 댁은 좀 옛날식이에요."
+        },
+        {
+          "id": "fancy",
+          "w": "fancy",
+          "pos": "형",
+          "ko": "고급스러운, 화려한",
+          "ex": "We ate at a fancy restaurant.",
+          "exKo": "고급 식당에서 먹었어요."
+        },
+        {
+          "id": "simple",
+          "w": "simple",
+          "pos": "형",
+          "ko": "단순한, 간단한",
+          "ex": "I had a simple breakfast.",
+          "exKo": "간단히 아침을 먹었어요."
+        },
+        {
+          "id": "wide",
+          "w": "wide",
+          "pos": "형",
+          "ko": "넓은",
+          "ex": "The road is wide and flat.",
+          "exKo": "길이 넓고 평평해요."
+        },
+        {
+          "id": "narrow",
+          "w": "narrow",
+          "pos": "형",
+          "ko": "좁은",
+          "ex": "The streets in my hometown are narrow.",
+          "exKo": "고향의 길은 좁아요."
+        },
+        {
+          "id": "located",
+          "w": "located",
+          "pos": "형",
+          "ko": "~에 위치한",
+          "ex": "The cafe is located near my office.",
+          "exKo": "카페는 회사 근처에 있어요."
+        },
+        {
+          "id": "surrounded-by",
+          "w": "surrounded by",
+          "pos": "구",
+          "ko": "~로 둘러싸인",
+          "ex": "The village is surrounded by mountains.",
+          "exKo": "그 마을은 산으로 둘러싸여 있어요."
+        },
+        {
+          "id": "within-walking-distance",
+          "w": "within walking distance",
+          "pos": "구",
+          "ko": "걸어갈 수 있는 거리에",
+          "ex": "The park is within walking distance.",
+          "exKo": "공원은 걸어갈 수 있는 거리에 있어요."
+        },
+        {
+          "id": "full-of",
+          "w": "full of",
+          "pos": "구",
+          "ko": "~로 가득한",
+          "ex": "The street is full of restaurants.",
+          "exKo": "길에 식당이 가득해요."
+        },
+        {
+          "id": "look-like",
+          "w": "look like",
+          "pos": "구",
+          "ko": "~처럼 보이다",
+          "ex": "The building looks like a castle.",
+          "exKo": "그 건물은 성처럼 생겼어요."
+        },
+        {
+          "id": "on-the-first-floor",
+          "w": "on the first floor",
+          "pos": "구",
+          "ko": "1층에",
+          "ex": "The cafe is on the first floor.",
+          "exKo": "카페는 1층에 있어요."
+        },
+        {
+          "id": "in-the-middle-of",
+          "w": "in the middle of",
+          "pos": "구",
+          "ko": "~의 한가운데에",
+          "ex": "There is a big tree in the middle of the yard.",
+          "exKo": "마당 한가운데에 큰 나무가 있어요."
+        },
+        {
+          "id": "at-the-end-of",
+          "w": "at the end of",
+          "pos": "구",
+          "ko": "~의 끝에",
+          "ex": "The bathroom is at the end of the hall.",
+          "exKo": "화장실은 복도 끝에 있어요."
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "name": "필수 동사구",
+      "desc": "어느 주제에나 쓰는 동사 표현",
+      "words": [
+        {
+          "id": "turn-on",
+          "w": "turn on",
+          "pos": "구",
+          "ko": "켜다",
+          "ex": "I turn on the TV when I get home.",
+          "exKo": "집에 오면 TV를 켜요."
+        },
+        {
+          "id": "turn-off",
+          "w": "turn off",
+          "pos": "구",
+          "ko": "끄다",
+          "ex": "I turn off my phone during the movie.",
+          "exKo": "영화 볼 때 휴대폰을 꺼요."
+        },
+        {
+          "id": "put-on",
+          "w": "put on",
+          "pos": "구",
+          "ko": "입다, 신다, 착용하다",
+          "ex": "I put on my running shoes and went out.",
+          "exKo": "러닝화를 신고 나갔어요."
+        },
+        {
+          "id": "pick-up",
+          "w": "pick up",
+          "pos": "구",
+          "ko": "데리러 가다; 집어 들다",
+          "ex": "I picked up my friend at the station.",
+          "exKo": "역에서 친구를 데리러 갔어요."
+        },
+        {
+          "id": "drop-by",
+          "w": "drop by",
+          "pos": "구",
+          "ko": "잠깐 들르다",
+          "ex": "I dropped by a cafe on my way home.",
+          "exKo": "집에 가는 길에 카페에 잠깐 들렀어요."
+        },
+        {
+          "id": "find-out",
+          "w": "find out",
+          "pos": "구",
+          "ko": "알게 되다",
+          "ex": "I found out that the store was closed.",
+          "exKo": "가게가 문을 닫았다는 걸 알게 됐어요."
+        },
+        {
+          "id": "figure-out",
+          "w": "figure out",
+          "pos": "구",
+          "ko": "알아내다, 이해하다",
+          "ex": "I could not figure out how to use the machine.",
+          "exKo": "기계 쓰는 법을 알 수가 없었어요."
+        },
+        {
+          "id": "look-for",
+          "w": "look for",
+          "pos": "구",
+          "ko": "찾다",
+          "ex": "I was looking for a gift for my mom.",
+          "exKo": "엄마 선물을 찾고 있었어요."
+        },
+        {
+          "id": "look-up",
+          "w": "look up",
+          "pos": "구",
+          "ko": "(정보를) 찾아보다",
+          "ex": "I looked up the address on my phone.",
+          "exKo": "휴대폰으로 주소를 찾아봤어요."
+        },
+        {
+          "id": "run-out-of",
+          "w": "run out of",
+          "pos": "구",
+          "ko": "~이 다 떨어지다",
+          "ex": "We ran out of water during the hike.",
+          "exKo": "등산 중에 물이 다 떨어졌어요."
+        },
+        {
+          "id": "get-lost",
+          "w": "get lost",
+          "pos": "구",
+          "ko": "길을 잃다",
+          "ex": "We got lost in the city.",
+          "exKo": "도시에서 길을 잃었어요."
+        },
+        {
+          "id": "show-up",
+          "w": "show up",
+          "pos": "구",
+          "ko": "나타나다",
+          "ex": "My friend showed up an hour late.",
+          "exKo": "친구가 한 시간 늦게 나타났어요."
+        },
+        {
+          "id": "give-up",
+          "w": "give up",
+          "pos": "구",
+          "ko": "포기하다",
+          "ex": "I almost gave up, but I finished the race.",
+          "exKo": "거의 포기할 뻔했지만 완주했어요."
+        },
+        {
+          "id": "try-out",
+          "w": "try out",
+          "pos": "구",
+          "ko": "시험 삼아 해 보다",
+          "ex": "I tried out a new yoga class.",
+          "exKo": "새 요가 수업을 한번 들어 봤어요."
+        },
+        {
+          "id": "set-up",
+          "w": "set up",
+          "pos": "구",
+          "ko": "설치하다, 준비하다",
+          "ex": "We set up the tent by the river.",
+          "exKo": "강가에 텐트를 쳤어요."
+        },
+        {
+          "id": "put-off",
+          "w": "put off",
+          "pos": "구",
+          "ko": "미루다",
+          "ex": "I put off cleaning my room.",
+          "exKo": "방 청소를 미뤘어요."
+        },
+        {
+          "id": "come-up-with",
+          "w": "come up with",
+          "pos": "구",
+          "ko": "(생각을) 떠올리다",
+          "ex": "We came up with a better plan.",
+          "exKo": "더 좋은 계획을 생각해 냈어요."
+        },
+        {
+          "id": "end-up",
+          "w": "end up",
+          "pos": "구",
+          "ko": "결국 ~하게 되다",
+          "ex": "We ended up staying at home.",
+          "exKo": "결국 집에 있게 됐어요."
+        },
+        {
+          "id": "take-a-picture",
+          "w": "take a picture",
+          "pos": "구",
+          "ko": "사진을 찍다",
+          "ex": "We took a lot of pictures at the beach.",
+          "exKo": "해변에서 사진을 많이 찍었어요."
+        },
+        {
+          "id": "take-a-break",
+          "w": "take a break",
+          "pos": "구",
+          "ko": "잠깐 쉬다",
+          "ex": "Let's take a break for ten minutes.",
+          "exKo": "10분만 쉬자."
+        },
+        {
+          "id": "have-fun",
+          "w": "have fun",
+          "pos": "구",
+          "ko": "즐겁게 보내다",
+          "ex": "We had so much fun at the festival.",
+          "exKo": "축제에서 정말 재밌게 놀았어요."
+        },
+        {
+          "id": "have-a-great-time",
+          "w": "have a great time",
+          "pos": "구",
+          "ko": "좋은 시간을 보내다",
+          "ex": "We had a great time in Jeju.",
+          "exKo": "제주에서 좋은 시간을 보냈어요."
+        },
+        {
+          "id": "make-a-plan",
+          "w": "make a plan",
+          "pos": "구",
+          "ko": "계획을 세우다",
+          "ex": "We made a plan for the weekend.",
+          "exKo": "주말 계획을 세웠어요."
+        },
+        {
+          "id": "make-friends",
+          "w": "make friends",
+          "pos": "구",
+          "ko": "친구를 사귀다",
+          "ex": "I made friends at the gym.",
+          "exKo": "헬스장에서 친구를 사귀었어요."
+        },
+        {
+          "id": "keep-in-touch",
+          "w": "keep in touch",
+          "pos": "구",
+          "ko": "연락하고 지내다",
+          "ex": "We still keep in touch.",
+          "exKo": "우리는 아직 연락하고 지내요."
+        },
+        {
+          "id": "run-into",
+          "w": "run into",
+          "pos": "구",
+          "ko": "우연히 마주치다",
+          "ex": "I ran into my old teacher at the mall.",
+          "exKo": "쇼핑몰에서 옛날 선생님을 우연히 만났어요."
+        },
+        {
+          "id": "be-into",
+          "w": "be into",
+          "pos": "구",
+          "ko": "~에 빠져 있다",
+          "ex": "I am into Korean dramas these days.",
+          "exKo": "요즘 한국 드라마에 빠져 있어요."
+        },
+        {
+          "id": "used-to",
+          "w": "used to",
+          "pos": "구",
+          "ko": "(예전에) ~하곤 했다",
+          "ex": "I used to play soccer after school.",
+          "exKo": "방과 후에 축구를 하곤 했어요."
+        },
+        {
+          "id": "be-used-to",
+          "w": "be used to",
+          "pos": "구",
+          "ko": "~에 익숙하다",
+          "ex": "I am used to the cold weather.",
+          "exKo": "추운 날씨에 익숙해요."
+        },
+        {
+          "id": "get-used-to",
+          "w": "get used to",
+          "pos": "구",
+          "ko": "~에 익숙해지다",
+          "ex": "It took a month to get used to my new job.",
+          "exKo": "새 일에 익숙해지는 데 한 달 걸렸어요."
+        },
+        {
+          "id": "decide-to",
+          "w": "decide to",
+          "pos": "구",
+          "ko": "~하기로 결정하다",
+          "ex": "We decided to stay one more night.",
+          "exKo": "하룻밤 더 묵기로 했어요."
+        },
+        {
+          "id": "try-to",
+          "w": "try to",
+          "pos": "구",
+          "ko": "~하려고 노력하다",
+          "ex": "I try to go to bed early.",
+          "exKo": "일찍 자려고 노력해요."
+        },
+        {
+          "id": "manage-to",
+          "w": "manage to",
+          "pos": "구",
+          "ko": "간신히 ~해내다",
+          "ex": "I managed to catch the last train.",
+          "exKo": "간신히 막차를 탔어요."
+        },
+        {
+          "id": "forget-to",
+          "w": "forget to",
+          "pos": "구",
+          "ko": "~하는 것을 잊다",
+          "ex": "I forgot to bring my umbrella.",
+          "exKo": "우산 가져오는 걸 깜빡했어요."
+        },
+        {
+          "id": "realize",
+          "w": "realize",
+          "pos": "동",
+          "ko": "깨닫다",
+          "ex": "I realized I left my phone at home.",
+          "exKo": "휴대폰을 집에 두고 온 걸 깨달았어요."
+        },
+        {
+          "id": "happen",
+          "w": "happen",
+          "pos": "동",
+          "ko": "일어나다, 생기다",
+          "ex": "Something funny happened on the way.",
+          "exKo": "가는 길에 웃긴 일이 있었어요."
+        },
+        {
+          "id": "spend",
+          "w": "spend",
+          "pos": "동",
+          "ko": "(시간·돈을) 쓰다",
+          "ex": "I spend a lot of time on my phone.",
+          "exKo": "휴대폰에 시간을 많이 써요."
+        },
+        {
+          "id": "prefer",
+          "w": "prefer",
+          "pos": "동",
+          "ko": "더 좋아하다",
+          "ex": "I prefer tea to coffee.",
+          "exKo": "저는 커피보다 차가 좋아요."
+        },
+        {
+          "id": "enjoy",
+          "w": "enjoy",
+          "pos": "동",
+          "ko": "즐기다",
+          "ex": "I enjoy cooking for my family.",
+          "exKo": "가족을 위해 요리하는 걸 즐겨요."
+        },
+        {
+          "id": "depend-on",
+          "w": "depend on",
+          "pos": "구",
+          "ko": "~에 달려 있다",
+          "ex": "It depends on the weather.",
+          "exKo": "날씨에 따라 달라요."
+        }
+      ]
+    },
+    {
+      "id": "linkers",
+      "name": "시간·빈도·연결 표현",
+      "desc": "답변 흐름을 잡아 주는 말",
+      "words": [
+        {
+          "id": "first-of-all",
+          "w": "first of all",
+          "pos": "구",
+          "ko": "우선, 먼저",
+          "ex": "First of all, I check the weather.",
+          "exKo": "우선 날씨를 확인해요."
+        },
+        {
+          "id": "after-that",
+          "w": "after that",
+          "pos": "구",
+          "ko": "그 후에",
+          "ex": "After that, we went to a cafe.",
+          "exKo": "그 후에 카페에 갔어요."
+        },
+        {
+          "id": "then",
+          "w": "then",
+          "pos": "부",
+          "ko": "그다음에",
+          "ex": "Then, I take a shower.",
+          "exKo": "그다음에 샤워를 해요."
+        },
+        {
+          "id": "finally",
+          "w": "finally",
+          "pos": "부",
+          "ko": "마침내, 마지막으로",
+          "ex": "Finally, we arrived at the hotel.",
+          "exKo": "마침내 호텔에 도착했어요."
+        },
+        {
+          "id": "suddenly",
+          "w": "suddenly",
+          "pos": "부",
+          "ko": "갑자기",
+          "ex": "Suddenly, it started to rain.",
+          "exKo": "갑자기 비가 오기 시작했어요."
+        },
+        {
+          "id": "at-first",
+          "w": "at first",
+          "pos": "구",
+          "ko": "처음에는",
+          "ex": "At first, I did not like it.",
+          "exKo": "처음엔 별로였어요."
+        },
+        {
+          "id": "in-the-end",
+          "w": "in the end",
+          "pos": "구",
+          "ko": "결국",
+          "ex": "In the end, everything was fine.",
+          "exKo": "결국 다 괜찮았어요."
+        },
+        {
+          "id": "luckily",
+          "w": "luckily",
+          "pos": "부",
+          "ko": "다행히",
+          "ex": "Luckily, I found my wallet.",
+          "exKo": "다행히 지갑을 찾았어요."
+        },
+        {
+          "id": "anyway",
+          "w": "anyway",
+          "pos": "부",
+          "ko": "어쨌든, 아무튼",
+          "ex": "Anyway, it was a great day.",
+          "exKo": "아무튼 멋진 하루였어요."
+        },
+        {
+          "id": "to-be-honest",
+          "w": "to be honest",
+          "pos": "구",
+          "ko": "솔직히 말하면",
+          "ex": "To be honest, I do not like crowded places.",
+          "exKo": "솔직히 붐비는 곳은 싫어요."
+        },
+        {
+          "id": "actually",
+          "w": "actually",
+          "pos": "부",
+          "ko": "사실은",
+          "ex": "Actually, I have never been there.",
+          "exKo": "사실 거기 가 본 적이 없어요."
+        },
+        {
+          "id": "especially",
+          "w": "especially",
+          "pos": "부",
+          "ko": "특히",
+          "ex": "I love fruit, especially strawberries.",
+          "exKo": "과일을 좋아하는데 특히 딸기를 좋아해요."
+        },
+        {
+          "id": "for-example",
+          "w": "for example",
+          "pos": "구",
+          "ko": "예를 들어",
+          "ex": "For example, I sometimes cook pasta.",
+          "exKo": "예를 들어 가끔 파스타를 만들어요."
+        },
+        {
+          "id": "on-the-other-hand",
+          "w": "on the other hand",
+          "pos": "구",
+          "ko": "반면에",
+          "ex": "On the other hand, the city is very noisy.",
+          "exKo": "반면에 도시는 아주 시끄러워요."
+        },
+        {
+          "id": "however",
+          "w": "however",
+          "pos": "부",
+          "ko": "하지만",
+          "ex": "However, the price was too high.",
+          "exKo": "하지만 가격이 너무 비쌌어요."
+        },
+        {
+          "id": "because-of",
+          "w": "because of",
+          "pos": "구",
+          "ko": "~ 때문에",
+          "ex": "I stayed home because of the rain.",
+          "exKo": "비 때문에 집에 있었어요."
+        },
+        {
+          "id": "that-s-why",
+          "w": "that's why",
+          "pos": "구",
+          "ko": "그래서 ~해요",
+          "ex": "That's why I love this place.",
+          "exKo": "그래서 이곳이 좋아요."
+        },
+        {
+          "id": "these-days",
+          "w": "these days",
+          "pos": "구",
+          "ko": "요즘",
+          "ex": "These days, I am busy with work.",
+          "exKo": "요즘 일 때문에 바빠요."
+        },
+        {
+          "id": "in-the-past",
+          "w": "in the past",
+          "pos": "구",
+          "ko": "예전에는",
+          "ex": "In the past, people wrote letters.",
+          "exKo": "예전에는 사람들이 편지를 썼어요."
+        },
+        {
+          "id": "nowadays",
+          "w": "nowadays",
+          "pos": "부",
+          "ko": "요즘에는",
+          "ex": "Nowadays, everyone has a smartphone.",
+          "exKo": "요즘엔 모두 스마트폰이 있어요."
+        },
+        {
+          "id": "a-few-years-ago",
+          "w": "a few years ago",
+          "pos": "구",
+          "ko": "몇 년 전에",
+          "ex": "A few years ago, I moved to Seoul.",
+          "exKo": "몇 년 전에 서울로 이사 왔어요."
+        },
+        {
+          "id": "once-a-week",
+          "w": "once a week",
+          "pos": "구",
+          "ko": "일주일에 한 번",
+          "ex": "I go hiking once a week.",
+          "exKo": "일주일에 한 번 등산을 가요."
+        },
+        {
+          "id": "twice-a-month",
+          "w": "twice a month",
+          "pos": "구",
+          "ko": "한 달에 두 번",
+          "ex": "I go to the movies twice a month.",
+          "exKo": "한 달에 두 번 영화 보러 가요."
+        },
+        {
+          "id": "every-other-day",
+          "w": "every other day",
+          "pos": "구",
+          "ko": "이틀에 한 번",
+          "ex": "I go jogging every other day.",
+          "exKo": "이틀에 한 번 조깅해요."
+        },
+        {
+          "id": "usually",
+          "w": "usually",
+          "pos": "부",
+          "ko": "보통",
+          "ex": "I usually wake up at seven.",
+          "exKo": "보통 7시에 일어나요."
+        },
+        {
+          "id": "sometimes",
+          "w": "sometimes",
+          "pos": "부",
+          "ko": "가끔",
+          "ex": "I sometimes skip breakfast.",
+          "exKo": "가끔 아침을 걸러요."
+        },
+        {
+          "id": "rarely",
+          "w": "rarely",
+          "pos": "부",
+          "ko": "거의 ~않는",
+          "ex": "I rarely eat fast food.",
+          "exKo": "패스트푸드는 거의 안 먹어요."
+        },
+        {
+          "id": "almost-every-day",
+          "w": "almost every day",
+          "pos": "구",
+          "ko": "거의 매일",
+          "ex": "I drink coffee almost every day.",
+          "exKo": "거의 매일 커피를 마셔요."
+        },
+        {
+          "id": "before-i-knew-it",
+          "w": "before I knew it",
+          "pos": "구",
+          "ko": "어느새",
+          "ex": "Before I knew it, it was midnight.",
+          "exKo": "어느새 자정이었어요."
+        },
+        {
+          "id": "since-then",
+          "w": "since then",
+          "pos": "구",
+          "ko": "그 이후로",
+          "ex": "Since then, I always carry an umbrella.",
+          "exKo": "그 이후로 항상 우산을 가지고 다녀요."
+        },
+        {
+          "id": "while",
+          "w": "while",
+          "pos": "접",
+          "ko": "~하는 동안",
+          "ex": "I listen to music while I cook.",
+          "exKo": "요리하는 동안 음악을 들어요."
+        },
+        {
+          "id": "as-soon-as",
+          "w": "as soon as",
+          "pos": "구",
+          "ko": "~하자마자",
+          "ex": "As soon as I got home, I fell asleep.",
+          "exKo": "집에 오자마자 잠들었어요."
+        }
+      ]
+    }
+  ]
+}

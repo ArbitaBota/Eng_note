@@ -30,6 +30,10 @@ export interface AppState {
   srs: Record<string, SrsEntry>;
   /** 날짜별 본 문장 sid 목록 */
   daily: Record<string, string[]>;
+  /** 단어 간격 반복 기록. 키 = `{파트id}:{단어id}`. 카드에서 한 번이라도 답하면 생긴다 */
+  words: Record<string, SrsEntry>;
+  /** 별표한 단어 */
+  savedWords: Record<string, number>;
 }
 
 const KEY = 'engnote:v1';
@@ -41,6 +45,8 @@ const initial = (): AppState => ({
   savedExpressions: {},
   srs: {},
   daily: {},
+  words: {},
+  savedWords: {},
 });
 
 function read(): AppState {
@@ -156,6 +162,24 @@ export function gradeCard(sid: string, known: boolean) {
   });
 }
 
+/** 단어 카드: 몰랐어 → 내일 다시, 알았어 → 간격 2배 (1→2→4→8…) */
+export function gradeWord(key: string, known: boolean) {
+  update((s) => {
+    const cur = s.words[key] ?? { interval: 0, due: today() };
+    const interval = known ? Math.max(1, cur.interval * 2) : 1;
+    return { ...s, words: { ...s.words, [key]: { interval: known ? interval : 0, due: today(interval) } } };
+  });
+}
+
+export function toggleSavedWord(key: string) {
+  update((s) => {
+    const saved = { ...s.savedWords };
+    if (saved[key]) delete saved[key];
+    else saved[key] = Date.now();
+    return { ...s, savedWords: saved };
+  });
+}
+
 export function resetProgress() {
   // 내 정보·음성 설정은 남기고 학습 기록만 지움
   commit({ ...initial(), settings: state.settings });
@@ -170,10 +194,21 @@ export const dueCards = (s: AppState) => {
     .map(([sid]) => sid);
 };
 
+/** 오늘(또는 지난) 복습할 단어 키 */
+export const dueWords = (s: AppState) => {
+  const t = today();
+  return Object.entries(s.words).filter(([, e]) => e.due <= t).map(([k]) => k);
+};
+
+/** 단어 상태: 새 단어 / 학습 중(최근에 몰랐어) / 외움(최근에 알았어) */
+export type WordStatus = 'new' | 'learning' | 'known';
+export const wordStatus = (e?: SrsEntry): WordStatus => (!e ? 'new' : e.interval >= 1 ? 'known' : 'learning');
+
 export const todaySeenCount = (s: AppState) => (s.daily[today()] ?? []).length;
 
 export const todaySavedCount = (s: AppState) => {
   const t = today();
-  return [...Object.values(s.savedExpressions), ...Object.values(s.savedSentences)].filter((ts) => dateOf(ts) === t)
+  return [...Object.values(s.savedExpressions), ...Object.values(s.savedSentences), ...Object.values(s.savedWords)]
+    .filter((ts) => dateOf(ts) === t)
     .length;
 };

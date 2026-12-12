@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { enabledParts, getPart } from '../parts/registry';
-import type { ContentFile, PartContent, Question, SentenceRef, Topic } from './types';
+import type { ContentFile, PartContent, PartVocab, Question, SentenceRef, Topic, VocabFile, WordRef } from './types';
 
 export const DEFAULT_ROLES: Record<string, string> = {
   S: '주어', V: '동사', O: '목적어', C: '보어', M: '수식어', L: '연결어',
@@ -125,6 +125,75 @@ export function useAllParts(): State<PartContent[]> {
   useEffect(() => {
     let alive = true;
     loadAllParts().then(
+      (data) => alive && setS({ data }),
+      (e) => alive && setS({ error: String(e?.message ?? e) }),
+    );
+    return () => { alive = false; };
+  }, []);
+  return s;
+}
+
+/* ---------- 단어장 (보카) ---------- */
+
+
+const vocabCache = new Map<string, Promise<PartVocab>>();
+
+export function loadVocab(partId: string): Promise<PartVocab> {
+  let p = vocabCache.get(partId);
+  if (!p) {
+    p = (async () => {
+      const def = getPart(partId);
+      const files = await Promise.all(
+        (def?.vocabFiles ?? []).map(async (f) => {
+          const res = await fetch(dataUrl(f));
+          if (!res.ok) throw new Error(`${f} 파일을 불러오지 못했어요 (${res.status})`);
+          return (await res.json()) as VocabFile;
+        }),
+      );
+      return { partId, groups: files.flatMap((f) => f.groups ?? []) };
+    })();
+    p.catch(() => vocabCache.delete(partId));
+    vocabCache.set(partId, p);
+  }
+  return p;
+}
+
+export const wordKey = (partId: string, wordId: string) => `${partId}:${wordId}`;
+
+export function wordsOf(v: PartVocab, groupId?: string): WordRef[] {
+  return v.groups
+    .filter((g) => !groupId || g.id === groupId)
+    .flatMap((g) => g.words.map((word) => ({ key: wordKey(v.partId, word.id), partId: v.partId, groupId: g.id, word })));
+}
+
+export function findWord(vocabs: PartVocab[], key: string): WordRef | undefined {
+  const i = key.indexOf(':');
+  const partId = key.slice(0, i);
+  const v = vocabs.find((x) => x.partId === partId);
+  return v ? wordsOf(v).find((w) => w.key === key) : undefined;
+}
+
+export const loadAllVocab = () => Promise.all(enabledParts().filter((p) => p.vocabFiles?.length).map((p) => loadVocab(p.id)));
+
+export function useVocab(partId: string): State<PartVocab> {
+  const [s, setS] = useState<State<PartVocab>>({});
+  useEffect(() => {
+    let alive = true;
+    setS({});
+    loadVocab(partId).then(
+      (data) => alive && setS({ data }),
+      (e) => alive && setS({ error: String(e?.message ?? e) }),
+    );
+    return () => { alive = false; };
+  }, [partId]);
+  return s;
+}
+
+export function useAllVocab(): State<PartVocab[]> {
+  const [s, setS] = useState<State<PartVocab[]>>({});
+  useEffect(() => {
+    let alive = true;
+    loadAllVocab().then(
       (data) => alive && setS({ data }),
       (e) => alive && setS({ error: String(e?.message ?? e) }),
     );
