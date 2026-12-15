@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ChevronRight, Layers, Sparkles, PartyPopper, BookOpenCheck } from 'lucide-react';
 import { useVocab, wordsOf } from '../content/loader';
+import { getPart } from '../parts/registry';
 import type { PartVocab, WordRef } from '../content/types';
 import { dueWords, getState, gradeWord, today, useStore, wordStatus } from '../lib/storage';
 import { Empty, ErrorBox, ICON, Loading, Segmented, TopBar } from '../components/ui';
@@ -22,7 +23,7 @@ function useCounts(refs: WordRef[]) {
   }, [refs, words]);
 }
 
-/** 학습 → 오픽 → [보카] 탭 내용 */
+/** 학습 → 파트 → [보카] 탭 내용 (실생활 회화는 탭 없이 이 화면) */
 export function VocabHome({ partId }: { partId: string }) {
   const nav = useNavigate();
   const { data, error } = useVocab(partId);
@@ -37,7 +38,7 @@ export function VocabHome({ partId }: { partId: string }) {
     <div className="stack">
       <section className="card">
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
-          <h2 className="h-section">오픽 보카</h2>
+          <h2 className="h-section">{partId === 'opic' ? '오픽 보카' : getPart(partId)?.name ?? '보카'}</h2>
           <span className="caption">{counts.total}단어</span>
         </div>
         <div className="progress" style={{ marginTop: 12 }}>

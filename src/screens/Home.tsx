@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom';
-import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck, Languages } from 'lucide-react';
+import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck, Languages, Coffee } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { parts } from '../parts/registry';
 import { findQuestion, useAllParts, useAllVocab, wordsOf } from '../content/loader';
@@ -8,7 +8,7 @@ import { useFill } from '../lib/placeholders';
 import { ICON, TopBar } from '../components/ui';
 
 const PART_ICONS: Record<string, LucideIcon> = {
-  opic: MessageSquareText, grammar: BookA, verbs: Zap, conversation: Clapperboard, toeic: FileCheck,
+  opic: MessageSquareText, grammar: BookA, verbs: Zap, conversation: Clapperboard, daily: Coffee, toeic: FileCheck,
 };
 
 export default function Home() {
@@ -21,8 +21,9 @@ export default function Home() {
   const due = useStore((s) => dueCards(s).length + dueWords(s).length);
   const vocab = useAllVocab();
   const wordProgress = useStore((s) => s.words);
-  const vocabTotal = vocab.data?.reduce((n, v) => n + wordsOf(v).length, 0) ?? 0;
-  const vocabKnown = Object.values(wordProgress).filter((e) => wordStatus(e) === 'known').length;
+  // 홈의 '오픽 보카' 카드는 오픽 단어만 센다 (다른 파트 단어장은 파트 목록에서)
+  const vocabTotal = vocab.data?.filter((v) => v.partId === 'opic').reduce((n, v) => n + wordsOf(v).length, 0) ?? 0;
+  const vocabKnown = Object.entries(wordProgress).filter(([k, e]) => k.startsWith('opic:') && wordStatus(e) === 'known').length;
 
   const lastInfo = last && data?.find((c) => c.partId === last.partId);
   const lastQ = lastInfo ? findQuestion(lastInfo, last!.questionId) : undefined;

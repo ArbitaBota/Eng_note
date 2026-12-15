@@ -36,7 +36,9 @@ export default function Topics() {
   useEffect(() => setFilter('전체'), [partId]);
   const [params, setParams] = useSearchParams();
   const hasVocab = !!part?.vocabFiles?.length;
-  const view = hasVocab && params.get('view') === 'vocab' ? 'vocab' : 'topics';
+  // 단어장만 있는 파트(실생활 회화)는 탭 없이 바로 단어장
+  const vocabOnly = hasVocab && !part?.files.length;
+  const view = vocabOnly || (hasVocab && params.get('view') === 'vocab') ? 'vocab' : 'topics';
 
   if (!part) return <Navigate to="/" replace />;
   const chips = part.categories?.length ? ['전체', ...part.categories] : [];
@@ -48,7 +50,7 @@ export default function Topics() {
     <>
       <TopBar large title={<PartTabs current={partId} />} />
       <main className="page">
-        {hasVocab && (
+        {hasVocab && !vocabOnly && (
           <div style={{ marginBottom: 12 }}>
             <Segmented
               label="학습 종류"

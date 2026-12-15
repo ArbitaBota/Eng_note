@@ -1,0 +1,1043 @@
+# 실생활 회화 1000단어 (중급 위주, 상황별) — node scripts/build-content.mjs 로 data/daily_conversation.json 생성
+# 형식: 단어 | 품사 | 뜻 | 예문 | 예문 해석     (품사: 명 동 형 부 구 접 전)
+@file daily_conversation.json
+
+G home | 집·집안일 | 집 안에서 살림하고 정리할 때
+do the dishes | 구 | 설거지하다 | I'll do the dishes since you cooked. | 네가 요리했으니까 설거지는 내가 할게.
+do the laundry | 구 | 빨래하다 | I usually do the laundry on Sundays. | 저는 보통 일요일에 빨래를 해요.
+fold | 동 | (옷 등을) 개다, 접다 | Can you help me fold these towels? | 이 수건들 개는 것 좀 도와줄래?
+hang out the laundry | 구 | 빨래를 널다 | It's sunny, so let's hang out the laundry. | 날이 맑으니까 빨래 널자.
+vacuum | 동 | 청소기를 돌리다 | I need to vacuum the living room before the guests come. | 손님 오기 전에 거실 청소기 돌려야 해.
+mop | 동 | 걸레질하다 | Don't walk there, I just mopped the floor. | 거기 걷지 마, 방금 바닥 닦았어.
+wipe | 동 | 닦다, 훔치다 | Could you wipe the table after dinner? | 저녁 먹고 식탁 좀 닦아 줄래?
+tidy up | 구 | 정리하다, 치우다 | I tidied up my room this morning. | 오늘 아침에 방을 정리했어요.
+clutter | 명 | 잡동사니, 어수선함 | There's too much clutter on my desk. | 책상 위에 잡동사니가 너무 많아요.
+messy | 형 | 지저분한, 어질러진 | Sorry, my place is a little messy right now. | 미안, 지금 집이 좀 지저분해.
+spotless | 형 | 티 하나 없이 깨끗한 | Her kitchen is always spotless. | 그녀의 부엌은 항상 티끌 하나 없어요.
+take out the trash | 구 | 쓰레기를 내다 버리다 | Whose turn is it to take out the trash? | 쓰레기 버리는 거 누구 차례야?
+recycling | 명 | 재활용(품) | Put the bottles in the recycling. | 병은 재활용에 넣어.
+separate | 동 | 분리하다, 나누다 | In Korea, we have to separate our food waste. | 한국에서는 음식물 쓰레기를 분리해야 해요.
+leftovers | 명 | 남은 음식 | We can have the leftovers for lunch tomorrow. | 남은 음식은 내일 점심으로 먹으면 돼.
+chores | 명 | 집안일 | We split the chores between the two of us. | 우리는 집안일을 둘이 나눠서 해요.
+landlord | 명 | 집주인 | I called the landlord about the broken heater. | 고장 난 난방기 때문에 집주인한테 전화했어요.
+rent | 명 | 집세, 월세 | The rent here is way too high. | 여기 월세가 너무 비싸요.
+utility bills | 명 | 공과금 | Utility bills go up a lot in winter. | 겨울에는 공과금이 많이 올라요.
+move out | 구 | 이사 나가다 | I'm moving out at the end of the month. | 이달 말에 이사 나가요.
+settle in | 구 | (새 집·환경에) 자리 잡다, 적응하다 | Have you settled in to your new place? | 새 집에는 좀 적응했어?
+neighborhood | 명 | 동네 | My neighborhood is quiet and safe. | 우리 동네는 조용하고 안전해요.
+neighbor | 명 | 이웃 | My upstairs neighbor is really noisy. | 윗집 이웃이 정말 시끄러워요.
+furniture | 명 | 가구 | We bought some secondhand furniture. | 중고 가구를 좀 샀어요.
+drawer | 명 | 서랍 | The scissors are in the top drawer. | 가위는 맨 위 서랍에 있어.
+closet | 명 | 옷장, 붙박이장 | My closet is full of clothes I never wear. | 제 옷장은 안 입는 옷으로 가득해요.
+shelf | 명 | 선반 | Can you reach the top shelf? | 맨 위 선반에 손 닿아?
+outlet | 명 | 콘센트 | Is there an outlet near the bed? | 침대 근처에 콘센트 있어?
+plug in | 구 | 플러그를 꽂다 | Did you plug in the rice cooker? | 밥솥 플러그 꽂았어?
+light bulb | 명 | 전구 | The light bulb in the bathroom burned out. | 화장실 전구가 나갔어요.
+leak | 동 | (물 등이) 새다 | The kitchen sink is leaking again. | 부엌 싱크대에서 또 물이 새요.
+clogged | 형 | 막힌 | The toilet is clogged. | 변기가 막혔어요.
+fix | 동 | 고치다 | My dad fixed the door handle for me. | 아빠가 문손잡이를 고쳐 주셨어요.
+repairman | 명 | 수리 기사 | The repairman is coming at two. | 수리 기사님이 두 시에 오세요.
+heating | 명 | 난방 | The heating isn't working properly. | 난방이 제대로 안 돼요.
+air conditioner | 명 | 에어컨 | Can you turn down the air conditioner? | 에어컨 좀 약하게 해 줄래?
+turn on | 구 | (전원을) 켜다 | Turn on the light, it's too dark. | 불 좀 켜, 너무 어두워.
+turn off | 구 | (전원을) 끄다 | Don't forget to turn off the gas. | 가스 잠그는 거 잊지 마.
+ventilate | 동 | 환기하다 | Open the window to ventilate the room. | 방 환기하게 창문 좀 열어.
+stuffy | 형 | 답답한, 통풍이 안 되는 | It's really stuffy in here. | 여기 정말 답답하다.
+cozy | 형 | 아늑한 | Your apartment is small but cozy. | 네 집은 작지만 아늑하다.
+spacious | 형 | 넓은 | The living room is bright and spacious. | 거실이 밝고 넓어요.
+lock | 동 | 잠그다 | Did you lock the front door? | 현관문 잠갔어?
+doorbell | 명 | 초인종 | Someone just rang the doorbell. | 방금 누가 초인종 눌렀어.
+package | 명 | 택배, 소포 | My package was left at the door. | 택배가 문 앞에 놓여 있었어요.
+pet | 명 | 반려동물 | Are pets allowed in this building? | 이 건물에서 반려동물 키워도 돼요?
+feed | 동 | 먹이를 주다 | Can you feed the cat while I'm away? | 나 없는 동안 고양이 밥 좀 줄래?
+water the plants | 구 | 화분에 물을 주다 | I forgot to water the plants again. | 또 화분에 물 주는 걸 잊었어요.
+renovate | 동 | 리모델링하다, 보수하다 | We're renovating the bathroom this summer. | 올여름에 화장실을 리모델링해요.
+housewarming party | 명 | 집들이 | I'm having a housewarming party on Saturday. | 토요일에 집들이를 해요.
+
+G routine | 하루 일과·잠 | 아침부터 밤까지의 일상
+alarm | 명 | 알람, 자명종 | I didn't hear my alarm this morning. | 오늘 아침에 알람 소리를 못 들었어요.
+snooze | 동 | (알람을) 미루다, 잠깐 더 자다 | I always snooze my alarm three times. | 저는 늘 알람을 세 번은 미뤄요.
+oversleep | 동 | 늦잠 자다 | I overslept and missed the bus. | 늦잠 자서 버스를 놓쳤어요.
+sleep in | 구 | (일부러) 늦잠 자다 | I like to sleep in on weekends. | 주말에는 늦잠 자는 걸 좋아해요.
+wake up | 구 | 잠에서 깨다 | I woke up in the middle of the night. | 한밤중에 잠이 깼어요.
+get up | 구 | (잠자리에서) 일어나다 | I get up at six on weekdays. | 평일에는 6시에 일어나요.
+early bird | 명 | 아침형 인간 | I'm an early bird, so I work best in the morning. | 저는 아침형이라 아침에 일이 제일 잘돼요.
+night owl | 명 | 올빼미형 인간 | My brother is a night owl. | 우리 형은 올빼미형이에요.
+get ready | 구 | 준비하다 | It takes me thirty minutes to get ready. | 준비하는 데 30분 걸려요.
+brush my teeth | 구 | 이를 닦다 | I brush my teeth right after breakfast. | 아침 먹고 바로 이를 닦아요.
+take a shower | 구 | 샤워하다 | I take a quick shower every morning. | 매일 아침 간단히 샤워해요.
+dry my hair | 구 | 머리를 말리다 | Give me five minutes to dry my hair. | 머리 말리게 5분만 줘.
+put on makeup | 구 | 화장하다 | She puts on makeup on the subway. | 그녀는 지하철에서 화장을 해요.
+get dressed | 구 | 옷을 입다 | Hurry up and get dressed. | 빨리 옷 입어.
+skip breakfast | 구 | 아침을 거르다 | I often skip breakfast when I'm busy. | 바쁠 때는 아침을 자주 걸러요.
+grab | 동 | 급히 먹다, 집어 들다 | Let's grab a sandwich on the way. | 가는 길에 샌드위치 하나 사 먹자.
+in a hurry | 구 | 서둘러, 급하게 | Sorry, I'm in a hurry right now. | 미안, 지금 좀 급해.
+on time | 구 | 제시간에 | The train arrived on time. | 기차가 제시간에 도착했어요.
+running late | 구 | 늦어지는 중인 | I'm running late, I'll be there in ten minutes. | 좀 늦어, 10분 후에 도착해.
+rush hour | 명 | 출퇴근 혼잡 시간 | The subway is packed during rush hour. | 출퇴근 시간에는 지하철이 꽉 차요.
+lunch break | 명 | 점심시간 | I take a walk during my lunch break. | 점심시간에 산책을 해요.
+nap | 명 | 낮잠 | I took a short nap after lunch. | 점심 먹고 잠깐 낮잠을 잤어요.
+get off work | 구 | 퇴근하다 | What time do you get off work? | 몇 시에 퇴근해요?
+run errands | 구 | 볼일을 보다, 심부름하다 | I have to run some errands this afternoon. | 오늘 오후에 볼일이 좀 있어요.
+grocery shopping | 명 | 장보기 | I do my grocery shopping on Saturday mornings. | 저는 토요일 아침에 장을 봐요.
+unwind | 동 | 긴장을 풀다, 쉬다 | I take a hot bath to unwind. | 긴장을 풀려고 뜨거운 물에 목욕해요.
+chill | 동 | 편히 쉬다, 빈둥거리다 | I just chilled at home all day. | 하루 종일 집에서 그냥 쉬었어.
+binge-watch | 동 | (드라마를) 몰아 보다 | I binge-watched the whole series last weekend. | 지난 주말에 그 시리즈를 몰아서 다 봤어요.
+scroll | 동 | (화면을) 넘기다, 스크롤하다 | I scroll through my phone before bed. | 자기 전에 휴대폰을 넘겨 봐요.
+stay up late | 구 | 늦게까지 안 자다 | I stayed up late studying for the test. | 시험공부하느라 늦게까지 안 잤어요.
+pull an all-nighter | 구 | 밤을 새우다 | I had to pull an all-nighter to finish the report. | 보고서 끝내려고 밤을 새워야 했어요.
+fall asleep | 구 | 잠들다 | I fell asleep on the couch. | 소파에서 잠들어 버렸어요.
+can't sleep | 구 | 잠이 안 오다 | I can't sleep when it's too hot. | 너무 더우면 잠이 안 와요.
+toss and turn | 구 | 뒤척이다 | I tossed and turned all night. | 밤새 뒤척였어요.
+insomnia | 명 | 불면증 | Too much coffee gives me insomnia. | 커피를 많이 마시면 잠을 못 자요.
+yawn | 동 | 하품하다 | Stop yawning, it's making me sleepy. | 하품 좀 그만해, 나까지 졸려.
+sleepy | 형 | 졸린 | I always get sleepy after lunch. | 점심 먹고 나면 항상 졸려요.
+exhausted | 형 | 녹초가 된 | I'm exhausted after this long week. | 긴 한 주를 보내서 완전 녹초예요.
+worn out | 형 | 지친, 닳은 | You look worn out. Get some rest. | 너 지쳐 보여. 좀 쉬어.
+refreshed | 형 | 상쾌한, 개운한 | I feel refreshed after a good night's sleep. | 푹 자고 나니 개운해요.
+routine | 명 | 일과, 루틴 | Exercise is part of my morning routine. | 운동은 제 아침 루틴의 일부예요.
+usually | 부 | 보통, 대개 | I usually eat dinner around seven. | 보통 7시쯤 저녁을 먹어요.
+once in a while | 구 | 가끔, 이따금 | I eat out once in a while. | 가끔 외식해요.
+on weekdays | 구 | 평일에 | I don't drink on weekdays. | 평일에는 술을 안 마셔요.
+day off | 명 | 쉬는 날, 휴무 | Tomorrow is my day off. | 내일은 쉬는 날이에요.
+productive | 형 | 생산적인 | I had a really productive day. | 정말 알찬 하루를 보냈어요.
+lazy | 형 | 게으른, 나른한 | It was a lazy Sunday afternoon. | 나른한 일요일 오후였어요.
+kill time | 구 | 시간을 때우다 | I read a book to kill time. | 시간 때우려고 책을 읽었어요.
+schedule | 명 | 일정 | My schedule is packed this week. | 이번 주는 일정이 꽉 찼어요.
+to-do list | 명 | 할 일 목록 | I write a to-do list every morning. | 매일 아침 할 일 목록을 써요.
+
+G cooking | 요리·주방 | 집에서 음식을 만들 때
+recipe | 명 | 요리법, 레시피 | Can you send me the recipe? | 레시피 좀 보내 줄래?
+ingredient | 명 | 재료 | We're missing a few ingredients. | 재료가 몇 개 없어요.
+chop | 동 | (잘게) 썰다 | Chop the onions into small pieces. | 양파를 잘게 썰어.
+slice | 동 | 얇게 썰다 | Could you slice the bread for me? | 빵 좀 썰어 줄래?
+peel | 동 | 껍질을 벗기다 | I'll peel the potatoes. | 감자 껍질은 내가 깔게.
+grate | 동 | (강판에) 갈다 | Grate some cheese on top. | 위에 치즈를 좀 갈아서 올려.
+mix | 동 | 섞다 | Mix the flour and the eggs. | 밀가루랑 달걀을 섞어.
+stir | 동 | 젓다 | Keep stirring so it doesn't burn. | 타지 않게 계속 저어.
+boil | 동 | 끓이다, 삶다 | Boil the water first. | 먼저 물을 끓여.
+fry | 동 | 굽다, 튀기다 | I fried some eggs for breakfast. | 아침으로 달걀 프라이를 했어요.
+stir-fry | 동 | 볶다 | Stir-fry the vegetables for two minutes. | 채소를 2분 동안 볶아.
+grill | 동 | 석쇠에 굽다 | Let's grill some meat this weekend. | 이번 주말에 고기 좀 구워 먹자.
+bake | 동 | (오븐에) 굽다 | My mom bakes cookies every Christmas. | 엄마는 크리스마스마다 쿠키를 구워요.
+steam | 동 | 찌다 | Steamed vegetables are healthier. | 찐 채소가 더 건강해요.
+simmer | 동 | 약불로 뭉근히 끓이다 | Let the soup simmer for twenty minutes. | 국을 20분 동안 약불에 끓여.
+season | 동 | 간을 하다, 양념하다 | Season it with salt and pepper. | 소금이랑 후추로 간을 해.
+taste | 동 | 맛보다 | Taste it and tell me if it needs more salt. | 맛보고 소금 더 필요한지 말해 줘.
+bland | 형 | 싱거운, 밍밍한 | The soup is a little bland. | 국이 좀 싱거워요.
+salty | 형 | 짠 | This is way too salty. | 이거 너무 짜다.
+spicy | 형 | 매운 | I can't handle spicy food. | 저는 매운 음식을 못 먹어요.
+greasy | 형 | 기름진, 느끼한 | I don't feel like eating anything greasy. | 느끼한 건 먹고 싶지 않아요.
+sour | 형 | 신 | This kimchi is too sour now. | 이 김치는 이제 너무 시어요.
+burnt | 형 | 탄 | Oops, the toast is burnt. | 앗, 토스트가 탔어.
+undercooked | 형 | 덜 익은 | The chicken looks undercooked. | 닭고기가 덜 익은 것 같아요.
+fresh | 형 | 신선한 | These strawberries are really fresh. | 이 딸기 정말 싱싱하다.
+expired | 형 | 유통기한이 지난 | This milk expired two days ago. | 이 우유 이틀 전에 유통기한 지났어.
+go bad | 구 | (음식이) 상하다 | The bread went bad already. | 빵이 벌써 상했어.
+frozen | 형 | 냉동된, 얼어 있는 | I always keep frozen dumplings at home. | 저는 집에 냉동 만두를 늘 갖춰 둬요.
+defrost | 동 | 해동하다 | Defrost the meat before you cook it. | 고기는 요리하기 전에 해동해.
+microwave | 동 | 전자레인지에 데우다 | Just microwave it for one minute. | 그냥 전자레인지에 1분 돌려.
+heat up | 구 | 데우다 | I'll heat up the leftovers. | 남은 음식 데울게.
+cutting board | 명 | 도마 | Where's the cutting board? | 도마 어디 있어?
+pan | 명 | 프라이팬, 냄비 | Heat the pan before you add the oil. | 기름 넣기 전에 팬을 달궈.
+pot | 명 | (깊은) 냄비 | We need a bigger pot for the soup. | 국 끓이려면 더 큰 냄비가 필요해.
+rice cooker | 명 | 밥솥 | Put the rice in the rice cooker. | 쌀을 밥솥에 넣어.
+fridge | 명 | 냉장고 | There's nothing in the fridge. | 냉장고에 아무것도 없어.
+freezer | 명 | 냉동실 | Put the ice cream back in the freezer. | 아이스크림 냉동실에 다시 넣어.
+spill | 동 | 엎지르다, 흘리다 | I spilled soy sauce on the floor. | 바닥에 간장을 쏟았어요.
+measure | 동 | 재다, 계량하다 | You don't have to measure everything exactly. | 다 정확히 잴 필요는 없어.
+portion | 명 | (음식의) 1인분, 양 | The portions here are huge. | 여기는 양이 엄청 많아요.
+homemade | 형 | 집에서 만든 | Nothing beats homemade food. | 집밥이 최고예요.
+from scratch | 구 | 처음부터 직접 | She made the sauce from scratch. | 그녀는 소스를 처음부터 직접 만들었어요.
+meal prep | 명 | 음식을 미리 만들어 두기 | I do meal prep for the whole week on Sundays. | 일요일마다 일주일 치 음식을 미리 만들어 둬요.
+packed lunch | 명 | 도시락 | I bring a packed lunch to work. | 회사에 도시락을 싸 가요.
+snack | 명 | 간식 | Do you want a snack? | 간식 먹을래?
+craving | 명 | (특정 음식이) 당김 | I have a craving for fried chicken. | 치킨이 당겨요.
+starving | 형 | 배가 몹시 고픈 | I'm starving. Let's eat. | 배고파 죽겠어. 먹자.
+full | 형 | 배부른 | I'm so full, I can't eat another bite. | 너무 배불러서 한 입도 더 못 먹겠어.
+picky eater | 명 | 편식하는 사람 | My son is a picky eater. | 우리 아들은 편식이 심해요.
+vegetarian | 명 | 채식주의자 | My girlfriend is a vegetarian. | 제 여자 친구는 채식주의자예요.
+
+G restaurant | 식당·카페 | 밖에서 먹고 마실 때
+reservation | 명 | 예약 | I'd like to make a reservation for four. | 네 명 예약하고 싶어요.
+table for two | 구 | 두 명 자리 | Can we get a table for two? | 두 명 자리 있어요?
+wait list | 명 | 대기 명단 | Can you put us on the wait list? | 대기 명단에 올려 주시겠어요?
+menu | 명 | 메뉴(판) | Could we see the menu, please? | 메뉴 좀 볼 수 있을까요?
+recommend | 동 | 추천하다 | What do you recommend here? | 여기 뭐가 맛있어요?
+specialty | 명 | 대표 메뉴, 전문 요리 | What's the specialty of the house? | 이 집 대표 메뉴가 뭐예요?
+order | 동 | 주문하다 | Are you ready to order? | 주문하시겠어요?
+go with | 구 | (~으로) 하다, 고르다 | I'll go with the pasta. | 저는 파스타로 할게요.
+appetizer | 명 | 전채 요리 | Let's share an appetizer. | 애피타이저 하나 같이 먹자.
+main course | 명 | 주요리 | The main course was a bit disappointing. | 메인 요리는 좀 실망스러웠어요.
+side dish | 명 | 곁들임 요리, 반찬 | Can I get more side dishes? | 반찬 좀 더 주실 수 있어요?
+refill | 명 | 리필, 다시 채움 | Are refills free here? | 여기 리필 무료예요?
+allergic | 형 | 알레르기가 있는 | I'm allergic to peanuts. | 저 땅콩 알레르기 있어요.
+without | 전 | ~ 없이, ~ 빼고 | Can I get this without onions? | 이거 양파 빼고 주실 수 있어요?
+on the side | 구 | 따로 곁들여서 | Can I have the dressing on the side? | 드레싱은 따로 주시겠어요?
+medium rare | 구 | (고기를) 살짝 익힌 | I'd like my steak medium rare. | 스테이크는 미디엄 레어로 주세요.
+for here | 구 | 매장에서 먹을 | For here or to go? | 드시고 가세요, 가져가세요?
+to go | 구 | 포장해서 | Two lattes to go, please. | 라테 두 잔 포장해 주세요.
+takeout | 명 | 포장 음식 | Let's just get takeout tonight. | 오늘 저녁은 그냥 포장해 오자.
+delivery | 명 | 배달 | How long does delivery take? | 배달 얼마나 걸려요?
+order in | 구 | (음식을) 시켜 먹다 | I'm too tired to cook. Let's order in. | 요리하기 너무 피곤해. 시켜 먹자.
+eat out | 구 | 외식하다 | We eat out about twice a week. | 우리는 일주일에 두 번쯤 외식해요.
+treat | 동 | 한턱내다 | Put your wallet away. I'll treat you. | 지갑 넣어. 내가 살게.
+split the bill | 구 | 나눠 내다 | Do you want to split the bill? | 나눠서 낼래?
+check | 명 | 계산서 | Can we get the check, please? | 계산서 좀 주시겠어요?
+tip | 명 | 팁, 봉사료 | Is the tip included? | 팁 포함인가요?
+waiter | 명 | 종업원 | The waiter was really friendly. | 종업원이 정말 친절했어요.
+server | 명 | (식당) 서버, 종업원 | Let me ask our server. | 서버한테 물어볼게.
+cozy café | 명 | 아늑한 카페 | I found a cozy café near my office. | 회사 근처에 아늑한 카페를 찾았어요.
+iced | 형 | 얼음을 넣은, 아이스 | I'll have an iced americano. | 아이스 아메리카노 주세요.
+decaf | 명 | 디카페인 커피 | Do you have decaf? | 디카페인 있어요?
+extra shot | 명 | (에스프레소) 샷 추가 | Can I get an extra shot? | 샷 추가할 수 있어요?
+whipped cream | 명 | 휘핑크림 | No whipped cream, please. | 휘핑크림은 빼 주세요.
+pastry | 명 | 페이스트리, 빵 | Their pastries are amazing. | 여기 빵이 정말 맛있어요.
+dessert | 명 | 디저트, 후식 | Do you have room for dessert? | 디저트 먹을 배 남았어?
+buffet | 명 | 뷔페 | It's an all-you-can-eat buffet. | 무한 리필 뷔페예요.
+crowded | 형 | 붐비는 | This place is always crowded at lunch. | 여기는 점심때 항상 붐벼요.
+line up | 구 | 줄을 서다 | We lined up for thirty minutes. | 30분 동안 줄 섰어요.
+worth the wait | 구 | 기다릴 만한 가치가 있는 | The food was worth the wait. | 기다린 보람이 있는 맛이었어요.
+pricey | 형 | 값비싼 | It's a bit pricey, but the food is great. | 좀 비싸지만 음식이 훌륭해요.
+reasonable | 형 | (가격이) 적당한 | The prices are pretty reasonable. | 가격이 꽤 괜찮아요.
+tasty | 형 | 맛있는 | The noodles were really tasty. | 국수가 정말 맛있었어요.
+mouth-watering | 형 | 군침 도는 | The smell is mouth-watering. | 냄새만 맡아도 군침이 돌아요.
+disappointing | 형 | 실망스러운 | The service was disappointing. | 서비스가 실망스러웠어요.
+atmosphere | 명 | 분위기 | I love the atmosphere here. | 여기 분위기 정말 좋아요.
+regular | 명 | 단골손님 | I'm a regular at this bakery. | 저는 이 빵집 단골이에요.
+hit the spot | 구 | 딱 원하던 맛이다 | That soup really hit the spot. | 그 국 진짜 딱 먹고 싶던 맛이었어.
+cheers | 구 | 건배 | Cheers to your new job! | 새 직장을 위해 건배!
+drink | 동 | 술을 마시다 | I don't drink much these days. | 요즘은 술을 많이 안 마셔요.
+tipsy | 형 | 알딸딸한, 살짝 취한 | I'm a little tipsy after two glasses. | 두 잔 마셨더니 좀 알딸딸해요.
+
+G shopping | 쇼핑·결제 | 물건을 사고 계산할 때
+browse | 동 | 둘러보다 | I'm just browsing, thanks. | 그냥 둘러보는 중이에요, 감사합니다.
+look for | 구 | 찾다 | I'm looking for a winter jacket. | 겨울 재킷을 찾고 있어요.
+try on | 구 | 입어 보다 | Can I try this on? | 이거 입어 봐도 돼요?
+fitting room | 명 | 탈의실 | Where's the fitting room? | 탈의실이 어디예요?
+size | 명 | 치수, 사이즈 | Do you have this in a bigger size? | 이거 더 큰 사이즈 있어요?
+fit | 동 | (치수가) 맞다 | These jeans don't fit me anymore. | 이 청바지 이제 안 맞아요.
+loose | 형 | 헐렁한 | The shirt is a little loose. | 셔츠가 좀 헐렁해요.
+tight | 형 | 꽉 끼는 | These shoes are too tight. | 이 신발 너무 꽉 껴요.
+suit | 동 | 어울리다 | That color really suits you. | 그 색 너한테 정말 잘 어울린다.
+in stock | 구 | 재고가 있는 | Is this model in stock? | 이 모델 재고 있어요?
+sold out | 형 | 품절된 | Sorry, that size is sold out. | 죄송하지만 그 사이즈는 품절이에요.
+on sale | 구 | 세일 중인 | Everything in this section is on sale. | 이쪽 코너는 전부 세일 중이에요.
+discount | 명 | 할인 | Can I get a student discount? | 학생 할인 받을 수 있어요?
+coupon | 명 | 쿠폰 | I have a coupon for ten percent off. | 10퍼센트 할인 쿠폰이 있어요.
+bargain | 명 | 싸게 산 물건, 특가품 | This bag was a real bargain. | 이 가방 진짜 싸게 잘 샀어요.
+rip-off | 명 | 바가지 | Fifty dollars for this? That's a rip-off. | 이게 50달러라고? 바가지네.
+affordable | 형 | (가격이) 감당할 만한 | I'm looking for something more affordable. | 좀 더 저렴한 걸 찾고 있어요.
+expensive | 형 | 비싼 | It's nice, but it's too expensive. | 좋긴 한데 너무 비싸요.
+budget | 명 | 예산 | It's a little over my budget. | 제 예산을 좀 넘어요.
+afford | 동 | (~을 살) 여유가 있다 | I can't afford a new car right now. | 지금은 새 차를 살 여유가 없어요.
+impulse buy | 명 | 충동구매 | That jacket was an impulse buy. | 그 재킷은 충동구매였어요.
+splurge | 동 | (큰돈을) 펑펑 쓰다 | I splurged on a nice dinner. | 근사한 저녁에 돈을 좀 썼어요.
+window-shop | 동 | 아이쇼핑하다 | We just window-shopped at the mall. | 쇼핑몰에서 그냥 아이쇼핑만 했어요.
+checkout | 명 | 계산대 | The line at the checkout is long. | 계산대 줄이 길어요.
+cashier | 명 | 계산원 | The cashier gave me the wrong change. | 계산원이 거스름돈을 잘못 줬어요.
+pay in cash | 구 | 현금으로 내다 | Can I pay in cash? | 현금으로 내도 돼요?
+by card | 구 | 카드로 | I'll pay by card. | 카드로 낼게요.
+installments | 명 | 할부 | Can I pay in installments? | 할부로 할 수 있어요?
+change | 명 | 거스름돈, 잔돈 | Keep the change. | 잔돈은 가지세요.
+receipt | 명 | 영수증 | Do you need a receipt? | 영수증 필요하세요?
+refund | 명 | 환불 | I'd like a refund for this. | 이거 환불하고 싶어요.
+exchange | 동 | 교환하다 | Can I exchange it for a different color? | 다른 색으로 교환할 수 있어요?
+return | 동 | 반품하다 | I want to return these shoes. | 이 신발 반품하고 싶어요.
+defective | 형 | 결함이 있는 | The charger I bought was defective. | 산 충전기가 불량이었어요.
+warranty | 명 | 품질 보증(서) | It comes with a one-year warranty. | 1년 품질 보증이 돼요.
+gift wrap | 동 | 선물 포장하다 | Could you gift wrap this, please? | 이거 선물 포장해 주시겠어요?
+shopping bag | 명 | 쇼핑백 | Do you need a shopping bag? | 쇼핑백 필요하세요?
+cart | 명 | (쇼핑) 카트, 장바구니 | I left some items in my cart. | 장바구니에 물건 몇 개 담아 뒀어요.
+online shopping | 명 | 온라인 쇼핑 | Online shopping saves me a lot of time. | 온라인 쇼핑 덕분에 시간이 많이 절약돼요.
+free shipping | 명 | 무료 배송 | Orders over thirty dollars get free shipping. | 30달러 이상 주문하면 무료 배송이에요.
+arrive | 동 | 도착하다 | My order should arrive tomorrow. | 주문한 게 내일 도착할 거예요.
+track | 동 | (배송을) 조회하다 | You can track your package online. | 택배는 온라인으로 조회할 수 있어요.
+review | 명 | 후기 | I always read the reviews before I buy. | 사기 전에 항상 후기를 읽어요.
+brand-new | 형 | 완전 새것인 | Is it brand-new or used? | 새 거예요, 중고예요?
+secondhand | 형 | 중고의 | I bought a secondhand bike. | 중고 자전거를 샀어요.
+quality | 명 | 품질 | The quality is better than I expected. | 품질이 생각보다 좋아요.
+brand | 명 | 상표, 브랜드 | Which brand do you usually buy? | 보통 어느 브랜드 사요?
+outlet mall | 명 | 아웃렛 | The outlet mall has great deals. | 아웃렛에 좋은 할인 상품이 많아요.
+convenience store | 명 | 편의점 | I'll grab some water at the convenience store. | 편의점에서 물 좀 살게.
+open 24 hours | 구 | 24시간 영업하는 | Is the pharmacy open 24 hours? | 그 약국 24시간 열어요?
+
+G transport | 교통·길 찾기 | 대중교통을 타고 길을 물을 때
+commute | 명 | 통근(길) | My commute takes about an hour. | 출퇴근하는 데 한 시간쯤 걸려요.
+public transportation | 명 | 대중교통 | I mostly use public transportation. | 저는 주로 대중교통을 이용해요.
+transfer | 동 | 갈아타다 | You need to transfer at the next station. | 다음 역에서 갈아타야 해요.
+get on | 구 | (버스·지하철 등에) 타다 | Get on the green line. | 초록색 노선을 타.
+get off | 구 | 내리다 | Where should I get off? | 어디서 내려야 해요?
+stop | 명 | 정류장 | This bus stop is always crowded. | 이 버스 정류장은 항상 붐벼요.
+platform | 명 | 승강장 | The train leaves from platform three. | 기차는 3번 승강장에서 출발해요.
+line | 명 | (지하철) 노선 | Which line goes to the airport? | 어느 노선이 공항에 가요?
+fare | 명 | 요금 | How much is the bus fare? | 버스 요금이 얼마예요?
+top up | 구 | (교통 카드를) 충전하다 | I need to top up my transit card. | 교통 카드 충전해야 해.
+packed | 형 | 꽉 찬 | The train was packed this morning. | 오늘 아침 기차가 꽉 찼어요.
+miss | 동 | 놓치다 | I missed the last bus. | 막차를 놓쳤어요.
+last train | 명 | 막차(기차·지하철) | What time is the last train? | 막차가 몇 시예요?
+taxi stand | 명 | 택시 승강장 | The taxi stand is right outside. | 택시 승강장은 바로 밖에 있어요.
+pull over | 구 | (차를) 길가에 세우다 | Could you pull over here? | 여기 세워 주시겠어요?
+drop off | 구 | 내려 주다 | Can you drop me off at the station? | 역에서 내려 줄 수 있어?
+pick up | 구 | (차로) 데리러 가다 | I'll pick you up at seven. | 7시에 데리러 갈게.
+give a ride | 구 | 태워 주다 | Can you give me a ride home? | 집까지 태워 줄 수 있어?
+traffic jam | 명 | 교통 체증 | We were stuck in a traffic jam for an hour. | 한 시간 동안 차가 막혀서 꼼짝 못 했어요.
+stuck | 형 | 갇힌, 꼼짝 못 하는 | I'm stuck in traffic. | 차가 막혀서 꼼짝 못 하고 있어.
+detour | 명 | 우회로 | We had to take a detour. | 돌아서 가야 했어요.
+shortcut | 명 | 지름길 | I know a shortcut. | 지름길 알아.
+directions | 명 | 길 안내 | Can you give me directions to the museum? | 박물관 가는 길 좀 알려 주시겠어요?
+get lost | 구 | 길을 잃다 | I got lost on the way here. | 여기 오다가 길을 잃었어요.
+lost | 형 | 길을 잃은 | Excuse me, I think I'm lost. | 실례합니다, 길을 잃은 것 같아요.
+across from | 구 | ~의 맞은편에 | The bank is across from the post office. | 은행은 우체국 맞은편에 있어요.
+next to | 구 | ~ 옆에 | The café is next to the bookstore. | 카페는 서점 옆에 있어요.
+around the corner | 구 | 모퉁이를 돌면 바로 | There's a pharmacy around the corner. | 모퉁이 돌면 약국이 있어요.
+go straight | 구 | 직진하다 | Go straight for two blocks. | 두 블록 직진하세요.
+turn left | 구 | 왼쪽으로 돌다 | Turn left at the traffic light. | 신호등에서 왼쪽으로 도세요.
+intersection | 명 | 교차로 | Turn right at the next intersection. | 다음 교차로에서 오른쪽으로 도세요.
+crosswalk | 명 | 횡단보도 | Use the crosswalk, please. | 횡단보도로 건너세요.
+block | 명 | (도로로 나뉜) 구역, 블록 | It's just three blocks away. | 겨우 세 블록 떨어져 있어요.
+walking distance | 명 | 걸어갈 만한 거리 | The beach is within walking distance. | 해변은 걸어서 갈 수 있는 거리예요.
+far | 형 | 먼 | Is it far from here? | 여기서 멀어요?
+landmark | 명 | 랜드마크, 눈에 띄는 건물 | Is there a landmark nearby? | 근처에 눈에 띄는 건물 있어요?
+navigation | 명 | 내비게이션 | The navigation took us the wrong way. | 내비게이션이 엉뚱한 길로 안내했어요.
+drive | 동 | 운전하다 | Do you drive to work? | 차로 출근해요?
+driver's license | 명 | 운전면허증 | I just got my driver's license. | 막 운전면허를 땄어요.
+parking lot | 명 | 주차장 | The parking lot is full. | 주차장이 꽉 찼어요.
+park | 동 | 주차하다 | Where can I park my car? | 차를 어디에 세울 수 있어요?
+gas station | 명 | 주유소 | Let's stop at a gas station. | 주유소에 들르자.
+speed | 동 | 과속하다 | I got a ticket for speeding. | 과속으로 딱지를 뗐어요.
+seat belt | 명 | 안전벨트 | Fasten your seat belt. | 안전벨트 매.
+flat tire | 명 | 펑크 난 타이어 | We got a flat tire on the highway. | 고속도로에서 타이어가 펑크 났어요.
+pedestrian | 명 | 보행자 | Watch out for pedestrians. | 보행자 조심해.
+bike lane | 명 | 자전거 도로 | There's a bike lane along the river. | 강을 따라 자전거 도로가 있어요.
+scooter | 명 | 스쿠터, 킥보드 | I ride an electric scooter to the station. | 역까지 전동 킥보드를 타요.
+on foot | 구 | 걸어서 | It's ten minutes on foot. | 걸어서 10분이에요.
+in time | 구 | 늦지 않게, 시간 맞춰 | Will we get there in time? | 시간 맞춰 도착할 수 있을까?
+
+G travel | 여행·공항·숙소 | 여행 가서 공항과 숙소에서
+book | 동 | 예약하다 | I booked a hotel near the beach. | 해변 근처에 호텔을 예약했어요.
+itinerary | 명 | 여행 일정 | Let me check our itinerary. | 우리 일정 좀 확인해 볼게.
+passport | 명 | 여권 | Don't forget your passport. | 여권 잊지 마.
+boarding pass | 명 | 탑승권 | Please show your boarding pass. | 탑승권을 보여 주세요.
+check in | 구 | 체크인하다, 탑승 수속하다 | We need to check in two hours early. | 두 시간 일찍 탑승 수속해야 해요.
+check out | 구 | (호텔에서) 체크아웃하다 | What time do we have to check out? | 몇 시에 체크아웃해야 해요?
+luggage | 명 | 짐, 수하물 | How many pieces of luggage do you have? | 짐이 몇 개예요?
+carry-on | 명 | 기내 반입 가방 | I'm only bringing a carry-on. | 기내용 가방만 가져가요.
+overweight | 형 | (무게가) 초과된 | My suitcase is overweight. | 제 캐리어 무게가 초과됐어요.
+aisle seat | 명 | 통로 쪽 좌석 | Can I get an aisle seat? | 통로 쪽 좌석 받을 수 있어요?
+window seat | 명 | 창가 좌석 | I always ask for a window seat. | 저는 항상 창가 자리를 달라고 해요.
+gate | 명 | 탑승구 | Our flight leaves from gate 12. | 우리 비행기는 12번 탑승구에서 출발해요.
+delayed | 형 | 지연된 | Our flight was delayed for three hours. | 비행기가 세 시간 지연됐어요.
+canceled | 형 | 취소된 | My flight got canceled because of the snow. | 눈 때문에 비행기가 취소됐어요.
+layover | 명 | 경유 대기 | We have a four-hour layover in Tokyo. | 도쿄에서 네 시간 경유 대기가 있어요.
+direct flight | 명 | 직항 | Is there a direct flight to Paris? | 파리 가는 직항 있어요?
+jet lag | 명 | 시차증 | I'm still suffering from jet lag. | 아직 시차 적응을 못 했어요.
+customs | 명 | 세관 | It took forever to get through customs. | 세관 통과하는 데 한참 걸렸어요.
+declare | 동 | (세관에) 신고하다 | Do you have anything to declare? | 신고할 물건 있으세요?
+duty-free | 형 | 면세의 | Let's look around the duty-free shops. | 면세점 좀 둘러보자.
+souvenir | 명 | 기념품 | I bought some souvenirs for my family. | 가족 줄 기념품을 좀 샀어요.
+exchange rate | 명 | 환율 | The exchange rate is good right now. | 지금 환율이 좋아요.
+accommodation | 명 | 숙소 | Accommodation is really expensive there. | 거기는 숙소가 정말 비싸요.
+vacancy | 명 | 빈방 | Do you have any vacancies tonight? | 오늘 밤 빈방 있어요?
+front desk | 명 | (호텔) 프런트 | Call the front desk if you need anything. | 필요한 거 있으면 프런트에 전화해.
+room service | 명 | 룸서비스 | Let's just order room service. | 그냥 룸서비스 시키자.
+amenities | 명 | 편의 시설 | The hotel has great amenities. | 그 호텔은 편의 시설이 훌륭해요.
+view | 명 | 전망 | The room has an amazing ocean view. | 방에서 바다 전망이 끝내줘요.
+sightseeing | 명 | 관광 | We spent the whole day sightseeing. | 하루 종일 관광했어요.
+tourist attraction | 명 | 관광 명소 | What are the must-see tourist attractions here? | 여기서 꼭 봐야 할 관광 명소가 뭐예요?
+tourist trap | 명 | 바가지 관광지 | That restaurant is a total tourist trap. | 그 식당은 완전 관광객 바가지 집이에요.
+local | 형 | 현지의, 지역의 | I want to try some local food. | 현지 음식을 먹어 보고 싶어요.
+guided tour | 명 | 가이드 동반 투어 | We joined a guided tour of the old town. | 구시가지 가이드 투어에 참여했어요.
+map | 명 | 지도 | Can I get a map of the city? | 시내 지도 하나 받을 수 있어요?
+backpacking | 명 | 배낭여행 | I went backpacking in Europe after college. | 대학 졸업 후에 유럽 배낭여행을 갔어요.
+road trip | 명 | 자동차 여행 | We took a road trip along the coast. | 해안을 따라 자동차 여행을 했어요.
+pack | 동 | (짐을) 싸다 | Have you packed yet? | 짐 다 쌌어?
+unpack | 동 | (짐을) 풀다 | I'm too tired to unpack. | 짐 풀기엔 너무 피곤해.
+travel insurance | 명 | 여행자 보험 | Did you get travel insurance? | 여행자 보험 들었어?
+visa | 명 | 비자 | Do Koreans need a visa to go there? | 한국인은 거기 가려면 비자가 필요해요?
+round trip | 명 | 왕복 | How much is a round-trip ticket? | 왕복표가 얼마예요?
+one-way | 형 | 편도의 | I only bought a one-way ticket. | 편도표만 샀어요.
+peak season | 명 | 성수기 | Everything is expensive during peak season. | 성수기에는 모든 게 비싸요.
+off-season | 명 | 비수기 | It's cheaper to travel in the off-season. | 비수기에 여행하는 게 더 싸요.
+crowded with tourists | 구 | 관광객으로 붐비는 | The beach was crowded with tourists. | 해변이 관광객으로 붐볐어요.
+take pictures | 구 | 사진을 찍다 | Can you take a picture of us? | 저희 사진 좀 찍어 주시겠어요?
+breathtaking | 형 | 숨 막히게 아름다운 | The view from the top was breathtaking. | 꼭대기에서 본 경치가 숨 막히게 아름다웠어요.
+once-in-a-lifetime | 형 | 일생에 한 번뿐인 | It was a once-in-a-lifetime experience. | 일생에 한 번뿐인 경험이었어요.
+homesick | 형 | 향수병에 걸린 | I got homesick after two weeks. | 2주 지나니까 집이 그리워졌어요.
+hostel | 명 | 호스텔, 저렴한 숙소 | We stayed at a hostel to save money. | 돈 아끼려고 호스텔에 묵었어요.
+
+G health | 몸·병원·약국 | 아프거나 병원에 갈 때
+symptom | 명 | 증상 | What are your symptoms? | 어떤 증상이 있으세요?
+catch a cold | 구 | 감기에 걸리다 | I think I'm catching a cold. | 감기 걸리려는 것 같아요.
+runny nose | 명 | 콧물 | I have a runny nose and a sore throat. | 콧물이 나고 목이 아파요.
+stuffy nose | 명 | 코막힘 | I can't sleep because of my stuffy nose. | 코가 막혀서 잠을 못 자요.
+sore throat | 명 | 목 아픔, 인후통 | Hot tea helps with a sore throat. | 따뜻한 차가 목 아픈 데 좋아요.
+cough | 동 | 기침하다 | I've been coughing all night. | 밤새 기침했어요.
+sneeze | 동 | 재채기하다 | I keep sneezing because of the dust. | 먼지 때문에 계속 재채기가 나요.
+fever | 명 | 열 | I have a slight fever. | 열이 조금 있어요.
+headache | 명 | 두통 | I have a terrible headache. | 머리가 너무 아파요.
+stomachache | 명 | 복통 | I have a stomachache after lunch. | 점심 먹고 배가 아파요.
+dizzy | 형 | 어지러운 | I feel dizzy when I stand up. | 일어서면 어지러워요.
+nauseous | 형 | 메스꺼운 | The smell made me feel nauseous. | 냄새 때문에 속이 메스꺼웠어요.
+throw up | 구 | 토하다 | I threw up twice last night. | 어젯밤에 두 번 토했어요.
+diarrhea | 명 | 설사 | I think the seafood gave me diarrhea. | 해산물 때문에 설사하는 것 같아요.
+food poisoning | 명 | 식중독 | I got food poisoning on my trip. | 여행 가서 식중독에 걸렸어요.
+hurt | 동 | 아프다, 다치게 하다 | My back hurts when I sit too long. | 오래 앉아 있으면 허리가 아파요.
+sprain | 동 | 삐다 | I sprained my ankle playing soccer. | 축구하다가 발목을 삐었어요.
+bruise | 명 | 멍 | Where did you get that bruise? | 그 멍 어디서 생긴 거야?
+cut | 명 | 베인 상처 | It's just a small cut. | 그냥 조금 베인 거예요.
+bleed | 동 | 피가 나다 | Your finger is bleeding. | 너 손가락에서 피 나.
+swollen | 형 | 부은 | My eyes are swollen this morning. | 오늘 아침 눈이 부었어요.
+itchy | 형 | 가려운 | This sweater makes my skin itchy. | 이 스웨터 입으면 피부가 가려워요.
+rash | 명 | 발진, 두드러기 | I got a rash on my arm. | 팔에 두드러기가 났어요.
+sore | 형 | (근육이) 쑤시는, 아픈 | My legs are sore from hiking. | 등산해서 다리가 쑤셔요.
+stiff neck | 명 | 뻐근한 목 | I woke up with a stiff neck. | 자고 일어났더니 목이 뻐근해요.
+see a doctor | 구 | 진찰받다 | You should see a doctor. | 병원에 가 보는 게 좋겠어.
+make an appointment | 구 | (진료) 예약하다 | I'd like to make an appointment with the dentist. | 치과 예약을 하고 싶어요.
+clinic | 명 | 의원, 진료소 | There's a clinic on the first floor. | 1층에 의원이 있어요.
+emergency room | 명 | 응급실 | We had to go to the emergency room. | 응급실에 가야 했어요.
+checkup | 명 | 건강 검진 | I get a checkup once a year. | 1년에 한 번 건강 검진을 받아요.
+prescription | 명 | 처방전 | You need a prescription for this medicine. | 이 약은 처방전이 있어야 해요.
+pharmacy | 명 | 약국 | Is there a pharmacy near here? | 이 근처에 약국 있어요?
+painkiller | 명 | 진통제 | I took a painkiller an hour ago. | 한 시간 전에 진통제를 먹었어요.
+side effect | 명 | 부작용 | Does this medicine have any side effects? | 이 약 부작용 있어요?
+take medicine | 구 | 약을 먹다 | Take this medicine after meals. | 이 약은 식후에 드세요.
+injection | 명 | 주사 | The nurse gave me an injection. | 간호사가 주사를 놔 줬어요.
+get better | 구 | (병이) 나아지다 | I hope you get better soon. | 빨리 낫길 바라.
+recover | 동 | 회복하다 | It took me a week to recover. | 회복하는 데 일주일 걸렸어요.
+under the weather | 구 | 몸이 좀 안 좋은 | I'm feeling a little under the weather. | 몸이 좀 안 좋아요.
+take a sick day | 구 | 병가를 내다 | I took a sick day yesterday. | 어제 병가를 냈어요.
+rest | 명 | 휴식 | You need plenty of rest. | 푹 쉬어야 해요.
+health insurance | 명 | 건강 보험 | Does your health insurance cover this? | 이거 건강 보험 적용돼요?
+dentist | 명 | 치과 의사, 치과 | I'm scared of going to the dentist. | 치과 가는 게 무서워요.
+cavity | 명 | 충치 | The dentist found two cavities. | 치과에서 충치를 두 개 찾았어요.
+in shape | 구 | 건강한, 몸매가 좋은 | I want to get in shape this year. | 올해는 몸을 만들고 싶어요.
+gain weight | 구 | 살이 찌다 | I gained weight over the holidays. | 연휴 동안 살이 쪘어요.
+lose weight | 구 | 살을 빼다 | I'm trying to lose weight. | 살 빼려고 노력 중이에요.
+healthy | 형 | 건강한, 건강에 좋은 | I try to eat healthy. | 건강하게 먹으려고 노력해요.
+stressed out | 형 | 스트레스를 많이 받은 | I've been really stressed out lately. | 요즘 스트레스를 많이 받았어요.
+burned out | 형 | 번아웃이 온, 완전히 지친 | I'm totally burned out from work. | 일 때문에 완전히 번아웃 왔어요.
+
+G work | 회사·업무 | 직장에서 일하고 동료와 대화할 때
+colleague | 명 | (직장) 동료 | I'm having lunch with a colleague. | 동료랑 점심 먹어요.
+boss | 명 | 상사, 사장 | My boss is pretty flexible. | 제 상사는 꽤 융통성 있어요.
+team leader | 명 | 팀장 | I report to the team leader. | 저는 팀장님께 보고해요.
+meeting | 명 | 회의 | I'm stuck in meetings all day. | 하루 종일 회의에 붙잡혀 있어요.
+deadline | 명 | 마감일 | The deadline is this Friday. | 마감이 이번 주 금요일이에요.
+behind schedule | 구 | 일정보다 늦은 | The project is behind schedule. | 프로젝트가 일정보다 늦어지고 있어요.
+on track | 구 | 계획대로 진행 중인 | Don't worry, we're on track. | 걱정 마, 계획대로 가고 있어.
+workload | 명 | 업무량 | My workload doubled this month. | 이번 달 업무량이 두 배가 됐어요.
+swamped | 형 | (일이) 엄청 많은 | I'm swamped with work right now. | 지금 일에 파묻혀 있어요.
+work overtime | 구 | 야근하다 | I worked overtime every day last week. | 지난주에 매일 야근했어요.
+leave early | 구 | 조퇴하다, 일찍 가다 | Can I leave early today? | 오늘 일찍 가도 될까요?
+day shift | 명 | 주간 근무 | I'm on the day shift this week. | 이번 주는 주간 근무예요.
+remote work | 명 | 재택근무, 원격 근무 | Remote work saves me a lot of commuting time. | 재택근무 덕분에 출퇴근 시간이 많이 줄었어요.
+work from home | 구 | 재택근무하다 | I work from home on Mondays. | 월요일에는 재택근무를 해요.
+paid leave | 명 | 유급 휴가 | I still have five days of paid leave left. | 아직 유급 휴가가 5일 남았어요.
+salary | 명 | 월급, 연봉 | The salary isn't great, but I like the work. | 월급은 별로지만 일은 좋아요.
+raise | 명 | 임금 인상 | I'm going to ask for a raise. | 연봉 올려 달라고 말할 거예요.
+promotion | 명 | 승진 | She got a promotion last month. | 그녀는 지난달에 승진했어요.
+job interview | 명 | 면접 | I have a job interview tomorrow. | 내일 면접이 있어요.
+résumé | 명 | 이력서 | I updated my résumé last night. | 어젯밤에 이력서를 고쳤어요.
+apply for | 구 | ~에 지원하다 | I applied for a job at a startup. | 스타트업에 지원했어요.
+hire | 동 | 고용하다 | They're hiring new staff this month. | 이번 달에 신입 직원을 뽑아요.
+quit | 동 | 그만두다 | I'm thinking about quitting my job. | 회사를 그만둘까 생각 중이에요.
+get fired | 구 | 해고되다 | He got fired for being late too often. | 그는 지각을 너무 자주 해서 잘렸어요.
+job hunting | 명 | 구직 활동 | Job hunting is really stressful. | 구직 활동은 정말 스트레스예요.
+part-time job | 명 | 아르바이트 | I had a part-time job at a café in college. | 대학 때 카페에서 아르바이트했어요.
+full-time | 형 | 정규직의, 전일제의 | I'm looking for a full-time position. | 정규직 자리를 찾고 있어요.
+department | 명 | 부서 | Which department do you work in? | 어느 부서에서 일해요?
+client | 명 | 고객, 거래처 | I have a call with a client at three. | 3시에 고객과 통화가 있어요.
+presentation | 명 | 발표 | I'm nervous about my presentation. | 발표 때문에 긴장돼요.
+report | 명 | 보고서 | I have to finish this report by noon. | 정오까지 이 보고서를 끝내야 해요.
+email | 동 | 이메일을 보내다 | I'll email you the file. | 파일은 이메일로 보내 드릴게요.
+get back to | 구 | (나중에) 다시 연락하다 | Let me get back to you on that. | 그건 확인해 보고 다시 연락드릴게요.
+follow up | 구 | 후속 조치하다, 다시 확인하다 | I'll follow up with him tomorrow. | 내일 그분께 다시 확인해 볼게요.
+in charge | 구 | 담당하는, 책임지는 | Who's in charge of this project? | 이 프로젝트 담당자가 누구예요?
+handle | 동 | 처리하다 | Can you handle this by yourself? | 이거 혼자 처리할 수 있겠어?
+take over | 구 | 인계받다, 맡다 | Who's going to take over your work? | 네 일은 누가 맡아?
+brainstorm | 동 | 아이디어를 모으다 | Let's brainstorm some ideas. | 아이디어를 좀 모아 보자.
+feedback | 명 | 의견, 피드백 | Thanks for the feedback. | 피드백 고마워요.
+coworker | 명 | 직장 동료 | My coworkers threw me a birthday party. | 동료들이 생일 파티를 열어 줬어요.
+get along | 구 | 사이좋게 지내다 | We all get along really well. | 우리 다들 정말 사이좋게 지내요.
+company dinner | 명 | 회식 | We have a company dinner tonight. | 오늘 저녁에 회식이 있어요.
+business trip | 명 | 출장 | I'm going on a business trip to Busan. | 부산으로 출장 가요.
+office | 명 | 사무실 | I'll be back in the office by two. | 2시까지는 사무실로 돌아올게요.
+printer | 명 | 프린터 | The printer is jammed again. | 프린터에 또 종이가 걸렸어요.
+log in | 구 | 로그인하다 | I can't log in to the system. | 시스템에 로그인이 안 돼요.
+career | 명 | 경력, 직업 | I want to change my career. | 진로를 바꾸고 싶어요.
+experience | 명 | 경력, 경험 | Do you have any sales experience? | 영업 경력 있어요?
+retire | 동 | 은퇴하다 | My father retired last year. | 아버지는 작년에 은퇴하셨어요.
+workaholic | 명 | 일 중독자 | My husband is a total workaholic. | 우리 남편은 완전 일 중독자예요.
+
+G money | 돈·은행·생활비 | 돈을 쓰고 모으고 관리할 때
+save money | 구 | 돈을 모으다, 아끼다 | I'm trying to save money for a trip. | 여행 가려고 돈 모으는 중이에요.
+spend | 동 | (돈·시간을) 쓰다 | I spend too much on coffee. | 커피에 돈을 너무 많이 써요.
+waste | 동 | 낭비하다 | Don't waste your money on that. | 그런 데 돈 낭비하지 마.
+cost | 동 | (비용이) 들다 | How much does it cost? | 얼마예요?
+worth | 형 | ~의 가치가 있는 | It's expensive, but it's worth it. | 비싸지만 그만한 가치가 있어요.
+broke | 형 | 빈털터리인 | I'm broke until payday. | 월급날까지 빈털터리야.
+payday | 명 | 월급날 | Payday is on the 25th. | 월급날은 25일이에요.
+tight on money | 구 | 돈이 빠듯한 | I'm a bit tight on money this month. | 이번 달은 돈이 좀 빠듯해요.
+cheap | 형 | 싼, 인색한 | Don't be so cheap. | 너무 짜게 굴지 마.
+lend | 동 | 빌려주다 | Can you lend me ten dollars? | 10달러만 빌려줄래?
+borrow | 동 | 빌리다 | Can I borrow your umbrella? | 우산 좀 빌려도 돼?
+owe | 동 | (돈을) 빚지다 | I owe you twenty bucks. | 너한테 20달러 빚졌네.
+pay back | 구 | (빌린 돈을) 갚다 | I'll pay you back tomorrow. | 내일 갚을게.
+bucks | 명 | 달러(구어) | It's only five bucks. | 겨우 5달러야.
+bank account | 명 | 은행 계좌 | I opened a new bank account. | 새 은행 계좌를 만들었어요.
+deposit | 동 | 입금하다 | I deposited my paycheck this morning. | 오늘 아침에 월급을 입금했어요.
+withdraw | 동 | (돈을) 인출하다 | I need to withdraw some cash. | 현금을 좀 찾아야 해요.
+ATM | 명 | 현금 인출기 | Is there an ATM around here? | 이 근처에 현금 인출기 있어요?
+transfer money | 구 | 송금하다, 이체하다 | I'll transfer the money to you tonight. | 오늘 밤에 돈 보내 줄게.
+balance | 명 | 잔액 | Let me check my balance. | 잔액 좀 확인해 볼게요.
+credit card | 명 | 신용카드 | I paid with my credit card. | 신용카드로 냈어요.
+debit card | 명 | 체크카드 | I only use a debit card. | 저는 체크카드만 써요.
+bill | 명 | 청구서, 고지서 | I forgot to pay the phone bill. | 휴대폰 요금 내는 걸 잊었어요.
+due | 형 | (지불) 기한이 된 | The rent is due on the first. | 월세는 1일에 내야 해요.
+fee | 명 | 수수료, 요금 | Is there a fee for this? | 이거 수수료 있어요?
+loan | 명 | 대출 | I took out a loan to buy a car. | 차 사려고 대출을 받았어요.
+interest | 명 | 이자 | The interest rate went up again. | 금리가 또 올랐어요.
+debt | 명 | 빚 | I finally paid off all my debt. | 드디어 빚을 다 갚았어요.
+pay off | 구 | (빚을) 다 갚다 | It took me five years to pay off my student loans. | 학자금 대출 다 갚는 데 5년 걸렸어요.
+savings | 명 | 저축(액) | I used my savings to travel. | 모아 둔 돈으로 여행했어요.
+invest | 동 | 투자하다 | I started investing in stocks. | 주식 투자를 시작했어요.
+stock | 명 | 주식 | Stock prices dropped today. | 오늘 주가가 떨어졌어요.
+expense | 명 | 비용, 지출 | Living expenses are high in Seoul. | 서울은 생활비가 많이 들어요.
+cost of living | 명 | 생활비 | The cost of living keeps going up. | 생활비가 계속 올라요.
+allowance | 명 | 용돈 | My parents gave me a monthly allowance. | 부모님이 매달 용돈을 주셨어요.
+tax | 명 | 세금 | Is tax included in the price? | 가격에 세금 포함이에요?
+price | 명 | 가격 | The price went up again. | 가격이 또 올랐어요.
+raise prices | 구 | 가격을 올리다 | The café raised its prices last month. | 그 카페가 지난달에 가격을 올렸어요.
+pay | 동 | 지불하다, 돈을 내다 | Let me pay this time. | 이번엔 내가 낼게.
+cash | 명 | 현금 | I don't carry much cash. | 현금은 별로 안 갖고 다녀요.
+coin | 명 | 동전 | I need coins for the vending machine. | 자판기에 넣을 동전이 필요해요.
+vending machine | 명 | 자판기 | The vending machine ate my money. | 자판기가 내 돈을 먹었어.
+budget app | 명 | 가계부 앱 | I track my spending with a budget app. | 가계부 앱으로 지출을 기록해요.
+make ends meet | 구 | 겨우 먹고살다 | It's hard to make ends meet these days. | 요즘은 먹고살기가 빠듯해요.
+earn | 동 | (돈을) 벌다 | How much do you earn a month? | 한 달에 얼마 벌어요?
+make money | 구 | 돈을 벌다 | He makes money from his blog. | 그는 블로그로 돈을 벌어요.
+fortune | 명 | 큰돈, 재산 | That watch must have cost a fortune. | 그 시계 엄청 비쌌겠다.
+lottery | 명 | 복권 | What would you do if you won the lottery? | 복권에 당첨되면 뭐 할 거야?
+on a budget | 구 | 예산을 아껴서 | We're traveling on a budget. | 우리는 알뜰하게 여행 중이에요.
+chip in | 구 | (돈을) 조금씩 보태다 | Let's all chip in for her gift. | 다 같이 조금씩 보태서 선물 사자.
+
+G tech | 휴대폰·인터넷·기기 | 폰과 컴퓨터, 인터넷을 쓸 때
+charge | 동 | 충전하다 | I need to charge my phone. | 폰 충전해야 해.
+charger | 명 | 충전기 | Do you have a phone charger? | 폰 충전기 있어?
+battery | 명 | 배터리 | My battery is almost dead. | 배터리가 거의 다 됐어.
+dead | 형 | (배터리가) 다 된, 꺼진 | My phone died in the middle of the call. | 통화 중에 폰이 꺼졌어요.
+signal | 명 | 신호, 수신 | I can't get a signal in the elevator. | 엘리베이터에서는 신호가 안 잡혀요.
+Wi-Fi password | 명 | 와이파이 비밀번호 | What's the Wi-Fi password? | 와이파이 비밀번호가 뭐예요?
+connect | 동 | 연결하다 | I can't connect to the internet. | 인터넷에 연결이 안 돼요.
+slow | 형 | 느린 | The internet is really slow today. | 오늘 인터넷이 정말 느려요.
+freeze | 동 | (화면이) 멈추다 | My laptop keeps freezing. | 노트북이 자꾸 멈춰요.
+crash | 동 | (프로그램이) 다운되다 | The app crashed again. | 앱이 또 튕겼어요.
+restart | 동 | 재시작하다 | Try restarting your phone. | 폰을 다시 켜 봐.
+update | 동 | 업데이트하다 | You should update the app. | 앱 업데이트해야 할 거야.
+download | 동 | 내려받다 | I downloaded the movie to watch on the plane. | 비행기에서 보려고 영화를 내려받았어요.
+install | 동 | 설치하다 | Did you install the app? | 앱 설치했어?
+delete | 동 | 삭제하다 | I accidentally deleted all my photos. | 실수로 사진을 전부 지웠어요.
+back up | 구 | 백업하다 | Always back up your files. | 파일은 항상 백업해 둬.
+storage | 명 | 저장 공간 | My phone is running out of storage. | 폰 저장 공간이 부족해요.
+screenshot | 명 | 화면 캡처 | I'll send you a screenshot. | 화면 캡처해서 보내 줄게.
+text | 동 | 문자를 보내다 | Text me when you get home. | 집에 도착하면 문자해.
+call back | 구 | 다시 전화하다 | Can I call you back later? | 나중에 다시 전화해도 돼?
+missed call | 명 | 부재중 전화 | I have three missed calls from my mom. | 엄마한테 부재중 전화가 세 통 와 있어요.
+voicemail | 명 | 음성 메시지 | Leave me a voicemail. | 음성 메시지 남겨 줘.
+hang up | 구 | 전화를 끊다 | Don't hang up yet. | 아직 끊지 마.
+on the phone | 구 | 통화 중인 | Sorry, I was on the phone. | 미안, 통화 중이었어.
+break up | 구 | (전화가) 끊기다, 지직거리다 | You're breaking up. I can't hear you. | 소리가 끊겨. 잘 안 들려.
+video call | 명 | 영상 통화 | Let's do a video call tonight. | 오늘 밤에 영상 통화하자.
+group chat | 명 | 단체 대화방 | I'll post it in the group chat. | 단톡방에 올릴게.
+notification | 명 | 알림 | I turned off all my notifications. | 알림을 전부 꺼 놨어요.
+silent mode | 명 | 무음 모드 | My phone was on silent mode. | 폰이 무음이었어요.
+post | 동 | (글·사진을) 올리다 | She posted a photo of her dog. | 그녀가 강아지 사진을 올렸어요.
+follow | 동 | 팔로우하다 | I follow a lot of cooking accounts. | 요리 계정을 많이 팔로우해요.
+go viral | 구 | 입소문이 나다, 급속히 퍼지다 | His video went viral overnight. | 그의 영상이 하룻밤 새 엄청 퍼졌어요.
+social media | 명 | 소셜 미디어 | I spend too much time on social media. | 소셜 미디어에 시간을 너무 많이 써요.
+search | 동 | 검색하다 | Just search it online. | 그냥 인터넷에 검색해 봐.
+look up | 구 | (정보를) 찾아보다 | I looked up the word in the dictionary. | 그 단어를 사전에서 찾아봤어요.
+password | 명 | 비밀번호 | I forgot my password again. | 비밀번호를 또 잊어버렸어요.
+account | 명 | 계정 | Someone hacked my account. | 누가 제 계정을 해킹했어요.
+sign up | 구 | 가입하다 | You have to sign up first. | 먼저 가입해야 해요.
+subscribe | 동 | 구독하다 | I subscribe to three streaming services. | 스트리밍 서비스를 세 개 구독해요.
+cancel | 동 | 취소하다, 해지하다 | I canceled my gym membership. | 헬스장 회원권을 해지했어요.
+cracked screen | 명 | 깨진 액정 | I need to fix my cracked screen. | 깨진 액정을 고쳐야 해요.
+earphones | 명 | 이어폰 | I lost one of my earphones. | 이어폰 한쪽을 잃어버렸어요.
+laptop | 명 | 노트북 | I bring my laptop to the café. | 카페에 노트북을 가져가요.
+tablet | 명 | 태블릿 | My kids watch videos on the tablet. | 아이들이 태블릿으로 영상을 봐요.
+user-friendly | 형 | 사용하기 쉬운 | This app is really user-friendly. | 이 앱은 정말 쓰기 편해요.
+tech-savvy | 형 | 기기를 잘 다루는 | My grandma is surprisingly tech-savvy. | 우리 할머니는 의외로 기기를 잘 다루세요.
+addicted | 형 | 중독된 | I'm addicted to my phone. | 저는 폰 중독이에요.
+offline | 부 | 오프라인으로, 접속 끊고 | I try to go offline on weekends. | 주말에는 인터넷을 끊으려고 해요.
+link | 명 | 링크 | Can you send me the link? | 링크 좀 보내 줄래?
+reply | 동 | 답장하다 | Sorry for replying so late. | 답장이 늦어서 미안해.
+
+G friends | 약속·모임·인간관계 | 친구를 만나고 약속을 잡을 때
+hang out | 구 | 어울려 놀다 | Do you want to hang out this weekend? | 이번 주말에 같이 놀래?
+catch up | 구 | (밀린) 이야기를 나누다 | Let's get coffee and catch up. | 커피 마시면서 그동안 얘기 좀 하자.
+get together | 구 | 모이다 | We get together every Christmas. | 우리는 크리스마스마다 모여요.
+make plans | 구 | 약속을 잡다 | Let's make plans for next week. | 다음 주 약속 잡자.
+free | 형 | 한가한, 시간이 되는 | Are you free on Friday? | 금요일에 시간 돼?
+available | 형 | 시간이 되는 | When are you available? | 언제 시간 돼요?
+cancel on | 구 | (~와의) 약속을 취소하다 | Sorry to cancel on you again. | 또 약속 취소해서 미안해.
+reschedule | 동 | 일정을 다시 잡다 | Can we reschedule for next Monday? | 다음 주 월요일로 다시 잡아도 될까?
+stand up | 구 | 바람맞히다 | He stood me up last night. | 어젯밤에 그가 나를 바람맞혔어.
+show up | 구 | 나타나다, 오다 | Only three people showed up. | 세 명만 왔어요.
+invite | 동 | 초대하다 | Thanks for inviting me. | 초대해 줘서 고마워.
+come over | 구 | (집에) 놀러 오다 | Why don't you come over for dinner? | 저녁 먹으러 우리 집에 올래?
+drop by | 구 | 잠깐 들르다 | I'll drop by after work. | 퇴근하고 잠깐 들를게.
+host | 동 | (모임을) 열다 | We're hosting a party on Saturday. | 토요일에 파티를 열어요.
+close friend | 명 | 친한 친구 | She's one of my closest friends. | 그녀는 제일 친한 친구 중 한 명이에요.
+best friend | 명 | 가장 친한 친구 | We've been best friends since high school. | 우리는 고등학교 때부터 절친이에요.
+acquaintance | 명 | 아는 사람, 지인 | He's just an acquaintance. | 그냥 아는 사람이에요.
+keep in touch | 구 | 연락하며 지내다 | Let's keep in touch. | 계속 연락하고 지내자.
+lose touch | 구 | 연락이 끊기다 | We lost touch after college. | 대학 졸업 후에 연락이 끊겼어요.
+run into | 구 | 우연히 만나다 | I ran into my old teacher at the mall. | 쇼핑몰에서 옛 선생님을 우연히 만났어요.
+introduce | 동 | 소개하다 | Let me introduce you to my friend. | 내 친구 소개해 줄게.
+make friends | 구 | 친구를 사귀다 | It's hard to make friends as an adult. | 어른이 되면 친구 사귀기가 어려워요.
+date | 동 | 사귀다, 데이트하다 | How long have you been dating? | 사귄 지 얼마나 됐어?
+go out with | 구 | ~와 사귀다 | Are you going out with anyone? | 사귀는 사람 있어?
+break up with | 구 | ~와 헤어지다 | She broke up with her boyfriend. | 그녀는 남자 친구와 헤어졌어요.
+get married | 구 | 결혼하다 | My sister is getting married in May. | 언니가 5월에 결혼해요.
+blind date | 명 | 소개팅 | My friend set me up on a blind date. | 친구가 소개팅을 시켜 줬어요.
+set up | 구 | (이성을) 소개해 주다 | Can you set me up with someone? | 누구 좀 소개해 줄 수 있어?
+crush | 명 | 짝사랑 (상대) | I had a crush on him in college. | 대학 때 그를 짝사랑했어요.
+argue | 동 | 말다툼하다 | We argued about money. | 우리는 돈 때문에 다퉜어요.
+fight | 명 | 싸움, 다툼 | We had a big fight last night. | 어젯밤에 크게 싸웠어요.
+make up | 구 | 화해하다 | Did you two make up? | 너희 둘 화해했어?
+apologize | 동 | 사과하다 | You should apologize to her. | 그녀에게 사과해야 해.
+forgive | 동 | 용서하다 | I'll forgive you this time. | 이번엔 용서해 줄게.
+trust | 동 | 믿다, 신뢰하다 | I trust you completely. | 난 너를 전적으로 믿어.
+rely on | 구 | ~에 의지하다 | You can always rely on me. | 언제든 나한테 기대도 돼.
+support | 동 | 지지하다, 응원하다 | My family always supports me. | 가족들은 항상 저를 응원해 줘요.
+gossip | 명 | 뒷담화, 소문 | I don't like gossip. | 저는 뒷담화를 싫어해요.
+compliment | 명 | 칭찬 | Thanks for the compliment. | 칭찬해 줘서 고마워.
+favor | 명 | 부탁, 호의 | Can I ask you a favor? | 부탁 하나 해도 돼?
+owe you one | 구 | 신세를 졌다 | Thanks for the help. I owe you one. | 도와줘서 고마워. 신세 졌어.
+congratulations | 명 | 축하 (인사) | Congratulations on your graduation! | 졸업 축하해!
+celebrate | 동 | 축하하다, 기념하다 | Let's celebrate your birthday this weekend. | 이번 주말에 네 생일 축하하자.
+anniversary | 명 | 기념일 | It's our tenth anniversary today. | 오늘이 우리 10주년이에요.
+reunion | 명 | 동창회, 재회 | I'm going to my high school reunion. | 고등학교 동창회에 가요.
+potluck | 명 | 각자 음식을 가져오는 파티 | We're having a potluck on Friday. | 금요일에 각자 음식을 가져오는 파티를 해요.
+small talk | 명 | 가벼운 대화, 잡담 | I'm not good at small talk. | 저는 가벼운 대화에 서툴러요.
+awkward | 형 | 어색한 | There was an awkward silence. | 어색한 침묵이 흘렀어요.
+in common | 구 | 공통으로 | We have a lot in common. | 우리는 공통점이 많아요.
+get to know | 구 | 알아 가다 | I'd like to get to know you better. | 당신을 더 알아 가고 싶어요.
+
+G feelings | 감정·기분 | 기분과 감정을 말할 때
+happy | 형 | 행복한, 기쁜 | I'm so happy for you. | 정말 잘됐다, 나도 기뻐.
+thrilled | 형 | 몹시 기쁜 | I was thrilled to hear the news. | 그 소식 듣고 너무 기뻤어요.
+excited | 형 | 신난, 들뜬 | I'm so excited about the trip. | 여행 갈 생각에 너무 신나요.
+relieved | 형 | 안심한 | I was relieved when I found my wallet. | 지갑을 찾아서 안심했어요.
+grateful | 형 | 감사하는 | I'm really grateful for your help. | 도와줘서 정말 고마워요.
+proud | 형 | 자랑스러운 | I'm proud of you. | 네가 자랑스러워.
+satisfied | 형 | 만족한 | I'm satisfied with the result. | 결과에 만족해요.
+touched | 형 | 감동한 | I was really touched by her letter. | 그녀의 편지에 정말 감동했어요.
+moved | 형 | 감동받은 | Everyone was moved to tears. | 모두가 감동해서 눈물을 흘렸어요.
+calm | 형 | 차분한, 침착한 | Try to stay calm. | 침착하려고 해 봐.
+sad | 형 | 슬픈 | I felt sad when he left. | 그가 떠나서 슬펐어요.
+upset | 형 | 속상한, 화난 | She's upset because I forgot her birthday. | 내가 생일을 잊어서 그녀가 속상해해요.
+depressed | 형 | 우울한 | I get depressed in winter. | 겨울에는 우울해져요.
+lonely | 형 | 외로운 | I felt lonely when I first moved here. | 처음 여기 이사 왔을 때 외로웠어요.
+heartbroken | 형 | 상심한 | He was heartbroken after the breakup. | 그는 이별 후에 많이 상심했어요.
+disappointed | 형 | 실망한 | I'm disappointed with the result. | 결과에 실망했어요.
+frustrated | 형 | 답답한, 짜증 난 | I get frustrated when my computer is slow. | 컴퓨터가 느리면 답답해요.
+annoyed | 형 | 짜증 난 | I was annoyed by the noise. | 소음 때문에 짜증 났어요.
+angry | 형 | 화난 | Why are you so angry? | 왜 그렇게 화났어?
+mad | 형 | 몹시 화난 | Are you mad at me? | 나한테 화났어?
+furious | 형 | 격분한 | My dad was furious when he saw the car. | 차를 보고 아빠가 엄청 화나셨어요.
+irritated | 형 | 짜증이 난 | I get irritated when people are late. | 사람들이 늦으면 짜증 나요.
+nervous | 형 | 긴장한 | I'm nervous about the interview. | 면접 때문에 긴장돼요.
+anxious | 형 | 불안한, 걱정하는 | I feel anxious about the future. | 미래가 불안해요.
+worried | 형 | 걱정하는 | Don't be worried. It'll be fine. | 걱정하지 마. 괜찮을 거야.
+scared | 형 | 무서운, 겁먹은 | I'm scared of heights. | 저는 높은 곳이 무서워요.
+terrified | 형 | 몹시 겁에 질린 | I was terrified during the storm. | 폭풍이 칠 때 너무 무서웠어요.
+embarrassed | 형 | 창피한, 당황한 | I was so embarrassed when I fell. | 넘어졌을 때 너무 창피했어요.
+ashamed | 형 | 부끄러운 | I'm ashamed of what I said. | 내가 한 말이 부끄러워요.
+guilty | 형 | 죄책감이 드는 | I feel guilty about eating so much. | 너무 많이 먹어서 죄책감이 들어요.
+jealous | 형 | 질투하는, 부러운 | I'm so jealous of your vacation. | 네 휴가가 너무 부럽다.
+confused | 형 | 혼란스러운 | I'm confused. Can you explain it again? | 헷갈려. 다시 설명해 줄래?
+surprised | 형 | 놀란 | I was surprised to see him there. | 거기서 그를 봐서 놀랐어요.
+shocked | 형 | 충격받은 | We were shocked by the news. | 그 소식에 충격받았어요.
+bored | 형 | 지루한 | I'm bored. Let's do something. | 심심해. 뭐 좀 하자.
+fed up | 형 | 진절머리가 난 | I'm fed up with this rain. | 이 비에 진절머리가 나요.
+overwhelmed | 형 | 벅찬, 압도된 | I feel overwhelmed by all this work. | 이 일들이 다 너무 벅차요.
+homesick for | 구 | ~이 그리운 | I'm homesick for my mom's cooking. | 엄마 밥이 그리워요.
+miss someone | 구 | ~가 그립다, 보고 싶다 | I really miss you. | 정말 보고 싶어.
+in a good mood | 구 | 기분이 좋은 | You're in a good mood today. | 오늘 기분 좋아 보이네.
+in a bad mood | 구 | 기분이 안 좋은 | Sorry, I'm in a bad mood. | 미안, 기분이 좀 안 좋아.
+moody | 형 | 기분 변화가 심한 | He's been moody all week. | 그는 일주일 내내 기분이 오락가락했어요.
+cheer up | 구 | 기운 내다 | Cheer up! It's not the end of the world. | 기운 내! 세상 끝난 거 아니야.
+calm down | 구 | 진정하다 | Calm down and tell me what happened. | 진정하고 무슨 일인지 말해 봐.
+freak out | 구 | 기겁하다, 몹시 당황하다 | Don't freak out, but I lost your keys. | 놀라지 마, 근데 네 열쇠 잃어버렸어.
+get on my nerves | 구 | 신경을 건드리다 | That sound really gets on my nerves. | 그 소리 진짜 신경 거슬려.
+can't stand | 구 | 참을 수 없다 | I can't stand people who lie. | 거짓말하는 사람은 못 참아요.
+look forward to | 구 | 고대하다 | I'm looking forward to the weekend. | 주말이 기다려져요.
+feel like | 구 | ~하고 싶다 | I don't feel like going out tonight. | 오늘 밤엔 나가고 싶지 않아.
+mixed feelings | 명 | 복잡한 심경 | I have mixed feelings about moving. | 이사에 대해 마음이 복잡해요.
+
+G character | 성격·태도 | 사람의 성격과 행동을 묘사할 때
+friendly | 형 | 친절한, 다정한 | Everyone here is so friendly. | 여기 사람들 다 정말 친절해요.
+kind | 형 | 친절한, 착한 | That's very kind of you. | 정말 친절하시네요.
+considerate | 형 | 배려심 있는 | He's always considerate of others. | 그는 항상 다른 사람을 배려해요.
+thoughtful | 형 | 사려 깊은 | What a thoughtful gift! | 정말 세심한 선물이다!
+generous | 형 | 너그러운, 후한 | My uncle is very generous. | 우리 삼촌은 정말 인심이 후해요.
+honest | 형 | 정직한, 솔직한 | To be honest, I didn't like it. | 솔직히 말하면 별로였어요.
+reliable | 형 | 믿을 만한 | She's the most reliable person on our team. | 그녀는 우리 팀에서 제일 믿을 만한 사람이에요.
+mature | 형 | 성숙한 | He's very mature for his age. | 그는 나이에 비해 아주 성숙해요.
+polite | 형 | 예의 바른 | The kids were very polite. | 아이들이 아주 예의 발랐어요.
+rude | 형 | 무례한 | That was really rude. | 그건 정말 무례했어.
+selfish | 형 | 이기적인 | Don't be so selfish. | 그렇게 이기적으로 굴지 마.
+stubborn | 형 | 고집이 센 | My dad is really stubborn. | 우리 아빠는 정말 고집이 세요.
+bossy | 형 | 이래라저래라 하는 | My older sister is so bossy. | 우리 언니는 너무 이래라저래라 해요.
+arrogant | 형 | 거만한 | He's smart, but a little arrogant. | 그는 똑똑하지만 좀 거만해요.
+humble | 형 | 겸손한 | She's very humble about her success. | 그녀는 성공했는데도 아주 겸손해요.
+confident | 형 | 자신감 있는 | You should be more confident. | 좀 더 자신감을 가져.
+sensitive | 형 | 예민한, 섬세한 | He's sensitive about his weight. | 그는 몸무게에 예민해요.
+picky | 형 | 까다로운 | She's picky about clothes. | 그녀는 옷에 까다로워요.
+easygoing | 형 | 무던한, 털털한 | My roommate is really easygoing. | 제 룸메이트는 정말 무던해요.
+laid-back | 형 | 느긋한 | The atmosphere at work is pretty laid-back. | 회사 분위기가 꽤 느긋해요.
+outgoing | 형 | 외향적인 | She's outgoing and talks to everyone. | 그녀는 외향적이라 누구와도 얘기해요.
+introvert | 명 | 내향적인 사람 | I'm an introvert, so I need time alone. | 저는 내향형이라 혼자만의 시간이 필요해요.
+talkative | 형 | 수다스러운 | My grandma is very talkative. | 우리 할머니는 말씀이 많으세요.
+quiet | 형 | 조용한, 말수가 적은 | He's quiet at first, but funny once you know him. | 그는 처음엔 조용하지만 알고 나면 재밌어요.
+funny | 형 | 재미있는, 웃긴 | My dad has a funny sense of humor. | 우리 아빠는 유머 감각이 웃겨요.
+sense of humor | 명 | 유머 감각 | I like people with a good sense of humor. | 저는 유머 감각 있는 사람이 좋아요.
+serious | 형 | 진지한 | Why are you so serious today? | 오늘 왜 그렇게 진지해?
+positive | 형 | 긍정적인 | Try to stay positive. | 긍정적으로 생각하려고 해 봐.
+negative | 형 | 부정적인 | He's always so negative. | 그는 항상 너무 부정적이에요.
+optimistic | 형 | 낙관적인 | I'm optimistic about the future. | 저는 미래를 낙관해요.
+pessimistic | 형 | 비관적인 | Don't be so pessimistic. | 너무 비관적으로 보지 마.
+lazy person | 명 | 게으른 사람 | I'm a lazy person on weekends. | 주말에는 게으름뱅이가 돼요.
+diligent | 형 | 성실한, 부지런한 | She's a diligent student. | 그녀는 성실한 학생이에요.
+punctual | 형 | 시간을 잘 지키는 | He's always punctual. | 그는 항상 시간을 잘 지켜요.
+organized | 형 | 정리를 잘하는, 체계적인 | I'm not a very organized person. | 저는 그다지 정리를 잘하는 사람이 아니에요.
+forgetful | 형 | 잘 잊어버리는 | I'm getting more forgetful these days. | 요즘 점점 깜빡깜빡해요.
+clumsy | 형 | 덤벙대는, 서투른 | I'm so clumsy. I broke another glass. | 나 진짜 덤벙대. 또 컵을 깼어.
+careful | 형 | 조심성 있는 | Be careful, the floor is wet. | 조심해, 바닥이 젖었어.
+careless | 형 | 부주의한 | It was a careless mistake. | 부주의한 실수였어요.
+patient person | 명 | 참을성 많은 사람 | You have to be a patient person to teach kids. | 아이들을 가르치려면 참을성이 많아야 해요.
+impatient | 형 | 성급한, 참을성 없는 | I get impatient in long lines. | 긴 줄에 서 있으면 조급해져요.
+competitive | 형 | 승부욕이 강한 | My brother is really competitive. | 우리 형은 승부욕이 정말 강해요.
+ambitious | 형 | 야망 있는 | She's young and ambitious. | 그녀는 젊고 야심 차요.
+independent | 형 | 독립적인 | I've been independent since I was twenty. | 스무 살부터 독립해서 살았어요.
+open-minded | 형 | 열린 마음의 | My parents are pretty open-minded. | 우리 부모님은 꽤 개방적이세요.
+down-to-earth | 형 | 소탈한, 현실적인 | He's famous, but really down-to-earth. | 그는 유명하지만 정말 소탈해요.
+two-faced | 형 | 앞뒤가 다른 | I don't trust him. He's two-faced. | 그 사람 안 믿어. 앞뒤가 달라.
+show-off | 명 | 잘난 척하는 사람 | Don't be such a show-off. | 너무 잘난 척하지 마.
+people person | 명 | 사람 만나는 걸 좋아하는 사람 | I'm a people person, so I love my job. | 저는 사람 만나는 걸 좋아해서 제 일이 좋아요.
+mean | 형 | 못된, 심술궂은 | Don't be mean to your brother. | 동생한테 못되게 굴지 마.
+
+G weather | 날씨·계절·자연 | 날씨와 계절 이야기를 할 때
+forecast | 명 | (날씨) 예보 | What's the forecast for tomorrow? | 내일 일기예보 어때?
+sunny | 형 | 화창한 | It's sunny and warm today. | 오늘 화창하고 따뜻해요.
+cloudy | 형 | 흐린 | It's been cloudy all week. | 일주일 내내 흐렸어요.
+overcast | 형 | (하늘이) 잔뜩 흐린 | The sky is overcast this morning. | 오늘 아침 하늘이 잔뜩 흐려요.
+rainy season | 명 | 장마철 | The rainy season starts in late June. | 장마는 6월 말에 시작해요.
+pour | 동 | (비가) 퍼붓다 | It's pouring outside. | 밖에 비가 퍼부어요.
+drizzle | 동 | 이슬비가 내리다 | It's just drizzling. You don't need an umbrella. | 이슬비만 와. 우산 필요 없어.
+shower | 명 | 소나기 | We got caught in a sudden shower. | 갑자기 소나기를 만났어요.
+soaked | 형 | 흠뻑 젖은 | I got soaked on the way home. | 집에 오는 길에 흠뻑 젖었어요.
+umbrella | 명 | 우산 | Take an umbrella just in case. | 혹시 모르니 우산 챙겨.
+thunderstorm | 명 | 뇌우 | There was a huge thunderstorm last night. | 어젯밤 엄청난 뇌우가 쳤어요.
+lightning | 명 | 번개 | Did you see that lightning? | 저 번개 봤어?
+typhoon | 명 | 태풍 | A typhoon is coming this weekend. | 이번 주말에 태풍이 와요.
+humid | 형 | 습한 | Summers in Korea are really humid. | 한국 여름은 정말 습해요.
+muggy | 형 | 후텁지근한 | It's so muggy today. | 오늘 너무 후텁지근해요.
+boiling hot | 형 | 찌는 듯이 더운 | It's boiling hot outside. | 밖이 찌는 듯이 더워요.
+heat wave | 명 | 폭염 | We're in the middle of a heat wave. | 지금 폭염이 한창이에요.
+sweat | 동 | 땀을 흘리다 | I'm sweating like crazy. | 땀이 엄청 나.
+chilly | 형 | 쌀쌀한 | It's a bit chilly this evening. | 오늘 저녁 좀 쌀쌀하네.
+freezing | 형 | 몹시 추운 | It's freezing! Close the window. | 너무 추워! 창문 닫아.
+below zero | 구 | 영하의 | It was ten below zero this morning. | 오늘 아침 영하 10도였어요.
+snowstorm | 명 | 눈보라 | The snowstorm closed all the roads. | 눈보라 때문에 모든 도로가 막혔어요.
+slippery | 형 | 미끄러운 | Be careful, the roads are slippery. | 조심해, 길이 미끄러워.
+icy | 형 | 얼어붙은 | The sidewalk is icy. | 인도가 얼었어요.
+windy | 형 | 바람이 부는 | It's too windy to go to the beach. | 해변 가기엔 바람이 너무 세요.
+breeze | 명 | 산들바람 | There's a nice breeze by the river. | 강가에 기분 좋은 바람이 불어요.
+fine dust | 명 | 미세먼지 | The fine dust is really bad today. | 오늘 미세먼지가 정말 심해요.
+air quality | 명 | 공기 질 | Check the air quality before you go jogging. | 조깅 가기 전에 공기 질을 확인해.
+mask | 명 | 마스크 | Wear a mask when the air is bad. | 공기 안 좋을 땐 마스크 써.
+foggy | 형 | 안개 낀 | It's so foggy I can't see anything. | 안개가 너무 껴서 아무것도 안 보여요.
+clear up | 구 | (날씨가) 개다 | It's supposed to clear up this afternoon. | 오후에는 갠대요.
+mild | 형 | 온화한, 포근한 | The winter here is pretty mild. | 여기 겨울은 꽤 포근해요.
+temperature | 명 | 기온 | The temperature dropped suddenly. | 기온이 갑자기 떨어졌어요.
+degrees | 명 | (온도) 도 | It's thirty-five degrees today. | 오늘 35도예요.
+four seasons | 명 | 사계절 | Korea has four distinct seasons. | 한국은 사계절이 뚜렷해요.
+cherry blossoms | 명 | 벚꽃 | Let's go see the cherry blossoms. | 벚꽃 보러 가자.
+autumn leaves | 명 | 단풍 | The autumn leaves are beautiful this year. | 올해 단풍이 아름다워요.
+sunset | 명 | 일몰, 노을 | We watched the sunset at the beach. | 해변에서 노을을 봤어요.
+sunrise | 명 | 일출 | We hiked up to see the sunrise. | 일출 보려고 산에 올라갔어요.
+sunburn | 명 | 햇볕에 탐 | I got a bad sunburn at the beach. | 해변에서 햇볕에 심하게 탔어요.
+sunscreen | 명 | 자외선 차단제 | Don't forget to put on sunscreen. | 선크림 바르는 거 잊지 마.
+shade | 명 | 그늘 | Let's sit in the shade. | 그늘에 앉자.
+change of seasons | 명 | 환절기 | I always catch a cold during the change of seasons. | 환절기마다 감기에 걸려요.
+climate | 명 | 기후 | The climate is changing so fast. | 기후가 너무 빠르게 변하고 있어요.
+nature | 명 | 자연 | I feel relaxed in nature. | 자연 속에 있으면 마음이 편해요.
+countryside | 명 | 시골 | My grandparents live in the countryside. | 조부모님은 시골에 사세요.
+outdoors | 부 | 야외에서 | I love spending time outdoors. | 야외에서 시간 보내는 걸 좋아해요.
+indoors | 부 | 실내에서 | Let's stay indoors today. | 오늘은 실내에 있자.
+weather permitting | 구 | 날씨가 괜찮으면 | We'll have a picnic, weather permitting. | 날씨가 괜찮으면 소풍 갈 거예요.
+perfect weather | 명 | 딱 좋은 날씨 | It's perfect weather for a walk. | 산책하기 딱 좋은 날씨예요.
+
+G leisure | 취미·여가·운동 | 쉬는 날 취미와 운동을 할 때
+work out | 구 | 운동하다 | I work out three times a week. | 일주일에 세 번 운동해요.
+gym | 명 | 헬스장 | I signed up for a gym near my house. | 집 근처 헬스장에 등록했어요.
+membership | 명 | 회원권 | My gym membership expires next month. | 헬스장 회원권이 다음 달에 끝나요.
+personal trainer | 명 | 개인 트레이너 | I hired a personal trainer. | 개인 트레이너를 붙였어요.
+lift weights | 구 | 근력 운동을 하다 | I lift weights after work. | 퇴근 후에 근력 운동을 해요.
+stretch | 동 | 스트레칭하다 | Always stretch before you run. | 달리기 전에 꼭 스트레칭해.
+jog | 동 | 조깅하다 | I jog along the river every morning. | 매일 아침 강변을 따라 조깅해요.
+go hiking | 구 | 등산하러 가다 | We go hiking almost every weekend. | 우리는 거의 주말마다 등산 가요.
+trail | 명 | 산책로, 등산로 | This trail is pretty steep. | 이 등산로는 꽤 가팔라요.
+go camping | 구 | 캠핑 가다 | We went camping by the lake. | 호숫가로 캠핑 갔어요.
+go fishing | 구 | 낚시하러 가다 | My dad loves to go fishing. | 아빠는 낚시 가는 걸 정말 좋아하세요.
+ride a bike | 구 | 자전거를 타다 | I ride a bike to work when it's nice out. | 날씨 좋을 땐 자전거로 출근해요.
+yoga | 명 | 요가 | Yoga helps me relax. | 요가는 긴장을 푸는 데 도움이 돼요.
+pilates | 명 | 필라테스 | I started pilates last month. | 지난달에 필라테스를 시작했어요.
+swim | 동 | 수영하다 | I learned to swim when I was little. | 어릴 때 수영을 배웠어요.
+team sport | 명 | 단체 운동 | I prefer team sports like soccer. | 저는 축구 같은 단체 운동이 더 좋아요.
+game | 명 | 경기, 게임 | Did you watch the game last night? | 어젯밤 경기 봤어?
+cheer for | 구 | ~를 응원하다 | Which team do you cheer for? | 어느 팀 응원해?
+score | 명 | 점수 | What's the score? | 점수가 어떻게 돼?
+win | 동 | 이기다 | Our team won by two points. | 우리 팀이 2점 차로 이겼어요.
+lose the game | 구 | 경기에서 지다 | We lost the game in the last minute. | 마지막 순간에 경기에서 졌어요.
+tie | 명 | 무승부 | The game ended in a tie. | 경기는 무승부로 끝났어요.
+amateur | 형 | 아마추어의 | I play in an amateur soccer league. | 아마추어 축구 리그에서 뛰어요.
+take up | 구 | (취미를) 시작하다 | I took up golf last year. | 작년에 골프를 시작했어요.
+be into | 구 | ~에 푹 빠져 있다 | I'm really into baking these days. | 요즘 베이킹에 푹 빠져 있어요.
+hobby | 명 | 취미 | Do you have any hobbies? | 취미 있어요?
+pastime | 명 | 기분 전환거리, 오락 | Reading is my favorite pastime. | 독서는 제가 제일 좋아하는 소일거리예요.
+movie theater | 명 | 영화관 | Let's go to the movie theater tonight. | 오늘 밤에 영화관 가자.
+spoiler | 명 | 스포일러, 줄거리 누설 | No spoilers, please! | 스포 하지 마!
+sequel | 명 | 속편 | The sequel was better than the original. | 속편이 원작보다 나았어요.
+series | 명 | 시리즈, 연속물 | I'm hooked on this new series. | 이 새 시리즈에 푹 빠졌어요.
+episode | 명 | (드라마의) 회 | Just one more episode. | 딱 한 편만 더.
+hooked | 형 | 푹 빠진, 중독된 | I'm totally hooked on this show. | 이 프로그램에 완전히 빠졌어요.
+concert | 명 | 콘서트 | I got tickets to the concert. | 콘서트 표를 구했어요.
+exhibition | 명 | 전시회 | There's a great photo exhibition downtown. | 시내에서 좋은 사진 전시회를 해요.
+musical instrument | 명 | 악기 | Do you play any musical instruments? | 연주하는 악기 있어요?
+practice | 동 | 연습하다 | I practice the guitar every evening. | 매일 저녁 기타를 연습해요.
+board game | 명 | 보드게임 | We played board games all night. | 밤새 보드게임을 했어요.
+video game | 명 | 비디오 게임 | My husband plays video games after work. | 남편은 퇴근하고 게임을 해요.
+karaoke | 명 | 노래방 | Let's go to karaoke after dinner. | 저녁 먹고 노래방 가자.
+photography | 명 | 사진 촬영 | I got into photography last year. | 작년에 사진에 빠졌어요.
+knit | 동 | 뜨개질하다 | My grandmother taught me how to knit. | 할머니가 뜨개질을 가르쳐 주셨어요.
+gardening | 명 | 원예, 정원 가꾸기 | Gardening is very relaxing. | 정원 가꾸기는 아주 마음이 편해져요.
+picnic | 명 | 소풍 | Let's have a picnic in the park. | 공원에서 소풍하자.
+amusement park | 명 | 놀이공원 | The amusement park was packed. | 놀이공원이 사람으로 꽉 찼어요.
+ride | 명 | 놀이 기구 | That ride was terrifying. | 그 놀이 기구 진짜 무서웠어.
+festival | 명 | 축제 | There's a music festival this weekend. | 이번 주말에 음악 축제가 있어요.
+get some fresh air | 구 | 바람을 쐬다 | Let's go outside and get some fresh air. | 밖에 나가서 바람 좀 쐬자.
+take a walk | 구 | 산책하다 | I take a walk after dinner. | 저녁 먹고 산책해요.
+recharge | 동 | 재충전하다 | I need a weekend to recharge. | 재충전할 주말이 필요해요.
+
+G problems | 문제·불편·불만 | 일이 꼬이거나 불편을 말할 때
+problem | 명 | 문제 | What's the problem? | 무슨 문제야?
+issue | 명 | 문제, 사안 | There's an issue with my order. | 제 주문에 문제가 있어요.
+complain | 동 | 불평하다, 항의하다 | I called to complain about the noise. | 소음 때문에 항의 전화를 했어요.
+complaint | 명 | 불만, 항의 | I'd like to make a complaint. | 항의하고 싶은데요.
+out of order | 구 | 고장 난 | The elevator is out of order. | 엘리베이터가 고장 났어요.
+broken | 형 | 고장 난, 깨진 | My phone screen is broken. | 폰 화면이 깨졌어요.
+not working | 구 | 작동이 안 되는 | The air conditioner is not working. | 에어컨이 작동을 안 해요.
+mess up | 구 | 망치다, 엉망으로 만들다 | I totally messed up the presentation. | 발표를 완전히 망쳤어요.
+mistake | 명 | 실수 | Everyone makes mistakes. | 누구나 실수해요.
+by mistake | 구 | 실수로 | I took your umbrella by mistake. | 실수로 네 우산을 가져갔어.
+on purpose | 구 | 일부러 | I didn't do it on purpose. | 일부러 그런 거 아니야.
+accident | 명 | 사고 | There was a car accident on the highway. | 고속도로에서 교통사고가 났어요.
+lose | 동 | 잃어버리다 | I lost my wallet on the subway. | 지하철에서 지갑을 잃어버렸어요.
+lost and found | 명 | 분실물 보관소 | Did you check the lost and found? | 분실물 보관소 확인해 봤어?
+forget | 동 | 잊다, 두고 오다 | I forgot my keys at home. | 열쇠를 집에 두고 왔어요.
+locked out | 형 | (문이 잠겨) 못 들어가는 | I locked myself out of my apartment. | 열쇠 없이 문이 잠겨서 집에 못 들어갔어요.
+scratch | 명 | 긁힌 자국 | There's a scratch on my car. | 차에 긁힌 자국이 있어요.
+stain | 명 | 얼룩 | How do I get this stain out? | 이 얼룩 어떻게 빼?
+noise | 명 | 소음 | The noise kept me up all night. | 소음 때문에 밤새 잠을 못 잤어요.
+noisy | 형 | 시끄러운 | The café is too noisy to study. | 카페가 너무 시끄러워서 공부를 못 하겠어요.
+inconvenient | 형 | 불편한 | It's really inconvenient to live here without a car. | 차 없이 여기 사는 건 정말 불편해요.
+hassle | 명 | 귀찮은 일, 번거로움 | Changing banks is such a hassle. | 은행 바꾸는 건 너무 번거로워요.
+waste of time | 명 | 시간 낭비 | That meeting was a waste of time. | 그 회의는 시간 낭비였어요.
+wait in line | 구 | 줄 서서 기다리다 | We waited in line for an hour. | 한 시간 동안 줄 서서 기다렸어요.
+take forever | 구 | 엄청 오래 걸리다 | The delivery is taking forever. | 배달이 엄청 오래 걸리네요.
+overcharge | 동 | 바가지를 씌우다, 과다 청구하다 | I think they overcharged me. | 돈을 더 받은 것 같아요.
+wrong | 형 | 잘못된, 틀린 | You gave me the wrong order. | 주문한 게 잘못 나왔어요.
+missing | 형 | 빠진, 없어진 | One item is missing from my order. | 주문한 물건 하나가 빠졌어요.
+damaged | 형 | 파손된 | The box arrived damaged. | 상자가 파손된 채로 왔어요.
+mix-up | 명 | 혼동, 착오 | Sorry, there was a mix-up with the reservation. | 죄송해요, 예약에 착오가 있었어요.
+misunderstanding | 명 | 오해 | I think there's been a misunderstanding. | 오해가 있었던 것 같아요.
+blame | 동 | 탓하다 | Don't blame me. It wasn't my fault. | 나 탓하지 마. 내 잘못 아니었어.
+fault | 명 | 잘못, 책임 | It's all my fault. | 다 내 잘못이야.
+deal with | 구 | 처리하다, 상대하다 | I'll deal with it tomorrow. | 그건 내일 처리할게.
+figure out | 구 | 알아내다, 해결하다 | I can't figure out how to use this. | 이거 어떻게 쓰는지 모르겠어.
+sort out | 구 | 해결하다, 정리하다 | We'll sort it out together. | 우리 같이 해결하자.
+solve | 동 | 해결하다 | We need to solve this problem quickly. | 이 문제를 빨리 해결해야 해요.
+solution | 명 | 해결책 | There's no easy solution. | 쉬운 해결책은 없어요.
+emergency | 명 | 비상 (사태) | Call me if there's an emergency. | 급한 일 있으면 전화해.
+in trouble | 구 | 곤경에 처한, 혼날 처지인 | I'm in big trouble. | 나 큰일 났어.
+bad luck | 명 | 불운 | It was just bad luck. | 그냥 운이 나빴던 거예요.
+go wrong | 구 | (일이) 잘못되다 | Everything went wrong today. | 오늘은 모든 게 꼬였어요.
+worse | 형 | 더 나쁜 | It could be worse. | 그나마 다행이야.
+last straw | 명 | (참을 수 있는) 마지막 한계 | That was the last straw. | 그게 마지막 한계였어. 더는 못 참아.
+get stuck | 구 | (어디에) 갇히다, 막히다 | I got stuck in the elevator. | 엘리베이터에 갇혔어요.
+run out of | 구 | ~을 다 써 버리다 | We ran out of milk. | 우유가 다 떨어졌어요.
+out of battery | 구 | 배터리가 다 된 | My phone is out of battery. | 폰 배터리가 다 됐어요.
+power outage | 명 | 정전 | There was a power outage last night. | 어젯밤에 정전이 됐어요.
+get worse | 구 | 악화되다 | The traffic gets worse after six. | 6시 이후엔 교통이 더 막혀요.
+complicated | 형 | 복잡한 | It's a little complicated to explain. | 설명하기가 좀 복잡해요.
+
+G opinion | 의견·맞장구·대화 표현 | 생각을 말하고 대화를 이어 갈 때
+in my opinion | 구 | 내 생각에는 | In my opinion, it's too expensive. | 제 생각에는 너무 비싸요.
+personally | 부 | 개인적으로 | Personally, I prefer tea. | 개인적으로 저는 차가 더 좋아요.
+honestly | 부 | 솔직히 | Honestly, I don't know. | 솔직히 모르겠어요.
+actually | 부 | 사실은, 실은 | Actually, I've never been there. | 사실 거기 가 본 적 없어요.
+basically | 부 | 기본적으로, 요컨대 | Basically, we need more time. | 요컨대 시간이 더 필요해요.
+obviously | 부 | 분명히, 당연히 | Obviously, he was lying. | 분명히 그는 거짓말을 하고 있었어요.
+definitely | 부 | 확실히, 물론 | I'll definitely come to your party. | 네 파티에 꼭 갈게.
+probably | 부 | 아마 | I'll probably stay home tonight. | 오늘 밤엔 아마 집에 있을 거야.
+maybe | 부 | 어쩌면, 아마 | Maybe we should leave earlier. | 좀 일찍 출발하는 게 좋겠어.
+absolutely | 부 | 전적으로, 물론이지 | Absolutely, I agree with you. | 물론이지, 네 말에 동의해.
+agree | 동 | 동의하다 | I totally agree with you. | 완전 동의해.
+disagree | 동 | 동의하지 않다 | I have to disagree with you on that. | 그 부분은 동의할 수 없어요.
+point | 명 | 요점, 일리 | You have a point. | 네 말에도 일리가 있어.
+make sense | 구 | 말이 되다, 이해가 되다 | That makes sense. | 그거 말 되네.
+no way | 구 | 말도 안 돼, 절대 안 돼 | No way! Are you serious? | 말도 안 돼! 진짜야?
+for real | 구 | 진짜로 | Wait, for real? | 잠깐, 진짜?
+you know what | 구 | 있잖아 | You know what? Let's just go. | 있잖아, 그냥 가자.
+I mean | 구 | 내 말은 | I mean, it's not that bad. | 내 말은, 그렇게 나쁘진 않다는 거야.
+by the way | 구 | 그건 그렇고 | By the way, did you call Mom? | 그건 그렇고, 엄마한테 전화했어?
+anyway | 부 | 어쨌든 | Anyway, let's get back to work. | 어쨌든, 다시 일하자.
+speaking of | 구 | ~ 얘기가 나와서 말인데 | Speaking of food, I'm hungry. | 음식 얘기 나와서 말인데, 배고파.
+come to think of it | 구 | 생각해 보니 | Come to think of it, I haven't eaten all day. | 생각해 보니 하루 종일 아무것도 안 먹었네.
+as far as I know | 구 | 내가 알기로는 | As far as I know, the store is closed today. | 제가 알기로는 그 가게 오늘 문 닫아요.
+to be honest | 구 | 솔직히 말하면 | To be honest, I'm a little nervous. | 솔직히 말하면 좀 긴장돼요.
+it depends | 구 | 상황에 따라 다르다 | It depends on the weather. | 날씨에 따라 달라요.
+either way | 구 | 어느 쪽이든 | Either way is fine with me. | 저는 어느 쪽이든 괜찮아요.
+up to you | 구 | 너에게 달린, 네 마음대로 | It's up to you. | 네가 정해.
+no big deal | 구 | 별일 아니다 | Don't worry about it. It's no big deal. | 신경 쓰지 마. 별거 아니야.
+never mind | 구 | 신경 쓰지 마, 됐어 | Never mind, I found it. | 됐어, 찾았어.
+same here | 구 | 나도 그래 | "I'm tired." "Same here." | "피곤해." "나도."
+me neither | 구 | 나도 안 그래 | "I don't like horror movies." "Me neither." | "공포 영화 안 좋아해." "나도."
+good point | 구 | 좋은 지적이야 | Good point. I didn't think of that. | 좋은 지적이야. 그건 생각 못 했어.
+fair enough | 구 | 그럴 만하네, 일리 있네 | Fair enough. Let's do it your way. | 그럴 만하네. 네 방식대로 하자.
+I guess | 구 | 그런 것 같아 | I guess you're right. | 네 말이 맞는 것 같아.
+sounds good | 구 | 좋아 | "Let's meet at six." "Sounds good." | "6시에 만나자." "좋아."
+that's too bad | 구 | 안됐다 | That's too bad. I hope you feel better. | 안됐다. 빨리 나아지길 바라.
+what a shame | 구 | 아쉽다, 안타깝다 | What a shame you can't come. | 못 온다니 아쉽다.
+lucky you | 구 | 좋겠다, 부럽다 | You're going to Hawaii? Lucky you! | 하와이 가? 좋겠다!
+tell me about it | 구 | 그러니까 말이야 (격하게 공감) | "This heat is unbearable." "Tell me about it." | "이 더위 못 참겠어." "그러니까 말이야."
+I'm not sure | 구 | 잘 모르겠어 | I'm not sure what time it starts. | 몇 시에 시작하는지 잘 모르겠어요.
+what do you mean | 구 | 무슨 말이야 | What do you mean by that? | 그게 무슨 말이야?
+in other words | 구 | 다시 말해서 | In other words, we have to start over. | 다시 말해서 처음부터 다시 해야 해요.
+for example | 구 | 예를 들어 | I like spicy food, for example, kimchi stew. | 저는 매운 음식, 예를 들어 김치찌개를 좋아해요.
+on the other hand | 구 | 반면에 | On the other hand, it's very convenient. | 반면에 아주 편리해요.
+pros and cons | 명 | 장단점 | There are pros and cons to living alone. | 혼자 사는 데는 장단점이 있어요.
+prefer | 동 | 더 좋아하다 | I prefer staying home to going out. | 나가는 것보다 집에 있는 게 더 좋아요.
+rather | 부 | 차라리, 오히려 | I'd rather walk than take a taxi. | 택시 타느니 차라리 걸을래요.
+suggest | 동 | 제안하다 | What do you suggest? | 뭘 제안해요?
+mention | 동 | 언급하다, 말하다 | You never mentioned that before. | 전에 그 얘기 한 번도 안 했잖아.
+exaggerate | 동 | 과장하다 | Stop exaggerating. | 과장 좀 그만해.
+
+G time | 시간·빈도·계획 | 언제, 얼마나 자주, 무슨 계획인지 말할 때
+these days | 구 | 요즘 | I'm really busy these days. | 요즘 정말 바빠요.
+lately | 부 | 최근에 | Have you seen any good movies lately? | 최근에 괜찮은 영화 봤어?
+recently | 부 | 최근에 | I recently started learning English. | 최근에 영어 공부를 시작했어요.
+nowadays | 부 | 요즘에는 | Nowadays, everyone has a smartphone. | 요즘은 다들 스마트폰이 있어요.
+back then | 구 | 그 당시에는 | Back then, I didn't have a car. | 그때는 차가 없었어요.
+in the past | 구 | 과거에 | In the past, people wrote letters. | 예전에는 사람들이 편지를 썼어요.
+right now | 구 | 지금 당장, 바로 지금 | I'm busy right now. | 지금은 바빠요.
+right away | 구 | 즉시, 곧바로 | I'll do it right away. | 바로 할게요.
+in a minute | 구 | 곧, 금방 | I'll be there in a minute. | 금방 갈게.
+any minute now | 구 | 이제 곧 | He should be here any minute now. | 그는 이제 곧 올 거예요.
+later | 부 | 나중에 | Talk to you later. | 나중에 얘기해.
+sooner or later | 구 | 조만간, 언젠가는 | You'll find out sooner or later. | 조만간 알게 될 거야.
+eventually | 부 | 결국 | Eventually, we found the restaurant. | 결국 그 식당을 찾았어요.
+finally | 부 | 마침내, 드디어 | I finally finished my homework. | 드디어 숙제를 끝냈어요.
+at first | 구 | 처음에는 | At first, I didn't like him. | 처음에는 그가 싫었어요.
+so far | 구 | 지금까지 | So far, so good. | 지금까지는 괜찮아.
+from now on | 구 | 이제부터 | From now on, I'll be on time. | 이제부터는 시간 맞춰 올게.
+for a while | 구 | 한동안 | I haven't seen her for a while. | 한동안 그녀를 못 봤어요.
+for ages | 구 | 아주 오랫동안 | I haven't been here for ages. | 여기 진짜 오랜만에 왔어요.
+all day long | 구 | 하루 종일 | It rained all day long. | 하루 종일 비가 왔어요.
+the other day | 구 | 일전에, 며칠 전에 | I saw your brother the other day. | 며칠 전에 네 동생을 봤어.
+in advance | 구 | 미리 | You should book tickets in advance. | 표는 미리 예매하는 게 좋아요.
+ahead of time | 구 | 미리, 예정보다 일찍 | Let me know ahead of time. | 미리 알려 줘.
+last minute | 명 | 마지막 순간 | He always changes plans at the last minute. | 그는 항상 막판에 계획을 바꿔요.
+always | 부 | 항상 | I always drink coffee in the morning. | 아침엔 항상 커피를 마셔요.
+often | 부 | 자주 | How often do you exercise? | 얼마나 자주 운동해요?
+sometimes | 부 | 가끔 | I sometimes cook on weekends. | 주말에 가끔 요리해요.
+rarely | 부 | 좀처럼 ~하지 않는 | I rarely watch TV these days. | 요즘 TV는 거의 안 봐요.
+hardly ever | 구 | 거의 ~하지 않는 | I hardly ever eat breakfast. | 아침은 거의 안 먹어요.
+never | 부 | 한 번도 ~않다 | I've never been to Japan. | 일본에 가 본 적이 없어요.
+every other day | 구 | 이틀에 한 번 | I go to the gym every other day. | 이틀에 한 번 헬스장에 가요.
+twice a week | 구 | 일주일에 두 번 | We meet twice a week. | 우리는 일주일에 두 번 만나요.
+from time to time | 구 | 가끔, 때때로 | I still think about it from time to time. | 아직도 가끔 그 생각이 나요.
+plan | 명 | 계획 | Do you have any plans for the weekend? | 주말에 계획 있어?
+be going to | 구 | ~할 예정이다 | I'm going to visit my parents. | 부모님 댁에 갈 거예요.
+be supposed to | 구 | ~하기로 되어 있다 | I'm supposed to meet him at six. | 6시에 그를 만나기로 했어요.
+be about to | 구 | 막 ~하려던 참이다 | I was about to call you. | 막 너한테 전화하려던 참이었어.
+plan on | 구 | ~할 계획이다 | I plan on moving next year. | 내년에 이사할 계획이에요.
+think about | 구 | ~할까 생각하다 | I'm thinking about learning Spanish. | 스페인어를 배워 볼까 생각 중이에요.
+decide | 동 | 결정하다 | I can't decide what to wear. | 뭘 입을지 못 정하겠어.
+make up my mind | 구 | 결심하다 | I haven't made up my mind yet. | 아직 마음을 못 정했어요.
+postpone | 동 | 미루다, 연기하다 | The meeting was postponed until Friday. | 회의가 금요일로 연기됐어요.
+put off | 구 | 미루다 | Stop putting off your homework. | 숙제 좀 그만 미뤄.
+procrastinate | 동 | (할 일을) 질질 미루다 | I always procrastinate before exams. | 시험 전에는 항상 할 일을 미뤄요.
+on schedule | 구 | 예정대로 | The train is on schedule. | 기차는 예정대로 와요.
+spare time | 명 | 여유 시간 | What do you do in your spare time? | 여유 시간에 뭐 해요?
+take your time | 구 | 천천히 해 | Take your time. There's no rush. | 천천히 해. 급할 거 없어.
+no rush | 구 | 급할 것 없다 | No rush. Just send it when you can. | 급할 거 없어. 될 때 보내 줘.
+time flies | 구 | 시간이 쏜살같다 | Time flies when you're having fun. | 즐거울 땐 시간이 쏜살같아요.
+around | 부 | 약, ~쯤 | Let's meet around seven. | 7시쯤 만나자.
+
+G phrasal | 자주 쓰는 구동사 | 회화에 정말 자주 나오는 동사 덩어리
+come up with | 구 | (생각을) 떠올리다 | She came up with a great idea. | 그녀가 좋은 아이디어를 떠올렸어요.
+come across | 구 | 우연히 발견하다 | I came across an old photo of us. | 우리 옛날 사진을 우연히 발견했어.
+come back | 구 | 돌아오다 | When are you coming back? | 언제 돌아와?
+go on | 구 | 계속하다, (일이) 일어나다 | What's going on here? | 여기 무슨 일이야?
+go over | 구 | 검토하다 | Let's go over the plan one more time. | 계획을 한 번 더 검토하자.
+go through | 구 | (힘든 일을) 겪다 | She's going through a hard time. | 그녀는 힘든 시기를 겪고 있어요.
+get over | 구 | 극복하다, 회복하다 | It took me months to get over the breakup. | 이별을 극복하는 데 몇 달 걸렸어요.
+get through | 구 | 견뎌 내다, 끝내다 | We'll get through this together. | 우리 같이 이겨 낼 수 있어.
+get around | 구 | 돌아다니다 | It's easy to get around by subway. | 지하철로 돌아다니기 편해요.
+give up | 구 | 포기하다 | Don't give up so easily. | 그렇게 쉽게 포기하지 마.
+give back | 구 | 돌려주다 | I'll give back your book tomorrow. | 네 책은 내일 돌려줄게.
+hold on | 구 | 잠깐 기다리다 | Hold on, I'll be right back. | 잠깐만, 금방 올게.
+keep up with | 구 | (속도를) 따라가다 | I can't keep up with you. Slow down. | 너 못 따라가겠어. 천천히 가.
+look after | 구 | 돌보다 | Can you look after my dog this weekend? | 이번 주말에 우리 강아지 좀 봐 줄래?
+look around | 구 | 둘러보다 | We looked around the market. | 시장을 둘러봤어요.
+look into | 구 | 조사하다, 알아보다 | I'll look into it. | 제가 알아볼게요.
+look out | 구 | 조심하다 | Look out! There's a car coming. | 조심해! 차 와.
+find out | 구 | 알아내다 | I just found out she's moving. | 그녀가 이사 간다는 걸 방금 알았어.
+point out | 구 | 지적하다 | Thanks for pointing that out. | 짚어 줘서 고마워.
+work out fine | 구 | 잘 풀리다 | Don't worry, everything will work out fine. | 걱정 마, 다 잘 풀릴 거야.
+turn down | 구 | 거절하다, (소리를) 줄이다 | She turned down the job offer. | 그녀는 그 일자리 제안을 거절했어요.
+turn up | 구 | (소리를) 키우다 | Can you turn up the volume? | 볼륨 좀 키워 줄래?
+put on | 구 | 입다, 걸치다 | Put on a jacket. It's cold. | 재킷 입어. 추워.
+take off | 구 | 벗다, 이륙하다 | Please take off your shoes. | 신발 벗어 주세요.
+put away | 구 | 치우다, 제자리에 두다 | Put away your toys. | 장난감 치워.
+throw away | 구 | 버리다 | Don't throw away the box yet. | 상자는 아직 버리지 마.
+fill out | 구 | (서류를) 작성하다 | Please fill out this form. | 이 양식을 작성해 주세요.
+hand in | 구 | 제출하다 | I handed in my report on time. | 보고서를 제때 제출했어요.
+keep on | 구 | 계속 ~하다 | He kept on talking during the movie. | 그는 영화 보는 내내 계속 떠들었어요.
+end up | 구 | 결국 ~하게 되다 | We ended up staying home. | 결국 집에 있게 됐어요.
+bring up | 구 | (화제를) 꺼내다 | Don't bring up politics at dinner. | 저녁 자리에서 정치 얘기는 꺼내지 마.
+let down | 구 | 실망시키다 | I won't let you down. | 실망시키지 않을게.
+count on | 구 | 믿다, 기대다 | You can count on me. | 나만 믿어.
+back off | 구 | 물러서다, 간섭을 그만두다 | Back off! I can handle it. | 좀 빠져 줘! 내가 할 수 있어.
+pass out | 구 | 기절하다, 곯아떨어지다 | I passed out as soon as I got home. | 집에 오자마자 곯아떨어졌어요.
+cut back on | 구 | (양을) 줄이다 | I'm trying to cut back on sugar. | 설탕을 줄이려고 하고 있어요.
+watch out | 구 | 조심하다 | Watch out for the step. | 계단 조심해.
+slow down | 구 | 속도를 줄이다 | Slow down! You're driving too fast. | 속도 줄여! 너무 빨리 달려.
+hurry up | 구 | 서두르다 | Hurry up, or we'll be late. | 서둘러, 안 그러면 늦어.
+wait up | 구 | (같이 가게) 기다리다 | Hey, wait up! | 야, 같이 가!
+fall for | 구 | ~에 반하다, ~에 속다 | I can't believe you fell for that. | 그거에 속았다니 믿을 수가 없네.
+fall behind | 구 | 뒤처지다 | I fell behind in class while I was sick. | 아파서 수업에 뒤처졌어요.
+check on | 구 | 상태를 확인하다 | I'll go check on the baby. | 아기 괜찮은지 보고 올게.
+stop by | 구 | 잠깐 들르다 | Stop by my office later. | 이따 내 사무실에 잠깐 들러.
+think over | 구 | 곰곰이 생각하다 | Let me think it over. | 곰곰이 생각해 볼게.
+try out | 구 | 시험 삼아 해 보다 | I want to try out the new café. | 새로 생긴 카페에 가 보고 싶어요.
+turn out | 구 | ~로 드러나다, 결국 ~가 되다 | It turned out to be a great day. | 결국 멋진 하루가 됐어요.
+call off | 구 | 취소하다 | They called off the game because of the rain. | 비 때문에 경기를 취소했어요.
+pick out | 구 | 고르다 | Help me pick out a gift for my mom. | 엄마 선물 고르는 것 좀 도와줘.
+work on | 구 | ~에 공들이다, 작업하다 | I'm working on my English pronunciation. | 영어 발음을 연습하고 있어요.

@@ -69,7 +69,15 @@ export const parts: PartDef[] = [
     enabled: true,
     ui: { unit: '용법', prefix: '', topicsTab: '동사', answer: '예문', nav: '용법', speakQ: false, koOpen: true, frameLabel: '핵심 느낌' },
   },
-  { id: 'conversation', name: '드라마 대사', description: '실전 회화 표현', files: [], enabled: false, ui: OPIC_UI },
+  {
+    id: 'daily',
+    name: '실생활 회화',
+    description: '상황별 회화 단어 1000개',
+    files: [],
+    vocabFiles: ['daily_conversation.json'],
+    enabled: true,
+    ui: { unit: '단어', prefix: '', topicsTab: '단어장', answer: '예문', nav: '단어', speakQ: false, koOpen: true, frameLabel: '설명' },
+  },
   { id: 'toeic', name: '토익', description: 'LC · RC 핵심 문장', files: [], enabled: false, ui: OPIC_UI },
 ];
 
