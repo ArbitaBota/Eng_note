@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight, Search } from 'lucide-react';
 import { enabledParts, getPart } from '../parts/registry';
 import { usePart } from '../content/loader';
 import { useStore } from '../lib/storage';
@@ -50,12 +50,15 @@ export default function Topics() {
     <>
       <TopBar large title={<PartTabs current={partId} />} />
       <main className="page">
+        <Link to="/search" className="search-link" aria-label="문장·단어 검색">
+          <Search size={20} {...ICON} />문장·단어 검색
+        </Link>
         {hasVocab && !vocabOnly && (
           <div style={{ marginBottom: 12 }}>
             <Segmented
               label="학습 종류"
               value={view}
-              options={[{ value: 'topics', label: part.ui.topicsTab }, { value: 'vocab', label: '보카' }]}
+              options={[{ value: 'topics', label: part.ui.topicsTab }, { value: 'vocab', label: '단어장' }]}
               onChange={(v) => setParams(v === 'vocab' ? { view: 'vocab' } : {}, { replace: true })}
             />
           </div>
@@ -80,7 +83,7 @@ export default function Topics() {
                   <span className="grow">
                     <span style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                       <span className="title">{t.name}</span>
-                      {chips.length > 0 && <span className="caption">{t.category}</span>}
+                      {filter === '전체' && chips.length > 0 && t.category !== t.name && <span className="caption">{t.category}</span>}
                     </span>
                     {t.desc && <span className="caption" style={{ display: 'block', marginTop: 2 }}>{t.desc}</span>}
                     <span style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 8 }}>
@@ -88,7 +91,7 @@ export default function Topics() {
                       <span className="caption" style={{ minWidth: 72, textAlign: 'right' }}>{done} / {total}{part.ui.unit}</span>
                     </span>
                   </span>
-                  <ChevronRight size={20} {...ICON} color="#6B7684" />
+                  <ChevronRight size={20} {...ICON} className="chev" />
                 </Link>
               );
             })}

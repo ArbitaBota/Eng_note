@@ -4,6 +4,8 @@ import { Capacitor } from '@capacitor/core';
 import { App as CapApp } from '@capacitor/app';
 import { goBack } from './components/ui';
 import { TabBar } from './components/TabBar';
+import { useThemeSync } from './lib/theme';
+import Search from './screens/Search';
 import Home from './screens/Home';
 import Topics, { StudyIndex } from './screens/Topics';
 import TopicDetail from './screens/TopicDetail';
@@ -23,6 +25,7 @@ function Shell() {
   const { pathname } = useLocation();
   const showTabs = TAB_PATHS.some((r) => r.test(pathname));
   useAndroidBack(pathname);
+  useThemeSync();
   return (
     <div className="app">
       <Routes>
@@ -39,6 +42,7 @@ function Shell() {
         <Route path="/vocab/:partId/cards" element={<VocabCardsScreen />} />
         <Route path="/review" element={<Review />} />
         <Route path="/settings" element={<SettingsScreen />} />
+        <Route path="/search" element={<Search />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       {showTabs && <TabBar />}

@@ -11,6 +11,10 @@ export interface Settings {
   singer: string;
   voiceURI: string; // '' = 자동 (첫 en-US 음성)
   rate: number;
+  /** 화면 밝기: 자동(폰 설정 따라감) · 밝게 · 어둡게 */
+  theme: 'auto' | 'light' | 'dark';
+  /** 홈의 '처음이라면' 안내를 닫았는지 */
+  introDone: boolean;
 }
 
 export interface SrsEntry {
@@ -39,7 +43,7 @@ export interface AppState {
 const KEY = 'engnote:v1';
 
 const initial = (): AppState => ({
-  settings: { name: '', city: '', singer: '', voiceURI: '', rate: 1 },
+  settings: { name: '', city: '', singer: '', voiceURI: '', rate: 1, theme: 'auto', introDone: false },
   seenQuestions: {},
   savedSentences: {},
   savedExpressions: {},

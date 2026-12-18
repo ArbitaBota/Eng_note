@@ -41,10 +41,10 @@ export default function Saved() {
 
   return (
     <>
-      <TopBar large title="단어장" />
+      <TopBar large title="내 노트" />
       <main className="page stack">
         <Segmented
-          label="단어장 탭"
+          label="내 노트 탭"
           value={tab}
           options={[{ value: 'expr', label: '만능 표현' }, { value: 'sent', label: '문장' }, { value: 'word', label: '단어' }]}
           onChange={(v) => setParams(v === 'expr' ? {} : { tab: v }, { replace: true })}
@@ -56,7 +56,7 @@ export default function Saved() {
             <span style={{ display: 'block', fontWeight: 600 }}>복습 카드</span>
             <span className="caption">오늘 복습할 카드 {due}장 · 저장한 문장 {Object.keys(savedS).length}개 · 별표 단어 {Object.keys(savedW).length}개</span>
           </span>
-          <ChevronRight size={20} {...ICON} color="#6B7684" />
+          <ChevronRight size={20} {...ICON} className="chev" />
         </Link>
 
         {error && <ErrorBox message={error} />}
@@ -67,14 +67,14 @@ export default function Saved() {
             <section className="card tight">
               {expressions.map(({ pattern, uses }) => (
                 <Link key={pattern} to={`/saved/expr?p=${encodeURIComponent(pattern)}`} className="list-row">
-                  <span className="icon-box" style={savedX[pattern] ? undefined : { background: '#FFF4E5', color: '#8A4B00' }}>
+                  <span className="icon-box accent">
                     {savedX[pattern] ? <Star size={20} {...ICON} fill="currentColor" /> : <Sparkles size={20} {...ICON} />}
                   </span>
                   <span className="grow">
                     <span className="title" style={{ display: 'block', wordBreak: 'keep-all' }}>{fill(pattern)}</span>
                     <span className="caption">{uses.length}개 문장 · {new Set(uses.map((u) => u.topicId)).size}개 주제</span>
                   </span>
-                  <ChevronRight size={20} {...ICON} color="#6B7684" />
+                  <ChevronRight size={20} {...ICON} className="chev" />
                 </Link>
               ))}
             </section>
@@ -94,7 +94,7 @@ export default function Saved() {
               </section>
             </>
           ) : vocab.data ? (
-            <Empty icon={<Star size={24} {...ICON} />} title="별표한 단어가 없어요" desc="보카 목록이나 카드에서 별을 눌러 보세요." />
+            <Empty icon={<Star size={24} {...ICON} />} title="별표한 단어가 없어요" desc="단어장이나 단어 카드에서 별을 눌러 보세요." />
           ) : <Loading />
         )}
 

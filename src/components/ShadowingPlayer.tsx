@@ -5,6 +5,7 @@ import { useFill } from '../lib/placeholders';
 import { useStore, setSettings, markSentencesSeen } from '../lib/storage';
 import { RATES, speak, stop, wait } from '../lib/tts';
 import { ICON, Segmented, Switch } from './ui';
+import { LiveLegend, LiveLine, type LiveState } from './LiveLine';
 
 /** 공용 쉐도잉 플레이어. 어떤 파트의 문장 목록이든 받는다. */
 export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: SentenceRef[]; startIndex?: number }) {
@@ -14,6 +15,7 @@ export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: Sent
   const [hideKo, setHideKo] = useState(false);
   const [loop, setLoop] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [live, setLive] = useState<LiveState>(null);
   const runId = useRef(0);
 
   const cur = sentences[i];
@@ -28,6 +30,7 @@ export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: Sent
     runId.current++;
     stop();
     setPlaying(false);
+    setLive(null);
   }
 
   async function play(loopOn = loop, r = rate) {
@@ -35,7 +38,9 @@ export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: Sent
     const my = ++runId.current;
     setPlaying(true);
     do {
+      setLive({ since: performance.now(), rate: r });
       const ok = await speak(fill(cur.card.en), r);
+      if (my === runId.current) setLive('done');
       if (!ok || my !== runId.current) break;
       if (!loopOn) break;
       if (!(await wait(2000)) || my !== runId.current) break;
@@ -49,7 +54,8 @@ export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: Sent
     <div className="stack">
       <div className="card shadow-stage">
         <div className="counter">{i + 1} / {sentences.length}</div>
-        <div className="en">{fill(cur.card.en)}</div>
+        <div className="en" aria-live="off"><LiveLine card={cur.card} live={live} /></div>
+        <div style={{ display: 'flex', justifyContent: 'center', minHeight: 22 }}>{live && <LiveLegend card={cur.card} />}</div>
         <div className="ko">{hideKo ? '' : fill(cur.card.ko)}</div>
         <div className="play-row">
           <button className="round-btn" aria-label="이전 문장" disabled={i === 0} onClick={() => setI(i - 1)}>
@@ -77,18 +83,18 @@ export function ShadowingPlayer({ sentences, startIndex = 0 }: { sentences: Sent
           </div>
         </div>
         <div className="setting-row">
-          <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}><Eye size={20} {...ICON} color="#4E5968" /><span className="strong">해석 숨기기</span></span>
+          <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}><Eye size={20} {...ICON} className="ico" /><span className="strong">해석 숨기기</span></span>
           <Switch label="해석 숨기기" on={hideKo} onChange={setHideKo} />
         </div>
         <div className="setting-row">
           <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Repeat size={20} {...ICON} color="#4E5968" />
+            <Repeat size={20} {...ICON} className="ico" />
             <span><span className="strong">구간 반복</span><br /><span className="caption">같은 문장을 2초 간격으로 반복</span></span>
           </span>
           <Switch label="구간 반복" on={loop} onChange={(v) => { setLoop(v); if (playing) { halt(); if (v) play(true); } }} />
         </div>
         <div className="setting-row">
-          <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}><Mic size={20} {...ICON} color="#6B7684" /><span className="strong muted">내 목소리 녹음</span></span>
+          <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}><Mic size={20} {...ICON} className="ico" /><span className="strong muted">내 목소리 녹음</span></span>
           <button className="btn small gray" disabled>준비 중</button>
         </div>
       </div>

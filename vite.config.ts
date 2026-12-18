@@ -50,10 +50,10 @@ export default defineConfig(({ command, isPreview }) => ({
       manifest: {
         name: '영어 노트',
         short_name: '영어노트',
-        description: '나만의 영어 공부 앱 — 오픽',
+        description: '나만의 영어 공부 앱 — 듣고 따라 말하기',
         lang: 'ko',
-        theme_color: '#F2F4F6',
-        background_color: '#F2F4F6',
+        theme_color: '#11141C',
+        background_color: '#11141C',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '.',
@@ -65,7 +65,9 @@ export default defineConfig(({ command, isPreview }) => ({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest,woff2}'],
+        // 글꼴(Pretendard, 약 2MB)도 미리 받아 둬서 오프라인에서도 같은 모양
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         runtimeCaching: [
           {
@@ -73,20 +75,6 @@ export default defineConfig(({ command, isPreview }) => ({
             urlPattern: ({ url }) => url.pathname.includes('/data/') && url.pathname.endsWith('.json'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'content-json' },
-          },
-          {
-            urlPattern: ({ url }) => url.origin === 'https://fonts.googleapis.com',
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'google-fonts-css' },
-          },
-          {
-            urlPattern: ({ url }) => url.origin === 'https://fonts.gstatic.com',
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'google-fonts-files',
-              expiration: { maxEntries: 40, maxAgeSeconds: 60 * 60 * 24 * 365 },
-              cacheableResponse: { statuses: [0, 200] },
-            },
           },
         ],
       },

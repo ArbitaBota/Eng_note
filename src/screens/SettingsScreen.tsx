@@ -18,15 +18,26 @@ export default function SettingsScreen() {
     <>
       <TopBar back title="설정" />
       <main className="page no-tab stack">
+        <div className="section-label">화면 밝기</div>
+        <section className="card">
+          <Segmented
+            label="화면 밝기"
+            value={settings.theme ?? 'auto'}
+            options={[{ value: 'auto', label: '자동' }, { value: 'light', label: '밝게' }, { value: 'dark', label: '어둡게' }]}
+            onChange={(v) => setSettings({ theme: v })}
+          />
+          <p className="caption" style={{ margin: '10px 2px 0' }}>자동은 폰의 다크 모드 설정을 따라가요. 자기 전엔 '어둡게'가 눈이 편해요.</p>
+        </section>
+
         <div className="section-label">내 정보</div>
         <section className="card">
           <p className="caption" style={{ marginTop: 0 }}>
-            문장 속 [NAME] · [CITY] · [SINGER] 자리에 화면에서만 바꿔서 보여 줘요. 원본 데이터는 그대로예요.
+            모범답변 속 이름·도시·가수를 내 것으로 바꿔서 보여 줘요. 비워 두면 기본 예시가 나와요.
           </p>
           {([
-            ['name', '이름 [NAME]', '예: Minji'],
-            ['city', '사는 도시 [CITY]', '예: Seoul'],
-            ['singer', '좋아하는 가수 [SINGER]', '예: IU'],
+            ['name', '내 이름', '예: Minji'],
+            ['city', '사는 도시', '예: Seoul'],
+            ['singer', '좋아하는 가수', '예: IU'],
           ] as const).map(([key, label, ph]) => (
             <label key={key} className="field">
               <span className="label">{label}</span>
@@ -61,7 +72,7 @@ export default function SettingsScreen() {
           <button
             className="btn gray block"
             onClick={() => {
-              if (window.confirm('본 문제, 저장한 문장·표현, 복습 기록을 모두 지울까요? (내 정보와 음성 설정은 남아요)')) {
+              if (window.confirm('본 문제, 저장한 문장·표현, 외운 단어와 복습 기록을 모두 지울까요? 되돌릴 수 없어요. (내 정보와 음성·화면 설정은 남아요)')) {
                 resetProgress();
                 setDone(true);
               }

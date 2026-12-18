@@ -1,12 +1,12 @@
 import { NavLink } from 'react-router-dom';
-import { House, BookOpen, AudioLines, Bookmark } from 'lucide-react';
+import { House, BookOpen, Mic, NotebookPen } from 'lucide-react';
 import { ICON } from './ui';
 
 const tabs = [
   { to: '/', label: '홈', icon: House, end: true },
   { to: '/study', label: '학습', icon: BookOpen },
-  { to: '/shadow', label: '쉐도잉', icon: AudioLines },
-  { to: '/saved', label: '단어장', icon: Bookmark },
+  { to: '/shadow', label: '따라 말하기', icon: Mic },
+  { to: '/saved', label: '내 노트', icon: NotebookPen },
 ];
 
 export function TabBar() {

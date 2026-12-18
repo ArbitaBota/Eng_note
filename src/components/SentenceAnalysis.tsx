@@ -21,7 +21,7 @@ export function SentenceAnalysis({ sid, card, roles = DEFAULT_ROLES }: { sid: st
   return (
     <div className="stack fade-in">
       <div className="card">
-        <div className="caption" style={{ marginBottom: 12 }}>덩어리를 눌러 보세요</div>
+        <div className="caption" style={{ marginBottom: 12 }}>덩어리를 누르면 역할을 알려 줘요</div>
         <div className="chunks">
           {card.c.map(([text, role], i) => (
             <button
@@ -44,7 +44,7 @@ export function SentenceAnalysis({ sid, card, roles = DEFAULT_ROLES }: { sid: st
               <div className="chunk-text">{fill(selected[0])}</div>
             </>
           ) : (
-            <div className="caption">덩어리를 탭하면 여기에 역할이 표시돼요.</div>
+            <div className="caption">주어는 '누가', 동사는 '한다·이다', 보어·목적어는 '무엇', 수식어는 '언제·어디서·어떻게'예요.</div>
           )}
         </div>
 
@@ -58,10 +58,10 @@ export function SentenceAnalysis({ sid, card, roles = DEFAULT_ROLES }: { sid: st
       {card.n && (
         <div className="card">
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Lightbulb size={20} {...ICON} color="#1B64DA" />
+            <Lightbulb size={20} {...ICON} style={{ color: 'var(--accent-ink)' }} />
             <span className="h-section">포인트</span>
           </div>
-          <div className="sub" style={{ color: '#191F28', lineHeight: 1.65 }}>{fill(card.n)}</div>
+          <div className="sub" style={{ color: 'var(--text)', lineHeight: 1.65 }}>{fill(card.n)}</div>
         </div>
       )}
 
@@ -79,7 +79,7 @@ export function SentenceAnalysis({ sid, card, roles = DEFAULT_ROLES }: { sid: st
 
       <div className="card" style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
         <SpeakButton text={fill(card.en)} label="읽어주기" />
-        <SpeakButton text={fill(card.en)} rate={0.75} label="느리게 읽기" slow />
+        <SpeakButton text={fill(card.en)} rate={0.75} label="천천히 듣기 (0.75배속)" slow />
         <button className={`btn ${savedS ? 'gray' : ''}`} style={{ flex: 1, height: 44, borderRadius: 12 }} onClick={() => toggleSavedSentence(sid)}>
           {savedS ? <BookmarkCheck size={20} {...ICON} /> : <Bookmark size={20} {...ICON} />}
           {savedS ? '저장됨 (복습 카드)' : '문장 저장'}

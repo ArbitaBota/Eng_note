@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import { ChevronRight, CircleCheck, Circle } from 'lucide-react';
+import { ChevronRight, Check } from 'lucide-react';
 import { usePart } from '../content/loader';
 import { getPart } from '../parts/registry';
 import { useStore } from '../lib/storage';
@@ -23,18 +23,20 @@ export default function TopicDetail() {
         {!data && !error && <Loading />}
         {topic && (
           <>
-            <h1 className="h-title">{topic.name}<div className="caption">{hasCats ? `${topic.category} · ` : ''}{topic.questions.length}{ui?.unit}</div></h1>
-            {topic.desc && <div className="frame-box" style={{ marginBottom: 16 }}><div className="text">{topic.desc}</div></div>}
+            <h1 className="h-title">{topic.name}<div className="caption" style={{ fontWeight: 500, letterSpacing: 0, marginTop: 4 }}>{hasCats ? `${topic.category} · ` : ''}{topic.questions.length}{ui?.unit} · {topic.questions.filter((q) => seen[q.id]).length}개 봄</div></h1>
+            {topic.desc && <p className="sub" style={{ margin: '-8px 2px 16px' }}>{topic.desc}</p>}
             <section className="card tight">
               {topic.questions.map((q, i) => (
                 <Link key={q.id} to={`/study/${partId}/q/${encodeURIComponent(q.id)}`} className="list-row">
-                  {seen[q.id] ? <CircleCheck size={24} {...ICON} color="#1B64DA" /> : <Circle size={24} {...ICON} color="#E5E8EB" />}
+                  <span className={`q-badge${seen[q.id] ? ' done' : ''}`} aria-label={seen[q.id] ? '본 문제' : '아직 안 본 문제'}>
+                    {seen[q.id] ? <Check size={16} {...ICON} strokeWidth={3} /> : i + 1}
+                  </span>
                   <span className="grow">
-                    <span className="caption">{ui?.prefix}{i + 1} · {q.type}</span>
+                    <span className="caption">{q.type}</span>
                     <span style={{ display: 'block', fontWeight: 600, fontSize: 15, lineHeight: 1.45 }}>{fill(q.q)}</span>
                     {ui?.koOpen && <span className="caption" style={{ display: 'block', marginTop: 2 }}>{fill(q.qKo)}</span>}
                   </span>
-                  <ChevronRight size={20} {...ICON} color="#6B7684" />
+                  <ChevronRight size={20} {...ICON} className="chev" />
                 </Link>
               ))}
             </section>

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Star, ChevronDown } from 'lucide-react';
+import { Star } from 'lucide-react';
 import type { VocabWord } from '../content/types';
 import { useFill } from '../lib/placeholders';
 import { toggleSavedWord, useStore, wordStatus } from '../lib/storage';
@@ -7,7 +7,7 @@ import { ICON, SpeakButton } from './ui';
 
 const STATUS_LABEL = { new: '새 단어', learning: '학습 중', known: '외움' } as const;
 
-/** 단어 상태 점 (회색 = 새 단어, 주황 = 학습 중, 파랑 = 외움) */
+/** 단어 상태 점 (흐린 회색 = 새 단어, 주황 = 학습 중, 파랑 = 외움) */
 export function StatusDot({ wkey }: { wkey: string }) {
   const st = useStore((s) => wordStatus(s.words[wkey]));
   return <span className={`dot dot-${st}`} title={STATUS_LABEL[st]} aria-label={STATUS_LABEL[st]} />;
@@ -27,7 +27,7 @@ export function StarButton({ wkey }: { wkey: string }) {
   );
 }
 
-/** 단어 목록 한 줄: 단어 · 품사 · 뜻 / 탭하면 예문 펼치기 */
+/** 단어 목록 한 줄: 단어 · 품사 · 뜻 / 줄을 누르면 예문 펼치기 */
 export function WordRow({ wkey, word }: { wkey: string; word: VocabWord }) {
   const fill = useFill();
   const [open, setOpen] = useState(false);
@@ -40,7 +40,6 @@ export function WordRow({ wkey, word }: { wkey: string; word: VocabWord }) {
           <span className="w">{word.w}</span><span className="pos">{word.pos}</span>
           <span className="ko">{word.ko}</span>
         </span>
-        <ChevronDown size={20} {...ICON} color="#6B7684" style={{ transform: open ? 'rotate(180deg)' : undefined, transition: 'transform .15s', flexShrink: 0 }} />
       </div>
       <div className="word-actions">
         <SpeakButton text={word.w} label={`${word.w} 듣기`} />
@@ -101,7 +100,7 @@ export function WordFlashcard({ wkey, word, flipped, reverse, onFlip }: {
           </div>
         </div>
       ) : (
-        <div className="hint">탭해서 {reverse ? '영어' : '뜻'} 보기</div>
+        <div className="hint">{reverse ? '영어로 뭐라고 할지' : '뜻을'} 떠올려 보세요</div>
       )}
     </div>
   );

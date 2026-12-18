@@ -26,6 +26,11 @@
 - 홈의 '오픽 보카' 카드는 오픽 단어만 센다 (`Home.tsx`).
 - 질문 id 는 파트 전체에서 유일해야 함 (문법 `g-`, 동사 `v-` 접두사). 학습 기록 키: `{질문id}#{문장 순번}`, 단어는 `{파트id}:{단어id}`.
 - `src/lib/tts.ts` — 웹은 speechSynthesis, APK 는 `@capacitor-community/text-to-speech`.
+- **디자인 ('자막', 2026-12-19)**: 원칙은 `PRODUCT.md`, 겉모양 약속은 `DESIGN.md`. 색은 전부 `src/styles.css` 의 CSS 변수(밝게/어둡게 두 벌, `html[data-theme]`).
+  - 평소 글자는 한 색, 읽는 문장만 덩어리 색이 켜진다 → `src/components/LiveLine.tsx` (글자 수로 시간 어림). 모든 문장에 색 칠하기는 사용자가 거절함.
+  - 화면 밝기 설정 `settings.theme` (auto/light/dark) → `src/lib/theme.ts`. 글꼴 Pretendard 는 `public/fonts/` 에 내장(외부 글꼴 X).
+  - 하단 탭: 홈 · 학습 · 따라 말하기 · 내 노트. 단어 목록은 어디서나 '단어장'('보카' 쓰지 않음). 검색 `/search`.
+  - TSX 에 색 코드(#…)를 직접 쓰지 말 것 — CSS 변수만.
 - 안드로이드 뒤로가기: `src/App.tsx` 의 `useAndroidBack` (`@capacitor/app`).
 
 ## 명령

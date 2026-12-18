@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { Volume2, Square, AudioLines, ChevronLeft, ChevronRight, LayoutList } from 'lucide-react';
+import { Volume2, Square, Mic, ChevronLeft, ChevronRight, LayoutList, Eye, EyeOff } from 'lucide-react';
 import { getPart } from '../parts/registry';
 import { allQuestions, findQuestion, sentencesOf, usePart } from '../content/loader';
-import { markQuestionSeen, markSentencesSeen } from '../lib/storage';
+import { getState, markQuestionSeen, markSentencesSeen } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { speak, stop, wait } from '../lib/tts';
 import { ErrorBox, ICON, Loading, SpeakButton, TopBar } from '../components/ui';
@@ -17,6 +17,7 @@ export default function QuestionScreen() {
   const ui = getPart(partId)?.ui;
   const [showKo, setShowKo] = useState(!!ui?.koOpen);
   const [reading, setReading] = useState<number | null>(null);
+  const [since, setSince] = useState(0);
   const runId = useRef(0);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
 
@@ -44,6 +45,7 @@ export default function QuestionScreen() {
     for (let i = 0; i < sentences.length; i++) {
       if (my !== runId.current) return;
       setReading(i);
+      setSince(performance.now());
       cardRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       const ok = await speak(fill(sentences[i].card.en));
       if (!ok || my !== runId.current) break;
@@ -67,29 +69,35 @@ export default function QuestionScreen() {
       <TopBar
         back={`/study/${partId}/t/${encodeURIComponent(topic.id)}`}
         title={topic.name}
-        right={
+        right={<>
+          <span className="tb-right">{found.qIndex + 1} / {topic.questions.length}</span>
           <button className="icon-btn" aria-label="목록" onClick={() => nav(`/study/${partId}/t/${encodeURIComponent(topic.id)}`)}>
             <LayoutList size={24} {...ICON} />
           </button>
-        }
+        </>}
       />
       <main className="page with-dock stack fade-in" key={question.id}>
         <section className="card">
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <div className="q-head">
             <span className="tag">{question.type}</span>
+            <span style={{ flex: 1 }} />
             {ui?.speakQ !== false && <SpeakButton text={fill(question.q)} label="질문 듣기" />}
           </div>
           <p className="q-en">{fill(question.q)}</p>
           {ui?.koOpen ? <p className="q-ko">{fill(question.qKo)}</p> : (
-            <button className={`q-ko${showKo ? '' : ' hidden'}`} onClick={() => setShowKo(!showKo)} aria-expanded={showKo}>
-              {showKo ? fill(question.qKo) : '해석 보기'}
-            </button>
+            <>
+              {showKo && <p className="q-ko fade-in">{fill(question.qKo)}</p>}
+              <button className="text-btn" style={{ marginTop: 4 }} onClick={() => setShowKo(!showKo)} aria-expanded={showKo}>
+                {showKo ? <EyeOff size={18} {...ICON} /> : <Eye size={18} {...ICON} />}
+                {showKo ? '해석 숨기기' : '해석 보기'}
+              </button>
+            </>
           )}
         </section>
 
         {frame && (
           <div className="frame-box">
-            <div className="label"><LayoutList size={16} {...ICON} />{ui?.frameLabel ?? '답변 뼈대'}</div>
+            <div className="label"><LayoutList size={16} {...ICON} />{ui?.frameLabel ?? '답변 뼈대'}{!ui?.koOpen && <span className="hint">· 이 순서대로 말하면 돼요</span>}</div>
             <div className="text">{frame}</div>
           </div>
         )}
@@ -102,7 +110,7 @@ export default function QuestionScreen() {
             sid={s.sid}
             card={s.card}
             number={i + 1}
-            active={reading === i}
+            live={reading === i ? { since, rate: getState().settings.rate } : null}
             onOpen={() => nav(`/sentence/${partId}/${encodeURIComponent(s.sid)}`)}
           />
         ))}
@@ -118,12 +126,12 @@ export default function QuestionScreen() {
       </main>
 
       <div className="dock btn-row">
-        <button className="btn" onClick={readAll}>
-          {reading !== null ? <Square size={20} {...ICON} /> : <Volume2 size={20} {...ICON} />}
-          {reading !== null ? `멈춤 (${reading + 1}/${sentences.length})` : '전체 읽기'}
+        <button className="btn" onClick={() => nav(`/shadow?part=${partId}&q=${encodeURIComponent(question.id)}`)}>
+          <Mic size={20} {...ICON} />따라 말하기
         </button>
-        <button className="btn secondary" onClick={() => nav(`/shadow?part=${partId}&q=${encodeURIComponent(question.id)}`)}>
-          <AudioLines size={20} {...ICON} />쉐도잉으로 연습
+        <button className="btn secondary" style={{ flex: 0.7 }} onClick={readAll} aria-label={reading !== null ? '전체 듣기 멈춤' : '전체 듣기'}>
+          {reading !== null ? <Square size={20} {...ICON} /> : <Volume2 size={20} {...ICON} />}
+          {reading !== null ? `멈춤 ${reading + 1}/${sentences.length}` : '전체 듣기'}
         </button>
       </div>
     </>

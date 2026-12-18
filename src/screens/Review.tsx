@@ -51,7 +51,10 @@ export default function Review() {
         {error && <ErrorBox message={error} />}
         {!loaded && !error && <Loading />}
         {loaded && !queue.length && (
-          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="문장을 저장하거나 보카 카드를 외우면 복습 카드가 생겨요." />
+          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="단어 카드를 외우거나 문장을 저장하면 복습 카드가 생겨요.">
+            <Link to="/study/daily" className="btn">새 단어 외우기</Link>
+            <Link to="/study/opic" className="btn secondary">문장 공부하기</Link>
+          </Empty>
         )}
         {loaded && queue.length > 0 && !cur && (
           <div className="card center-msg">
@@ -65,7 +68,7 @@ export default function Review() {
           <>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <span className="tag gray">{cur.kind === 'word' ? '단어' : '문장'}</span>
-              <span className="progress" style={{ flex: 1, background: '#E5E8EB' }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
+              <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
             </div>
             {cur.kind === 'word' ? (
               <WordFlashcard key={cur.ref.key + pos} wkey={cur.ref.key} word={cur.ref.word} flipped={flipped} onFlip={() => setFlipped(true)} />
@@ -73,13 +76,11 @@ export default function Review() {
               <div className="card flash fade-in" role="button" tabIndex={0} key={cur.ref.sid + flipped} onClick={() => setFlipped(true)} aria-label="카드 뒤집기">
                 <div className="caption">{flipped ? '영어' : '한국어 → 영어로 말해 보세요'}</div>
                 <div className="front">{fill(cur.ref.card.ko)}</div>
-                {flipped ? (
+                {flipped && (
                   <>
                     <div className="back">{fill(cur.ref.card.en)}</div>
                     <SpeakButton text={fill(cur.ref.card.en)} />
                   </>
-                ) : (
-                  <div className="hint">탭해서 정답 보기</div>
                 )}
               </div>
             )}
@@ -91,7 +92,7 @@ export default function Review() {
             ) : (
               <button className="btn block" onClick={() => setFlipped(true)}>정답 보기</button>
             )}
-            <div className="caption" style={{ textAlign: 'center' }}>몰랐어 → 내일 다시 · 알았어 → 간격 2배 (1→2→4→8일)</div>
+            <div className="caption" style={{ textAlign: 'center' }}>몰랐어: 내일 다시 나와요 · 알았어: 다음 복습이 점점 뒤로 미뤄져요</div>
           </>
         )}
       </main>

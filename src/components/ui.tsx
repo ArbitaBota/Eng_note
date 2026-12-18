@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { useNavigate, type NavigateFunction } from 'react-router-dom';
-import { ChevronLeft, Volume2, Square, LoaderCircle } from 'lucide-react';
+import { ChevronLeft, Volume2, Square, LoaderCircle, RotateCw } from 'lucide-react';
+import { getState } from '../lib/storage';
 import { speak, stop } from '../lib/tts';
 
 /** 앱 안에서 이전 화면이 있는지 (라우터가 history.state.idx 에 순번을 적어 둔다) */
@@ -53,8 +54,14 @@ export function Switch({ on, onChange, label }: { on: boolean; onChange: (v: boo
   return <button role="switch" aria-checked={on} aria-label={label} className={`switch${on ? ' on' : ''}`} onClick={() => onChange(!on)} />;
 }
 
-/** 읽어주기 버튼 (44×44, 연파랑). 재생 중 다시 누르면 멈춤. */
-export function SpeakButton({ text, rate, label = '읽어주기', slow }: { text: string; rate?: number; label?: string; slow?: boolean }) {
+/**
+ * 읽어주기 버튼 (44×44). 재생 중 다시 누르면 멈춤.
+ * onStart(시작 시각, 속도) / onEnd 로 문장 카드가 자막처럼 색을 켤 수 있다.
+ */
+export function SpeakButton({ text, rate, label = '읽어주기', slow, onStart, onEnd }: {
+  text: string; rate?: number; label?: string; slow?: boolean;
+  onStart?: (since: number, rate: number) => void; onEnd?: () => void;
+}) {
   const [on, setOn] = useState(false);
   useEffect(() => () => { if (on) stop(); }, [on]);
   return (
@@ -63,13 +70,16 @@ export function SpeakButton({ text, rate, label = '읽어주기', slow }: { text
       aria-label={on ? '멈춤' : label}
       onClick={async (e) => {
         e.stopPropagation();
-        if (on) { stop(); setOn(false); return; }
+        if (on) { stop(); setOn(false); onEnd?.(); return; }
         setOn(true);
-        await speak(text, rate);
+        const r = rate ?? getState().settings.rate;
+        onStart?.(performance.now(), r);
+        await speak(text, r);
         setOn(false);
+        onEnd?.();
       }}
     >
-      {on ? <Square size={18} {...ICON} /> : slow ? <span style={{ fontSize: 13, fontWeight: 700 }}>0.75</span> : <Volume2 size={20} {...ICON} />}
+      {on ? <Square size={18} {...ICON} /> : slow ? <span>0.75×</span> : <Volume2 size={20} {...ICON} />}
     </button>
   );
 }
@@ -83,22 +93,32 @@ export function Loading() {
   );
 }
 
+/** 내용을 못 불러왔을 때. 쉬운 말 + 다시 시도 */
 export function ErrorBox({ message }: { message: string }) {
   return (
-    <div className="card" style={{ margin: 16 }}>
-      <div className="h-section">콘텐츠를 불러오지 못했어요</div>
-      <p className="sub">{message}</p>
-      <p className="caption">data/ 폴더에 JSON 파일이 있는지 확인해 주세요.</p>
+    <div className="card center-msg" role="alert" style={{ margin: '16px 0' }}>
+      <div className="h-section">내용을 불러오지 못했어요</div>
+      <p className="sub" style={{ margin: '6px 0 0' }}>인터넷 연결을 확인하고 다시 시도해 주세요.</p>
+      <details style={{ marginTop: 8 }}>
+        <summary className="caption" style={{ cursor: 'pointer' }}>자세한 내용</summary>
+        <p className="caption" style={{ wordBreak: 'break-all' }}>{message}</p>
+      </details>
+      <div className="actions">
+        <button className="btn" onClick={() => window.location.reload()}>
+          <RotateCw size={20} {...ICON} />다시 시도
+        </button>
+      </div>
     </div>
   );
 }
 
-export function Empty({ icon, title, desc }: { icon: ReactNode; title: string; desc?: string }) {
+export function Empty({ icon, title, desc, children }: { icon: ReactNode; title: string; desc?: string; children?: ReactNode }) {
   return (
     <div className="center-msg">
       <span className="icon-box gray" style={{ width: 56, height: 56, borderRadius: 16 }}>{icon}</span>
       <div className="h-section">{title}</div>
       {desc && <div className="sub">{desc}</div>}
+      {children && <div className="actions">{children}</div>}
     </div>
   );
 }

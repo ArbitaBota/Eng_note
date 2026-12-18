@@ -47,6 +47,7 @@ export default function Shadowing() {
     <>
       <TopBar large title="쉐도잉" />
       <main className="page stack">
+        <p className="caption" style={{ margin: '0 2px 4px' }}>소리를 듣고 바로 따라 말하는 연습이에요. 읽는 동안 문장 덩어리에 색이 켜져요.</p>
         <Segmented
           label="문장 출처"
           value={src}
@@ -63,7 +64,7 @@ export default function Shadowing() {
                 {fill(findQuestionText(data, link))}
               </span>
             </span>
-            <ChevronRight size={20} {...ICON} color="#6B7684" />
+            <ChevronRight size={20} {...ICON} className="chev" />
           </Link>
         )}
         {data && sentences.length > 0 && <ShadowingPlayer key={title + sentences.map((s) => s.sid).join()} sentences={sentences} />}

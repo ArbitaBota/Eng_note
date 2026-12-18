@@ -23,7 +23,7 @@ function useCounts(refs: WordRef[]) {
   }, [refs, words]);
 }
 
-/** 학습 → 파트 → [보카] 탭 내용 (실생활 회화는 탭 없이 이 화면) */
+/** 학습 → 파트 → [단어장] 탭 내용 (실생활 회화는 탭 없이 이 화면) */
 export function VocabHome({ partId }: { partId: string }) {
   const nav = useNavigate();
   const { data, error } = useVocab(partId);
@@ -38,7 +38,7 @@ export function VocabHome({ partId }: { partId: string }) {
     <div className="stack">
       <section className="card">
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
-          <h2 className="h-section">{partId === 'opic' ? '오픽 보카' : getPart(partId)?.name ?? '보카'}</h2>
+          <h2 className="h-section">{partId === 'opic' ? '오픽 단어장' : getPart(partId)?.name ?? '단어장'}</h2>
           <span className="caption">{counts.total}단어</span>
         </div>
         <div className="progress" style={{ marginTop: 12 }}>
@@ -50,9 +50,15 @@ export function VocabHome({ partId }: { partId: string }) {
           <span><i className="dot dot-new" />새 단어 {counts.fresh}</span>
         </div>
         <div className="btn-row" style={{ marginTop: 16 }}>
-          <button className={`btn ${due ? '' : 'secondary'}`} disabled={!due} onClick={() => nav(`/vocab/${partId}/cards?mode=due`)}>
-            <Layers size={20} {...ICON} />복습 {due}개
-          </button>
+          {due ? (
+            <button className="btn" onClick={() => nav(`/vocab/${partId}/cards?mode=due`)}>
+              <Layers size={20} {...ICON} />복습 {due}개
+            </button>
+          ) : (
+            <span className="btn gray" role="status" style={{ cursor: 'default', fontWeight: 600 }}>
+              <Layers size={20} {...ICON} />오늘 복습 끝
+            </span>
+          )}
           <button className={`btn ${due ? 'secondary' : ''}`} disabled={!counts.fresh} onClick={() => nav(`/vocab/${partId}/cards?mode=new`)}>
             <Sparkles size={20} {...ICON} />새 단어 {Math.min(NEW_BATCH, counts.fresh)}개
           </button>
@@ -83,7 +89,7 @@ function GroupRow({ partId, vocab, groupId }: { partId: string; vocab: PartVocab
           <span className="caption" style={{ minWidth: 72, textAlign: 'right' }}>{c.known} / {c.total}단어</span>
         </span>
       </span>
-      <ChevronRight size={20} {...ICON} color="#6B7684" />
+      <ChevronRight size={20} {...ICON} className="chev" />
     </Link>
   );
 }
@@ -216,7 +222,7 @@ function CardSession({ vocab, mode, groupId }: { vocab: PartVocab; mode: string;
         <div className="h-section">다 했어요!</div>
         <div className="sub">알았어 {stats.known} · 몰랐어 {stats.unknown}</div>
         <div className="caption" style={{ marginTop: 4 }}>몰랐던 단어는 내일 복습에 다시 나와요.</div>
-        <Link to={`/study/${vocab.partId}?view=vocab`} className="btn secondary block" style={{ marginTop: 24 }}>보카 목록으로</Link>
+        <Link to={`/study/${vocab.partId}?view=vocab`} className="btn secondary block" style={{ marginTop: 24 }}>단어장으로</Link>
       </div>
     );
   }
@@ -224,7 +230,7 @@ function CardSession({ vocab, mode, groupId }: { vocab: PartVocab; mode: string;
   return (
     <div className="stack">
       <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-        <span className="progress" style={{ flex: 1, background: '#E5E8EB' }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
+        <span className="progress" style={{ flex: 1 }}><i style={{ width: `${(pos / queue.length) * 100}%` }} /></span>
         <span className="caption">{Math.min(pos + 1, queue.length)} / {queue.length}</span>
       </div>
       <Segmented
@@ -246,7 +252,7 @@ function CardSession({ vocab, mode, groupId }: { vocab: PartVocab; mode: string;
       ) : (
         <button className="btn block" onClick={() => setFlipped(true)}>정답 보기</button>
       )}
-      <div className="caption" style={{ textAlign: 'center' }}>몰랐어 → 내일 다시 · 알았어 → 간격 2배 (1→2→4→8일)</div>
+      <div className="caption" style={{ textAlign: 'center' }}>몰랐어: 내일 다시 나와요 · 알았어: 다음 복습이 점점 뒤로 미뤄져요</div>
     </div>
   );
 }

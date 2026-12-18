@@ -9,7 +9,7 @@ export interface PartDef {
   /** data/ 폴더 기준 파일 이름. 여러 파일이면 topics 를 이어 붙이고 frames/roles 는 합친다. */
   files: string[];
   enabled: boolean;
-  /** 단어장(보카) 파일. 있으면 학습 화면에 [보카] 탭이 생긴다. */
+  /** 단어장 파일. 있으면 학습 화면에 [단어장] 탭이 생긴다. */
   vocabFiles?: string[];
   /** 주제 목록 필터 칩 (category 값). '전체'는 자동으로 붙는다. */
   categories?: string[];
@@ -22,7 +22,7 @@ export interface PartUi {
   unit: string;
   /** 목록 번호 머리: Q1 / P1 */
   prefix: string;
-  /** 학습 화면 [주제별 답변 | 보카] 의 첫 탭 이름 */
+  /** 학습 화면 [주제별 답변 | 단어장] 의 첫 탭 이름 */
   topicsTab: string;
   /** 문장 목록 제목: 모범답변 / 예문 */
   answer: string;

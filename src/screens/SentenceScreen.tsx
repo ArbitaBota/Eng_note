@@ -28,18 +28,18 @@ export default function SentenceScreen() {
   return (
     <>
       <TopBar back title={`문장 분석 · ${index + 1}/${total}`} />
-      <main className="page no-tab">
-        <h1 className="h-title" style={{ fontSize: 20 }}>{fill(card.en)}</h1>
+      <main className="page with-dock">
+        <h1 className="h-title" style={{ fontSize: 21 }}>{fill(card.en)}</h1>
         <SentenceAnalysis key={sid} sid={sid} card={card} roles={data.roles} />
-        <div className="nav-row">
-          <button className="btn gray" disabled={index === 0} onClick={() => go(index - 1)}>
-            <ChevronLeft size={20} {...ICON} />이전 문장
-          </button>
-          <button className="btn gray" disabled={index >= total - 1} onClick={() => go(index + 1)}>
-            다음 문장<ChevronRight size={20} {...ICON} />
-          </button>
-        </div>
       </main>
+      <div className="dock btn-row">
+        <button className="btn gray" disabled={index === 0} onClick={() => go(index - 1)}>
+          <ChevronLeft size={20} {...ICON} />이전 문장
+        </button>
+        <button className="btn gray" disabled={index >= total - 1} onClick={() => go(index + 1)}>
+          다음 문장<ChevronRight size={20} {...ICON} />
+        </button>
+      </div>
     </>
   );
 }
