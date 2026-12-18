@@ -64,7 +64,7 @@ export const parts: PartDef[] = [
   {
     id: 'verbs',
     name: '기본동사',
-    description: 'get · take · have … 12개 동사의 쓰임',
+    description: 'get · take · have … 24개 동사의 쓰임',
     files: ['verbs_core.json'],
     enabled: true,
     ui: { unit: '용법', prefix: '', topicsTab: '동사', answer: '예문', nav: '용법', speakQ: false, koOpen: true, frameLabel: '핵심 느낌' },

@@ -16,9 +16,10 @@ npm run preview    # 빌드 결과 확인 (http://localhost:4173/Eng_note/)
 
 - `data/*.json` 은 앱이 **런타임에 그대로 fetch** 합니다 (번들에 넣지 않음, 앱이 수정하지 않음).
 - 현재 콘텐츠:
-  - 오픽 IH — 서베이 10주제, 돌발 4주제, 롤플레이 3세트, 면접관 질문하기 (질문 50개, 문장 306개, 만능 표현 30개) + 오픽 보카 537단어
+  - 오픽 IH — 서베이 10주제(서베이 주제당 6문제), 돌발 4주제, 롤플레이 3세트, 면접관 질문하기 (질문 77개, 문장 468개) + 오픽 보카 537단어
   - 문법 — 18단원(기초·중급·심화), 패턴 62개, 예문 276개 (`grammar_core.json`)
-  - 기본동사 — get · take · have · make · go · come · give · put · keep · bring · look · turn, 용법 38개, 예문 160개 (`verbs_core.json`)
+  - 실생활 회화 — 20개 상황 × 50 = 1000단어, 단어장 전용 파트 (`daily_conversation.json`)
+  - 기본동사 — get · take · have · make · go · come · give · put · keep · bring · look · turn · let · run · set · work · leave · call · hold · pick · break · try · pay · catch (24개), 용법 73개, 예문 312개 (`verbs_core.json`)
 - 질문에 `d`(설명), 주제에 `desc`(한 줄 소개)를 선택으로 넣을 수 있어요. 파트별 화면 문구는 `registry.ts` 의 `ui` 로 정해요.
 - 형식: `topics[] → questions[] → answer[] { en, ko, c, n?, x? }`, 파일마다 `roles`, `frames` (합쳐서 사용).
 

@@ -814,6 +814,564 @@
               "x": "Anyway, ~"
             }
           ]
+        },
+        {
+          "id": "home-4",
+          "type": "묘사",
+          "q": "Tell me about your favorite room in your home. What does it look like, and what do you usually do there?",
+          "qKo": "집에서 가장 좋아하는 방에 대해 말해 주세요. 어떻게 생겼고, 거기서 보통 무엇을 하나요?",
+          "answer": [
+            {
+              "en": "My favorite room in my home is my bedroom.",
+              "ko": "우리 집에서 제가 제일 좋아하는 방은 제 침실이에요.",
+              "c": [
+                [
+                  "My favorite room",
+                  "S"
+                ],
+                [
+                  "in my home",
+                  "M"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "my bedroom.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "It is not that big, but it is clean and cozy.",
+              "ko": "그렇게 크진 않지만 깔끔하고 아늑해요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "not that big,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "clean and cozy.",
+                  "C"
+                ]
+              ],
+              "x": "It is not that ~, but ~"
+            },
+            {
+              "en": "There is a big window next to my bed, so a lot of sunlight comes in in the morning.",
+              "ko": "침대 옆에 큰 창문이 있어서 아침에 햇빛이 많이 들어와요.",
+              "c": [
+                [
+                  "There is",
+                  "V"
+                ],
+                [
+                  "a big window",
+                  "S"
+                ],
+                [
+                  "next to my bed,",
+                  "M"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "a lot of sunlight",
+                  "S"
+                ],
+                [
+                  "comes in",
+                  "V"
+                ],
+                [
+                  "in the morning.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "On one side, there is a desk with my laptop and a small bookshelf.",
+              "ko": "한쪽에는 노트북이 놓인 책상과 작은 책장이 있어요.",
+              "c": [
+                [
+                  "On one side,",
+                  "M"
+                ],
+                [
+                  "there is",
+                  "V"
+                ],
+                [
+                  "a desk",
+                  "S"
+                ],
+                [
+                  "with my laptop",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "a small bookshelf.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "What I like the most about my room is that it is really quiet.",
+              "ko": "제 방에서 제일 좋은 점은 정말 조용하다는 거예요.",
+              "c": [
+                [
+                  "What I like the most about my room",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that it is really quiet.",
+                  "C"
+                ]
+              ],
+              "x": "What I like the most about ~ is ~"
+            },
+            {
+              "en": "That is why I usually read books or study English there before bed.",
+              "ko": "그래서 보통 자기 전에 거기서 책을 읽거나 영어 공부를 해요.",
+              "c": [
+                [
+                  "That is why",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually read",
+                  "V"
+                ],
+                [
+                  "books",
+                  "O"
+                ],
+                [
+                  "or",
+                  "L"
+                ],
+                [
+                  "study English",
+                  "V"
+                ],
+                [
+                  "there",
+                  "M"
+                ],
+                [
+                  "before bed.",
+                  "M"
+                ]
+              ],
+              "x": "That is why ~"
+            }
+          ]
+        },
+        {
+          "id": "home-5",
+          "type": "경험",
+          "q": "Have you ever had a problem at home, like something breaking down? Tell me what happened and how you solved it.",
+          "qKo": "집에서 뭔가 고장 나는 것 같은 문제가 생긴 적이 있나요? 무슨 일이 있었고 어떻게 해결했는지 말해 주세요.",
+          "answer": [
+            {
+              "en": "A few months ago, the boiler in my apartment suddenly broke down.",
+              "ko": "몇 달 전에 우리 아파트 보일러가 갑자기 고장 났어요.",
+              "c": [
+                [
+                  "A few months ago,",
+                  "M"
+                ],
+                [
+                  "the boiler",
+                  "S"
+                ],
+                [
+                  "in my apartment",
+                  "M"
+                ],
+                [
+                  "suddenly broke down.",
+                  "V"
+                ]
+              ],
+              "n": "break down = (기계가) 고장 나다. 경험 문제는 A few ~ ago 로 시작하면 깔끔해요.",
+              "x": "A few ~ ago, ~"
+            },
+            {
+              "en": "It was the middle of winter, so there was no hot water at all.",
+              "ko": "한겨울이라 뜨거운 물이 하나도 안 나왔어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "the middle of winter,",
+                  "C"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "there was",
+                  "V"
+                ],
+                [
+                  "no hot water",
+                  "S"
+                ],
+                [
+                  "at all.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I didn't know what to do, so I called the repair center right away.",
+              "ko": "어떻게 해야 할지 몰라서 바로 수리 센터에 전화했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "didn't know",
+                  "V"
+                ],
+                [
+                  "what to do,",
+                  "O"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "called",
+                  "V"
+                ],
+                [
+                  "the repair center",
+                  "O"
+                ],
+                [
+                  "right away.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Unfortunately, they said they could not come until the next day.",
+              "ko": "안타깝게도 다음 날에나 올 수 있다고 했어요.",
+              "c": [
+                [
+                  "Unfortunately,",
+                  "L"
+                ],
+                [
+                  "they",
+                  "S"
+                ],
+                [
+                  "said",
+                  "V"
+                ],
+                [
+                  "they could not come until the next day.",
+                  "O"
+                ]
+              ],
+              "n": "not A until B = B가 되어서야 A 하다."
+            },
+            {
+              "en": "So I had to boil water on the stove to wash my face.",
+              "ko": "그래서 세수하려고 가스레인지에 물을 끓여야 했어요.",
+              "c": [
+                [
+                  "So",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "had to boil",
+                  "V"
+                ],
+                [
+                  "water",
+                  "O"
+                ],
+                [
+                  "on the stove",
+                  "M"
+                ],
+                [
+                  "to wash my face.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Since then, I check the boiler every fall before it gets cold.",
+              "ko": "그 뒤로는 추워지기 전에 매년 가을 보일러를 점검해요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "check",
+                  "V"
+                ],
+                [
+                  "the boiler",
+                  "O"
+                ],
+                [
+                  "every fall",
+                  "M"
+                ],
+                [
+                  "before it gets cold.",
+                  "M"
+                ]
+              ],
+              "n": "Since then = 그 뒤로. 경험 문제를 '배운 점' 으로 마무리할 때 좋아요.",
+              "x": "Since then, ~"
+            }
+          ]
+        },
+        {
+          "id": "home-6",
+          "type": "비교",
+          "q": "How have homes in Korea changed over the years? Talk about some differences between homes in the past and homes today.",
+          "qKo": "한국의 집은 몇 년 사이에 어떻게 바뀌었나요? 예전 집과 요즘 집의 차이를 말해 주세요.",
+          "answer": [
+            {
+              "en": "In the past, many people lived in houses with a yard.",
+              "ko": "예전에는 많은 사람들이 마당 있는 주택에 살았어요.",
+              "c": [
+                [
+                  "In the past,",
+                  "M"
+                ],
+                [
+                  "many people",
+                  "S"
+                ],
+                [
+                  "lived",
+                  "V"
+                ],
+                [
+                  "in houses",
+                  "M"
+                ],
+                [
+                  "with a yard.",
+                  "M"
+                ]
+              ],
+              "x": "In the past, ~"
+            },
+            {
+              "en": "Families were bigger, so grandparents and kids used to live together.",
+              "ko": "가족이 더 커서 조부모님과 아이들이 함께 살곤 했어요.",
+              "c": [
+                [
+                  "Families",
+                  "S"
+                ],
+                [
+                  "were",
+                  "V"
+                ],
+                [
+                  "bigger,",
+                  "C"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "grandparents and kids",
+                  "S"
+                ],
+                [
+                  "used to live",
+                  "V"
+                ],
+                [
+                  "together.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, most people live in apartments, especially in big cities like [CITY].",
+              "ko": "요즘은 특히 [CITY] 같은 대도시에서 대부분 아파트에 살아요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "most people",
+                  "S"
+                ],
+                [
+                  "live",
+                  "V"
+                ],
+                [
+                  "in apartments,",
+                  "M"
+                ],
+                [
+                  "especially in big cities like [CITY].",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that homes have become much smarter.",
+              "ko": "가장 큰 차이는 집이 훨씬 똑똑해졌다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that homes have become much smarter.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "For example, you can turn on the heating with your phone before you get home.",
+              "ko": "예를 들어 집에 도착하기 전에 휴대폰으로 난방을 켤 수 있어요.",
+              "c": [
+                [
+                  "For example,",
+                  "M"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "can turn on",
+                  "V"
+                ],
+                [
+                  "the heating",
+                  "O"
+                ],
+                [
+                  "with your phone",
+                  "M"
+                ],
+                [
+                  "before you get home.",
+                  "M"
+                ]
+              ],
+              "x": "For example, ~"
+            },
+            {
+              "en": "I think modern homes are more convenient, but they feel a little less warm.",
+              "ko": "요즘 집이 더 편리하긴 하지만 정은 조금 덜한 것 같아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "modern homes are more convenient,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "they",
+                  "S"
+                ],
+                [
+                  "feel",
+                  "V"
+                ],
+                [
+                  "a little less warm.",
+                  "C"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
         }
       ]
     },
@@ -1319,6 +1877,566 @@
               ],
               "n": "one of the best + 복수명사 + I have ever p.p. = 지금까지 ~한 것 중 최고. 경험 문제 마무리에 딱이에요.",
               "x": "It was one of the best ~ I have ever ~"
+            }
+          ]
+        },
+        {
+          "id": "movie-4",
+          "type": "비교",
+          "q": "How has the way people watch movies changed? Compare watching movies in the past and today.",
+          "qKo": "사람들이 영화를 보는 방식은 어떻게 바뀌었나요? 예전과 요즘의 영화 보는 방식을 비교해 주세요.",
+          "answer": [
+            {
+              "en": "In the past, people had to go to a movie theater to see new movies.",
+              "ko": "예전에는 새 영화를 보려면 영화관에 가야 했어요.",
+              "c": [
+                [
+                  "In the past,",
+                  "M"
+                ],
+                [
+                  "people",
+                  "S"
+                ],
+                [
+                  "had to go",
+                  "V"
+                ],
+                [
+                  "to a movie theater",
+                  "M"
+                ],
+                [
+                  "to see new movies.",
+                  "M"
+                ]
+              ],
+              "x": "In the past, ~"
+            },
+            {
+              "en": "When I was a kid, my family used to rent DVDs on weekends.",
+              "ko": "어렸을 때 우리 가족은 주말마다 DVD를 빌려 보곤 했어요.",
+              "c": [
+                [
+                  "When I was a kid,",
+                  "M"
+                ],
+                [
+                  "my family",
+                  "S"
+                ],
+                [
+                  "used to rent",
+                  "V"
+                ],
+                [
+                  "DVDs",
+                  "O"
+                ],
+                [
+                  "on weekends.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, most people watch movies on streaming services like Netflix.",
+              "ko": "요즘은 대부분 넷플릭스 같은 스트리밍 서비스로 영화를 봐요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "most people",
+                  "S"
+                ],
+                [
+                  "watch",
+                  "V"
+                ],
+                [
+                  "movies",
+                  "O"
+                ],
+                [
+                  "on streaming services like Netflix.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that we can watch anything, anytime, on our phones.",
+              "ko": "가장 큰 차이는 언제든 무엇이든 휴대폰으로 볼 수 있다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that we can watch anything, anytime, on our phones.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "It is really convenient, but theater tickets have become much more expensive.",
+              "ko": "정말 편리하지만, 영화표는 훨씬 비싸졌어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "really convenient,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "theater tickets",
+                  "S"
+                ],
+                [
+                  "have become",
+                  "V"
+                ],
+                [
+                  "much more expensive.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "I think big action movies are still better on the big screen.",
+              "ko": "그래도 큰 액션 영화는 큰 화면에서 보는 게 더 좋다고 생각해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "big action movies are still better on the big screen.",
+                  "O"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "movie-5",
+          "type": "경험",
+          "q": "Tell me about the first movie you remember seeing in a theater. Who did you go with, and how did you feel?",
+          "qKo": "영화관에서 본 것 중 기억나는 첫 영화에 대해 말해 주세요. 누구와 갔고 어떤 기분이었나요?",
+          "answer": [
+            {
+              "en": "The first movie I remember seeing in a theater was an animated movie.",
+              "ko": "극장에서 본 기억나는 첫 영화는 애니메이션이었어요.",
+              "c": [
+                [
+                  "The first movie I remember seeing in a theater",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "an animated movie.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "I was about eight years old, and my dad took me there.",
+              "ko": "여덟 살쯤이었고 아빠가 데려가 주셨어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "about eight years old,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "my dad",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "there.",
+                  "M"
+                ]
+              ],
+              "n": "take + 사람 + (장소) = ~를 데려가다."
+            },
+            {
+              "en": "I was so excited because everything looked huge on the screen.",
+              "ko": "화면 속 모든 게 엄청 커 보여서 정말 신났어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so excited",
+                  "C"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "everything",
+                  "S"
+                ],
+                [
+                  "looked",
+                  "V"
+                ],
+                [
+                  "huge",
+                  "C"
+                ],
+                [
+                  "on the screen.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The sound was so loud that I covered my ears at first.",
+              "ko": "소리가 너무 커서 처음엔 귀를 막았어요.",
+              "c": [
+                [
+                  "The sound",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so loud",
+                  "C"
+                ],
+                [
+                  "that",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "covered",
+                  "V"
+                ],
+                [
+                  "my ears",
+                  "O"
+                ],
+                [
+                  "at first.",
+                  "M"
+                ]
+              ],
+              "n": "so ~ that ... = 너무 ~해서 …하다."
+            },
+            {
+              "en": "After the movie, we had hamburgers and talked about our favorite scenes.",
+              "ko": "영화가 끝나고 햄버거를 먹으면서 좋아하는 장면 얘기를 했어요.",
+              "c": [
+                [
+                  "After the movie,",
+                  "M"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "hamburgers",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "talked about",
+                  "V"
+                ],
+                [
+                  "our favorite scenes.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I will never forget that day because it was my first special date with my dad.",
+              "ko": "아빠와의 첫 특별한 데이트였기 때문에 그날을 절대 잊지 못할 거예요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will never forget",
+                  "V"
+                ],
+                [
+                  "that day",
+                  "O"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "my first special date with my dad.",
+                  "C"
+                ]
+              ],
+              "x": "I will never forget ~"
+            }
+          ]
+        },
+        {
+          "id": "movie-6",
+          "type": "묘사",
+          "q": "Describe the movie theater you usually go to. Where is it, and what is it like?",
+          "qKo": "자주 가는 영화관을 묘사해 주세요. 어디에 있고 어떤 곳인가요?",
+          "answer": [
+            {
+              "en": "The movie theater I usually go to is in a shopping mall near my house.",
+              "ko": "제가 자주 가는 영화관은 집 근처 쇼핑몰 안에 있어요.",
+              "c": [
+                [
+                  "The movie theater I usually go to",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "in a shopping mall",
+                  "M"
+                ],
+                [
+                  "near my house.",
+                  "M"
+                ]
+              ],
+              "x": "The ~ I usually go to is ~"
+            },
+            {
+              "en": "It is on the top floor, so I can have dinner before the movie.",
+              "ko": "꼭대기 층에 있어서 영화 보기 전에 저녁을 먹을 수 있어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "on the top floor,",
+                  "M"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can have",
+                  "V"
+                ],
+                [
+                  "dinner",
+                  "O"
+                ],
+                [
+                  "before the movie.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It has eight screens, and one of them is an IMAX theater.",
+              "ko": "상영관이 8개 있고, 그중 하나는 아이맥스관이에요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "has",
+                  "V"
+                ],
+                [
+                  "eight screens,",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "one of them",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "an IMAX theater.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "The seats are wide and comfortable, so I don't get tired even during long movies.",
+              "ko": "좌석이 넓고 편해서 긴 영화를 봐도 안 피곤해요.",
+              "c": [
+                [
+                  "The seats",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "wide and comfortable,",
+                  "C"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "don't get",
+                  "V"
+                ],
+                [
+                  "tired",
+                  "C"
+                ],
+                [
+                  "even during long movies.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "What I like the most about this theater is that it is never too crowded.",
+              "ko": "이 영화관에서 제일 좋은 점은 절대 너무 붐비지 않는다는 거예요.",
+              "c": [
+                [
+                  "What I like the most about this theater",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that it is never too crowded.",
+                  "C"
+                ]
+              ],
+              "x": "What I like the most about ~ is ~"
+            },
+            {
+              "en": "That is why it is my go-to place for movies.",
+              "ko": "그래서 영화 볼 땐 늘 거기로 가요.",
+              "c": [
+                [
+                  "That is why",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "my go-to place",
+                  "C"
+                ],
+                [
+                  "for movies.",
+                  "M"
+                ]
+              ],
+              "n": "go-to place = 늘 가는 곳, 단골 장소.",
+              "x": "That is why ~"
             }
           ]
         }
@@ -1834,6 +2952,509 @@
               "x": "I will never forget ~"
             }
           ]
+        },
+        {
+          "id": "park-4",
+          "type": "비교",
+          "q": "Compare the parks you went to as a child with the parks today. How have they changed?",
+          "qKo": "어렸을 때 가던 공원과 요즘 공원을 비교해 주세요. 어떻게 바뀌었나요?",
+          "answer": [
+            {
+              "en": "When I was a child, the park in my neighborhood was very simple.",
+              "ko": "어렸을 때 우리 동네 공원은 아주 단순했어요.",
+              "c": [
+                [
+                  "When I was a child,",
+                  "M"
+                ],
+                [
+                  "the park",
+                  "S"
+                ],
+                [
+                  "in my neighborhood",
+                  "M"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "very simple.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "It only had a sandbox, some swings, and a few benches.",
+              "ko": "모래 놀이터, 그네 몇 개, 벤치 몇 개뿐이었어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "only had",
+                  "V"
+                ],
+                [
+                  "a sandbox, some swings, and a few benches.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "These days, parks are much bigger and better designed.",
+              "ko": "요즘 공원은 훨씬 크고 잘 꾸며져 있어요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "parks",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "much bigger and better designed.",
+                  "C"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "There are walking trails, outdoor gyms, and even free Wi-Fi.",
+              "ko": "산책로, 야외 운동 기구, 심지어 무료 와이파이도 있어요.",
+              "c": [
+                [
+                  "There are",
+                  "V"
+                ],
+                [
+                  "walking trails, outdoor gyms, and even free Wi-Fi.",
+                  "S"
+                ]
+              ]
+            },
+            {
+              "en": "The biggest difference is that people of all ages enjoy parks now.",
+              "ko": "가장 큰 차이는 이제 모든 연령대가 공원을 즐긴다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that people of all ages enjoy parks now.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "I think parks have become an important part of city life.",
+              "ko": "공원이 도시 생활에서 중요한 부분이 된 것 같아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "parks have become an important part of city life.",
+                  "O"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "park-5",
+          "type": "묘사",
+          "q": "What do people usually do at the park you go to? Describe what you see there.",
+          "qKo": "당신이 가는 공원에서 사람들은 보통 무엇을 하나요? 거기서 보이는 모습을 묘사해 주세요.",
+          "answer": [
+            {
+              "en": "The park I go to is always full of people, especially on weekends.",
+              "ko": "제가 가는 공원은 특히 주말에 항상 사람이 많아요.",
+              "c": [
+                [
+                  "The park I go to",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "always full of people,",
+                  "C"
+                ],
+                [
+                  "especially on weekends.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Some people are jogging along the river, and others are walking their dogs.",
+              "ko": "어떤 사람들은 강을 따라 조깅하고, 다른 사람들은 강아지를 산책시켜요.",
+              "c": [
+                [
+                  "Some people",
+                  "S"
+                ],
+                [
+                  "are jogging",
+                  "V"
+                ],
+                [
+                  "along the river,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "others",
+                  "S"
+                ],
+                [
+                  "are walking",
+                  "V"
+                ],
+                [
+                  "their dogs.",
+                  "O"
+                ]
+              ],
+              "n": "Some people ~, and others ~ = 어떤 사람들은 ~하고 다른 사람들은 ~해요. 묘사 문제에 아주 유용해요.",
+              "x": "Some people ~, and others ~"
+            },
+            {
+              "en": "On the grass, families have picnics and kids fly kites.",
+              "ko": "잔디밭에서는 가족들이 소풍을 즐기고 아이들은 연을 날려요.",
+              "c": [
+                [
+                  "On the grass,",
+                  "M"
+                ],
+                [
+                  "families",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "picnics",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "kids",
+                  "S"
+                ],
+                [
+                  "fly",
+                  "V"
+                ],
+                [
+                  "kites.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "In the evening, a lot of couples come to watch the sunset.",
+              "ko": "저녁에는 많은 커플이 노을을 보러 와요.",
+              "c": [
+                [
+                  "In the evening,",
+                  "M"
+                ],
+                [
+                  "a lot of couples",
+                  "S"
+                ],
+                [
+                  "come",
+                  "V"
+                ],
+                [
+                  "to watch the sunset.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "You can also see old people doing exercises at the outdoor gym.",
+              "ko": "야외 운동 기구에서 운동하시는 어르신들도 볼 수 있어요.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "can also see",
+                  "V"
+                ],
+                [
+                  "old people doing exercises",
+                  "O"
+                ],
+                [
+                  "at the outdoor gym.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is a really peaceful place, and it makes me feel relaxed.",
+              "ko": "정말 평화로운 곳이라서 마음이 편해져요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "a really peaceful place,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "feel relaxed.",
+                  "C"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "park-6",
+          "type": "경험",
+          "q": "Tell me about the first time you went to the park you usually go to now. What was your first impression?",
+          "qKo": "지금 자주 가는 공원에 처음 갔던 때를 말해 주세요. 첫인상은 어땠나요?",
+          "answer": [
+            {
+              "en": "I first went to the park about two years ago, right after I moved.",
+              "ko": "그 공원에는 2년 전쯤 이사 오자마자 처음 갔어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "first went",
+                  "V"
+                ],
+                [
+                  "to the park",
+                  "M"
+                ],
+                [
+                  "about two years ago,",
+                  "M"
+                ],
+                [
+                  "right after I moved.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I was looking for a place to walk, and my neighbor recommended it.",
+              "ko": "걸을 만한 곳을 찾고 있었는데 이웃이 추천해 줬어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was looking for",
+                  "V"
+                ],
+                [
+                  "a place",
+                  "O"
+                ],
+                [
+                  "to walk,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "my neighbor",
+                  "S"
+                ],
+                [
+                  "recommended",
+                  "V"
+                ],
+                [
+                  "it.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "As soon as I got there, I was surprised by how big it was.",
+              "ko": "도착하자마자 공원이 너무 커서 놀랐어요.",
+              "c": [
+                [
+                  "As soon as I got there,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was surprised",
+                  "V"
+                ],
+                [
+                  "by how big it was.",
+                  "M"
+                ]
+              ],
+              "n": "As soon as ~ = ~하자마자."
+            },
+            {
+              "en": "There was a beautiful lake in the middle, and the flowers were in full bloom.",
+              "ko": "가운데에 아름다운 호수가 있었고 꽃이 활짝 피어 있었어요.",
+              "c": [
+                [
+                  "There was",
+                  "V"
+                ],
+                [
+                  "a beautiful lake",
+                  "S"
+                ],
+                [
+                  "in the middle,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "the flowers",
+                  "S"
+                ],
+                [
+                  "were",
+                  "V"
+                ],
+                [
+                  "in full bloom.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "I walked around the lake for an hour and felt so refreshed.",
+              "ko": "호수 주변을 한 시간 동안 걸었는데 정말 상쾌했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "walked",
+                  "V"
+                ],
+                [
+                  "around the lake",
+                  "M"
+                ],
+                [
+                  "for an hour",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "felt",
+                  "V"
+                ],
+                [
+                  "so refreshed.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "Since then, I have gone there almost every weekend.",
+              "ko": "그 뒤로 거의 주말마다 거기 가요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have gone",
+                  "V"
+                ],
+                [
+                  "there",
+                  "M"
+                ],
+                [
+                  "almost every weekend.",
+                  "M"
+                ]
+              ],
+              "x": "Since then, ~"
+            }
+          ]
         }
       ]
     },
@@ -2347,6 +3968,582 @@
               ],
               "n": "I think 뒤에 문장을 통째로 붙여서 내 생각으로 마무리해요.",
               "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "cafe-4",
+          "type": "경험",
+          "q": "Tell me about a memorable or unexpected thing that happened at a cafe.",
+          "qKo": "카페에서 있었던 기억에 남거나 뜻밖의 일을 말해 주세요.",
+          "answer": [
+            {
+              "en": "A few weeks ago, I went to a cafe downtown to study.",
+              "ko": "몇 주 전에 공부하려고 시내 카페에 갔어요.",
+              "c": [
+                [
+                  "A few weeks ago,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "to a cafe",
+                  "M"
+                ],
+                [
+                  "downtown",
+                  "M"
+                ],
+                [
+                  "to study.",
+                  "M"
+                ]
+              ],
+              "x": "A few ~ ago, ~"
+            },
+            {
+              "en": "I was really focused, so I didn't notice the time.",
+              "ko": "너무 집중해서 시간 가는 줄 몰랐어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "really focused,",
+                  "C"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "didn't notice",
+                  "V"
+                ],
+                [
+                  "the time.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Suddenly, someone tapped me on the shoulder.",
+              "ko": "갑자기 누가 제 어깨를 톡톡 쳤어요.",
+              "c": [
+                [
+                  "Suddenly,",
+                  "L"
+                ],
+                [
+                  "someone",
+                  "S"
+                ],
+                [
+                  "tapped",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "on the shoulder.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It was my best friend from high school, who I hadn't seen for ten years!",
+              "ko": "10년 동안 못 본 고등학교 때 제일 친한 친구였어요!",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "my best friend from high school,",
+                  "C"
+                ],
+                [
+                  "who I hadn't seen for ten years!",
+                  "M"
+                ]
+              ],
+              "n": "hadn't seen = (그 전까지) 못 봤었다."
+            },
+            {
+              "en": "We were so happy that we talked for three hours without stopping.",
+              "ko": "너무 반가워서 세 시간 동안 쉬지 않고 얘기했어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "were",
+                  "V"
+                ],
+                [
+                  "so happy",
+                  "C"
+                ],
+                [
+                  "that",
+                  "L"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "talked",
+                  "V"
+                ],
+                [
+                  "for three hours",
+                  "M"
+                ],
+                [
+                  "without stopping.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I will never forget that day, and now we meet at that cafe every month.",
+              "ko": "그날을 절대 못 잊을 거고, 지금은 매달 그 카페에서 만나요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "will never forget",
+                  "V"
+                ],
+                [
+                  "that day,",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "now",
+                  "M"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "meet",
+                  "V"
+                ],
+                [
+                  "at that cafe",
+                  "M"
+                ],
+                [
+                  "every month.",
+                  "M"
+                ]
+              ],
+              "x": "I will never forget ~"
+            }
+          ]
+        },
+        {
+          "id": "cafe-5",
+          "type": "루틴",
+          "q": "What do you usually order at a cafe? Tell me about your favorite drinks and how you choose them.",
+          "qKo": "카페에서 보통 무엇을 주문하나요? 좋아하는 음료와 어떻게 고르는지 말해 주세요.",
+          "answer": [
+            {
+              "en": "I usually order an iced americano, even in winter.",
+              "ko": "저는 겨울에도 보통 아이스 아메리카노를 시켜요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually order",
+                  "V"
+                ],
+                [
+                  "an iced americano,",
+                  "O"
+                ],
+                [
+                  "even in winter.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is simple and cheap, and it helps me wake up.",
+              "ko": "단순하고 싸고, 잠을 깨는 데 도움이 돼요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "simple and cheap,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "helps",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "wake up.",
+                  "C"
+                ]
+              ],
+              "x": "~ helps me ~"
+            },
+            {
+              "en": "In the afternoon, though, I try to drink something without caffeine.",
+              "ko": "그래도 오후에는 카페인 없는 걸 마시려고 해요.",
+              "c": [
+                [
+                  "In the afternoon,",
+                  "M"
+                ],
+                [
+                  "though,",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "try to drink",
+                  "V"
+                ],
+                [
+                  "something without caffeine.",
+                  "O"
+                ]
+              ],
+              "n": "though 를 문장 중간에 넣으면 '그래도, 하지만' 이라는 뜻이 돼요."
+            },
+            {
+              "en": "First of all, I check the seasonal menu because cafes often have special drinks.",
+              "ko": "먼저 시즌 메뉴를 확인해요. 카페에 특별 음료가 자주 있거든요.",
+              "c": [
+                [
+                  "First of all,",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "check",
+                  "V"
+                ],
+                [
+                  "the seasonal menu",
+                  "O"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "cafes",
+                  "S"
+                ],
+                [
+                  "often have",
+                  "V"
+                ],
+                [
+                  "special drinks.",
+                  "O"
+                ]
+              ],
+              "x": "First of all, ~"
+            },
+            {
+              "en": "If nothing looks interesting, I just get a green tea latte.",
+              "ko": "끌리는 게 없으면 그냥 녹차 라테를 시켜요.",
+              "c": [
+                [
+                  "If nothing looks interesting,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "just get",
+                  "V"
+                ],
+                [
+                  "a green tea latte.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Sometimes I order a piece of cake with my drink, as a little treat for myself.",
+              "ko": "가끔은 저를 위한 작은 선물로 음료와 케이크 한 조각을 시켜요.",
+              "c": [
+                [
+                  "Sometimes",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "order",
+                  "V"
+                ],
+                [
+                  "a piece of cake",
+                  "O"
+                ],
+                [
+                  "with my drink,",
+                  "M"
+                ],
+                [
+                  "as a little treat for myself.",
+                  "M"
+                ]
+              ],
+              "n": "treat = 기분 좋게 해 주는 것, 작은 선물."
+            }
+          ]
+        },
+        {
+          "id": "cafe-6",
+          "type": "경험",
+          "q": "Have you ever had a problem at a cafe, like a wrong order or bad service? What happened, and how did you deal with it?",
+          "qKo": "카페에서 주문이 잘못 나오거나 서비스가 별로인 것 같은 문제를 겪은 적이 있나요? 무슨 일이 있었고 어떻게 대처했나요?",
+          "answer": [
+            {
+              "en": "Last month, I ordered a latte with oat milk at a cafe.",
+              "ko": "지난달에 카페에서 귀리 우유로 라테를 주문했어요.",
+              "c": [
+                [
+                  "Last month,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "ordered",
+                  "V"
+                ],
+                [
+                  "a latte",
+                  "O"
+                ],
+                [
+                  "with oat milk",
+                  "M"
+                ],
+                [
+                  "at a cafe.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "But when I took a sip, I realized it was regular milk.",
+              "ko": "그런데 한 모금 마셔 보니 일반 우유인 걸 알았어요.",
+              "c": [
+                [
+                  "But",
+                  "L"
+                ],
+                [
+                  "when I took a sip,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "realized",
+                  "V"
+                ],
+                [
+                  "it was regular milk.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I can't drink regular milk very well, so I went back to the counter.",
+              "ko": "저는 일반 우유를 잘 못 마셔서 카운터로 다시 갔어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can't drink",
+                  "V"
+                ],
+                [
+                  "regular milk",
+                  "O"
+                ],
+                [
+                  "very well,",
+                  "M"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "went back",
+                  "V"
+                ],
+                [
+                  "to the counter.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I politely explained the problem to the staff.",
+              "ko": "직원에게 정중하게 문제를 설명했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "politely explained",
+                  "V"
+                ],
+                [
+                  "the problem",
+                  "O"
+                ],
+                [
+                  "to the staff.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "They apologized and made me a new drink right away.",
+              "ko": "직원이 사과하고 바로 새 음료를 만들어 줬어요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "apologized",
+                  "V"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "made",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "a new drink",
+                  "O"
+                ],
+                [
+                  "right away.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Since then, I always double-check my order before I leave the counter.",
+              "ko": "그 뒤로는 카운터를 떠나기 전에 항상 주문을 다시 확인해요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always double-check",
+                  "V"
+                ],
+                [
+                  "my order",
+                  "O"
+                ],
+                [
+                  "before I leave the counter.",
+                  "M"
+                ]
+              ],
+              "x": "Since then, ~"
             }
           ]
         }
@@ -2869,6 +5066,569 @@
               "x": "It was one of the best ~ I have ever ~"
             }
           ]
+        },
+        {
+          "id": "shop-4",
+          "type": "비교",
+          "q": "Compare shopping in the past with shopping today. How has online shopping changed the way people shop?",
+          "qKo": "예전 쇼핑과 요즘 쇼핑을 비교해 주세요. 온라인 쇼핑은 사람들의 쇼핑 방식을 어떻게 바꿨나요?",
+          "answer": [
+            {
+              "en": "In the past, people had to go to stores to buy almost everything.",
+              "ko": "예전에는 거의 모든 걸 사려면 가게에 가야 했어요.",
+              "c": [
+                [
+                  "In the past,",
+                  "M"
+                ],
+                [
+                  "people",
+                  "S"
+                ],
+                [
+                  "had to go",
+                  "V"
+                ],
+                [
+                  "to stores",
+                  "M"
+                ],
+                [
+                  "to buy almost everything.",
+                  "M"
+                ]
+              ],
+              "x": "In the past, ~"
+            },
+            {
+              "en": "My mom used to take me to the traditional market every weekend.",
+              "ko": "엄마는 주말마다 저를 전통 시장에 데려가곤 하셨어요.",
+              "c": [
+                [
+                  "My mom",
+                  "S"
+                ],
+                [
+                  "used to take",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "to the traditional market",
+                  "M"
+                ],
+                [
+                  "every weekend.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, I buy most things online, even groceries.",
+              "ko": "요즘은 장 보는 것까지 대부분 온라인으로 사요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "buy",
+                  "V"
+                ],
+                [
+                  "most things",
+                  "O"
+                ],
+                [
+                  "online,",
+                  "M"
+                ],
+                [
+                  "even groceries.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that things arrive at my door the next morning.",
+              "ko": "가장 큰 차이는 다음 날 아침이면 물건이 문 앞에 온다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that things arrive at my door the next morning.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "It saves me a lot of time, but I sometimes buy things I don't need.",
+              "ko": "시간이 많이 절약되지만 가끔 필요 없는 것도 사요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "saves",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "a lot of time,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "sometimes buy",
+                  "V"
+                ],
+                [
+                  "things I don't need.",
+                  "O"
+                ]
+              ],
+              "n": "save + 사람 + 시간 = ~의 시간을 아껴 주다."
+            },
+            {
+              "en": "I think online shopping is convenient, but shopping in person is more fun.",
+              "ko": "온라인 쇼핑이 편하긴 하지만 직접 가서 사는 게 더 재밌는 것 같아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "online shopping is convenient,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "shopping in person",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "more fun.",
+                  "C"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "shop-5",
+          "type": "경험",
+          "q": "Tell me about a time you had a problem with something you bought. What was the problem, and how did you solve it?",
+          "qKo": "산 물건에 문제가 있었던 때를 말해 주세요. 무슨 문제였고 어떻게 해결했나요?",
+          "answer": [
+            {
+              "en": "A few months ago, I bought a pair of sneakers online.",
+              "ko": "몇 달 전에 온라인으로 운동화 한 켤레를 샀어요.",
+              "c": [
+                [
+                  "A few months ago,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "bought",
+                  "V"
+                ],
+                [
+                  "a pair of sneakers",
+                  "O"
+                ],
+                [
+                  "online.",
+                  "M"
+                ]
+              ],
+              "x": "A few ~ ago, ~"
+            },
+            {
+              "en": "When the package arrived, I was so excited to try them on.",
+              "ko": "택배가 도착했을 때 신어 볼 생각에 너무 신났어요.",
+              "c": [
+                [
+                  "When the package arrived,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so excited",
+                  "C"
+                ],
+                [
+                  "to try them on.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "But they were one size too small, and one shoe had a scratch.",
+              "ko": "그런데 한 사이즈 작았고 한 짝에는 긁힌 자국이 있었어요.",
+              "c": [
+                [
+                  "But",
+                  "L"
+                ],
+                [
+                  "they",
+                  "S"
+                ],
+                [
+                  "were",
+                  "V"
+                ],
+                [
+                  "one size too small,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "one shoe",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "a scratch.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I contacted the seller and sent them some pictures.",
+              "ko": "판매자에게 연락해서 사진을 몇 장 보냈어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "contacted",
+                  "V"
+                ],
+                [
+                  "the seller",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "sent",
+                  "V"
+                ],
+                [
+                  "them",
+                  "O"
+                ],
+                [
+                  "some pictures.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "Luckily, they exchanged them for free within a week.",
+              "ko": "다행히 일주일 안에 무료로 교환해 줬어요.",
+              "c": [
+                [
+                  "Luckily,",
+                  "L"
+                ],
+                [
+                  "they",
+                  "S"
+                ],
+                [
+                  "exchanged",
+                  "V"
+                ],
+                [
+                  "them",
+                  "O"
+                ],
+                [
+                  "for free",
+                  "M"
+                ],
+                [
+                  "within a week.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Since then, I always read the reviews and the size chart carefully.",
+              "ko": "그 뒤로는 항상 후기와 사이즈표를 꼼꼼히 봐요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always read",
+                  "V"
+                ],
+                [
+                  "the reviews and the size chart",
+                  "O"
+                ],
+                [
+                  "carefully.",
+                  "M"
+                ]
+              ],
+              "x": "Since then, ~"
+            }
+          ]
+        },
+        {
+          "id": "shop-6",
+          "type": "루틴",
+          "q": "How do you usually shop online? Tell me the steps you take, from finding an item to receiving it.",
+          "qKo": "온라인 쇼핑은 보통 어떻게 하나요? 물건을 찾는 것부터 받기까지 순서대로 말해 주세요.",
+          "answer": [
+            {
+              "en": "I usually shop online two or three times a month.",
+              "ko": "보통 한 달에 두세 번 온라인 쇼핑을 해요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually shop",
+                  "V"
+                ],
+                [
+                  "online",
+                  "M"
+                ],
+                [
+                  "two or three times a month.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "First of all, I search for the item on a shopping app.",
+              "ko": "먼저 쇼핑 앱에서 물건을 검색해요.",
+              "c": [
+                [
+                  "First of all,",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "search",
+                  "V"
+                ],
+                [
+                  "for the item",
+                  "M"
+                ],
+                [
+                  "on a shopping app.",
+                  "M"
+                ]
+              ],
+              "x": "First of all, ~"
+            },
+            {
+              "en": "After that, I compare prices and read the reviews carefully.",
+              "ko": "그다음 가격을 비교하고 후기를 꼼꼼히 읽어요.",
+              "c": [
+                [
+                  "After that,",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "compare",
+                  "V"
+                ],
+                [
+                  "prices",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "read",
+                  "V"
+                ],
+                [
+                  "the reviews",
+                  "O"
+                ],
+                [
+                  "carefully.",
+                  "M"
+                ]
+              ],
+              "x": "After that, ~"
+            },
+            {
+              "en": "If I find a good deal, I put it in my cart and pay with my card.",
+              "ko": "괜찮은 걸 찾으면 장바구니에 넣고 카드로 결제해요.",
+              "c": [
+                [
+                  "If I find a good deal,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "in my cart",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "pay",
+                  "V"
+                ],
+                [
+                  "with my card.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Then I check the delivery status on the app until it arrives.",
+              "ko": "그러고 나서 도착할 때까지 앱으로 배송 상태를 확인해요.",
+              "c": [
+                [
+                  "Then",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "check",
+                  "V"
+                ],
+                [
+                  "the delivery status",
+                  "O"
+                ],
+                [
+                  "on the app",
+                  "M"
+                ],
+                [
+                  "until it arrives.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "This routine helps me avoid buying things I don't really need.",
+              "ko": "이 순서 덕분에 꼭 필요하지 않은 걸 사는 일을 줄여요.",
+              "c": [
+                [
+                  "This routine",
+                  "S"
+                ],
+                [
+                  "helps",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "avoid buying things I don't really need.",
+                  "C"
+                ]
+              ],
+              "x": "~ helps me ~"
+            }
+          ]
         }
       ]
     },
@@ -3365,6 +6125,514 @@
                 ]
               ],
               "x": "It was one of the best ~ I have ever ~"
+            }
+          ]
+        },
+        {
+          "id": "music-4",
+          "type": "비교",
+          "q": "How has the way people listen to music changed over the years?",
+          "qKo": "사람들이 음악을 듣는 방식은 몇 년 사이에 어떻게 바뀌었나요?",
+          "answer": [
+            {
+              "en": "In the past, people listened to music on the radio or on CDs.",
+              "ko": "예전에는 라디오나 CD로 음악을 들었어요.",
+              "c": [
+                [
+                  "In the past,",
+                  "M"
+                ],
+                [
+                  "people",
+                  "S"
+                ],
+                [
+                  "listened to",
+                  "V"
+                ],
+                [
+                  "music",
+                  "O"
+                ],
+                [
+                  "on the radio",
+                  "M"
+                ],
+                [
+                  "or",
+                  "L"
+                ],
+                [
+                  "on CDs.",
+                  "M"
+                ]
+              ],
+              "x": "In the past, ~"
+            },
+            {
+              "en": "When I was in middle school, I used to carry an MP3 player everywhere.",
+              "ko": "중학생 때는 MP3 플레이어를 어디든 들고 다니곤 했어요.",
+              "c": [
+                [
+                  "When I was in middle school,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "used to carry",
+                  "V"
+                ],
+                [
+                  "an MP3 player",
+                  "O"
+                ],
+                [
+                  "everywhere.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, almost everyone uses streaming apps on their phones.",
+              "ko": "요즘은 거의 모두가 휴대폰으로 스트리밍 앱을 써요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "almost everyone",
+                  "S"
+                ],
+                [
+                  "uses",
+                  "V"
+                ],
+                [
+                  "streaming apps",
+                  "O"
+                ],
+                [
+                  "on their phones.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that we can listen to millions of songs for a small monthly fee.",
+              "ko": "가장 큰 차이는 적은 월 요금으로 수백만 곡을 들을 수 있다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that we can listen to millions of songs for a small monthly fee.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "The apps also recommend new songs based on what I like.",
+              "ko": "앱이 제 취향에 맞춰 새 노래도 추천해 줘요.",
+              "c": [
+                [
+                  "The apps",
+                  "S"
+                ],
+                [
+                  "also recommend",
+                  "V"
+                ],
+                [
+                  "new songs",
+                  "O"
+                ],
+                [
+                  "based on what I like.",
+                  "M"
+                ]
+              ],
+              "n": "based on ~ = ~을 바탕으로."
+            },
+            {
+              "en": "I think it is great, but I miss the feeling of buying a new album.",
+              "ko": "좋다고 생각하지만, 새 앨범을 사던 그 기분이 그리워요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "it is great,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "miss",
+                  "V"
+                ],
+                [
+                  "the feeling of buying a new album.",
+                  "O"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "music-5",
+          "type": "경험",
+          "q": "How did you first get interested in music? Tell me about it.",
+          "qKo": "처음에 어떻게 음악에 관심을 갖게 됐나요? 말해 주세요.",
+          "answer": [
+            {
+              "en": "I first got interested in music when I was about twelve.",
+              "ko": "열두 살쯤 처음 음악에 관심이 생겼어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "first got",
+                  "V"
+                ],
+                [
+                  "interested",
+                  "C"
+                ],
+                [
+                  "in music",
+                  "M"
+                ],
+                [
+                  "when I was about twelve.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "My older brother used to play pop songs in his room all the time.",
+              "ko": "형이 방에서 늘 팝송을 틀어 놓곤 했어요.",
+              "c": [
+                [
+                  "My older brother",
+                  "S"
+                ],
+                [
+                  "used to play",
+                  "V"
+                ],
+                [
+                  "pop songs",
+                  "O"
+                ],
+                [
+                  "in his room",
+                  "M"
+                ],
+                [
+                  "all the time.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "One day, I heard a song by [SINGER] and fell in love with it.",
+              "ko": "어느 날 [SINGER]의 노래를 듣고 완전히 반했어요.",
+              "c": [
+                [
+                  "One day,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "heard",
+                  "V"
+                ],
+                [
+                  "a song by [SINGER]",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "fell in love",
+                  "V"
+                ],
+                [
+                  "with it.",
+                  "M"
+                ]
+              ],
+              "n": "fall in love with ~ = ~에 푹 빠지다."
+            },
+            {
+              "en": "I listened to that song over and over until I memorized all the lyrics.",
+              "ko": "가사를 다 외울 때까지 그 노래를 반복해서 들었어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "listened to",
+                  "V"
+                ],
+                [
+                  "that song",
+                  "O"
+                ],
+                [
+                  "over and over",
+                  "M"
+                ],
+                [
+                  "until I memorized all the lyrics.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "After that, I started looking for more songs in different genres.",
+              "ko": "그 뒤로 다양한 장르의 노래를 더 찾아 듣기 시작했어요.",
+              "c": [
+                [
+                  "After that,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "started looking for",
+                  "V"
+                ],
+                [
+                  "more songs",
+                  "O"
+                ],
+                [
+                  "in different genres.",
+                  "M"
+                ]
+              ],
+              "x": "After that, ~"
+            },
+            {
+              "en": "Since then, music has been a big part of my life.",
+              "ko": "그때부터 음악은 제 삶의 큰 부분이 됐어요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "music",
+                  "S"
+                ],
+                [
+                  "has been",
+                  "V"
+                ],
+                [
+                  "a big part of my life.",
+                  "C"
+                ]
+              ],
+              "x": "Since then, ~"
+            }
+          ]
+        },
+        {
+          "id": "music-6",
+          "type": "묘사",
+          "q": "Tell me about one of your favorite songs. What is it about, and why do you like it?",
+          "qKo": "좋아하는 노래 한 곡에 대해 말해 주세요. 어떤 내용이고 왜 좋아하나요?",
+          "answer": [
+            {
+              "en": "One of my favorite songs is a ballad by [SINGER].",
+              "ko": "제가 좋아하는 노래 중 하나는 [SINGER]의 발라드예요.",
+              "c": [
+                [
+                  "One of my favorite songs",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "a ballad by [SINGER].",
+                  "C"
+                ]
+              ],
+              "n": "One of my favorite + 복수 명사 = 제가 좋아하는 ~ 중 하나."
+            },
+            {
+              "en": "It is about missing someone you can't see anymore.",
+              "ko": "더 이상 볼 수 없는 누군가를 그리워하는 내용이에요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "about missing someone you can't see anymore.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "The melody is slow and calm, and the singer's voice is really warm.",
+              "ko": "멜로디는 느리고 잔잔하고, 가수의 목소리가 정말 따뜻해요.",
+              "c": [
+                [
+                  "The melody",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "slow and calm,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "the singer's voice",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "really warm.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "What I like the most about this song is the lyrics.",
+              "ko": "이 노래에서 제일 좋은 점은 가사예요.",
+              "c": [
+                [
+                  "What I like the most about this song",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "the lyrics.",
+                  "C"
+                ]
+              ],
+              "x": "What I like the most about ~ is ~"
+            },
+            {
+              "en": "They are simple, but they touch my heart every time.",
+              "ko": "단순하지만 들을 때마다 마음이 뭉클해요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "simple,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "they",
+                  "S"
+                ],
+                [
+                  "touch",
+                  "V"
+                ],
+                [
+                  "my heart",
+                  "O"
+                ],
+                [
+                  "every time.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I usually listen to it on rainy days when I want to be alone.",
+              "ko": "혼자 있고 싶은 비 오는 날에 보통 이 노래를 들어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually listen to",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "on rainy days",
+                  "M"
+                ],
+                [
+                  "when I want to be alone.",
+                  "M"
+                ]
+              ]
             }
           ]
         }
@@ -3880,6 +7148,512 @@
                 ]
               ],
               "x": "I will never forget ~"
+            }
+          ]
+        },
+        {
+          "id": "walk-4",
+          "type": "비교",
+          "q": "How have your walking or jogging habits changed compared to when you first started?",
+          "qKo": "처음 시작했을 때와 비교해서 걷기나 조깅 습관이 어떻게 바뀌었나요?",
+          "answer": [
+            {
+              "en": "When I first started jogging, I could only run for about ten minutes.",
+              "ko": "처음 조깅을 시작했을 때는 10분 정도밖에 못 달렸어요.",
+              "c": [
+                [
+                  "When I first started jogging,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "could only run",
+                  "V"
+                ],
+                [
+                  "for about ten minutes.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I used to get tired so quickly and stop many times.",
+              "ko": "금방 지쳐서 여러 번 멈추곤 했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "used to get",
+                  "V"
+                ],
+                [
+                  "tired",
+                  "C"
+                ],
+                [
+                  "so quickly",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "stop",
+                  "V"
+                ],
+                [
+                  "many times.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, I can run for about forty minutes without stopping.",
+              "ko": "요즘은 멈추지 않고 40분 정도 달릴 수 있어요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can run",
+                  "V"
+                ],
+                [
+                  "for about forty minutes",
+                  "M"
+                ],
+                [
+                  "without stopping.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that I now use an app to track my distance and speed.",
+              "ko": "가장 큰 차이는 이제 앱으로 거리와 속도를 기록한다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that I now use an app to track my distance and speed.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "I also wear proper running shoes instead of old sneakers.",
+              "ko": "낡은 운동화 대신 제대로 된 러닝화도 신어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "also wear",
+                  "V"
+                ],
+                [
+                  "proper running shoes",
+                  "O"
+                ],
+                [
+                  "instead of old sneakers.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I think I have become much healthier and more patient.",
+              "ko": "훨씬 건강해지고 인내심도 생긴 것 같아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "I have become much healthier and more patient.",
+                  "O"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "walk-5",
+          "type": "묘사",
+          "q": "What do you wear and bring with you when you go walking or jogging?",
+          "qKo": "걷기나 조깅을 하러 갈 때 무엇을 입고 무엇을 챙기나요?",
+          "answer": [
+            {
+              "en": "When I go jogging, I wear comfortable clothes and running shoes.",
+              "ko": "조깅하러 갈 때는 편한 옷과 러닝화를 신어요.",
+              "c": [
+                [
+                  "When I go jogging,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "wear",
+                  "V"
+                ],
+                [
+                  "comfortable clothes",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "running shoes.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "In summer, I wear a cap and sunglasses to protect my eyes from the sun.",
+              "ko": "여름에는 햇빛을 막으려고 모자와 선글라스를 써요.",
+              "c": [
+                [
+                  "In summer,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "wear",
+                  "V"
+                ],
+                [
+                  "a cap and sunglasses",
+                  "O"
+                ],
+                [
+                  "to protect my eyes from the sun.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "In winter, I put on a light jacket and gloves.",
+              "ko": "겨울에는 가벼운 재킷과 장갑을 껴요.",
+              "c": [
+                [
+                  "In winter,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "put on",
+                  "V"
+                ],
+                [
+                  "a light jacket and gloves.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I always bring my phone and wireless earphones to listen to music.",
+              "ko": "음악을 들으려고 항상 휴대폰과 무선 이어폰을 챙겨요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always bring",
+                  "V"
+                ],
+                [
+                  "my phone and wireless earphones",
+                  "O"
+                ],
+                [
+                  "to listen to music.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I also carry a small bottle of water because I get thirsty easily.",
+              "ko": "목이 쉽게 말라서 작은 물병도 들고 다녀요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "also carry",
+                  "V"
+                ],
+                [
+                  "a small bottle of water",
+                  "O"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "thirsty",
+                  "C"
+                ],
+                [
+                  "easily.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Having the right things makes my walk much more comfortable.",
+              "ko": "필요한 걸 잘 챙기면 걷는 게 훨씬 편해져요.",
+              "c": [
+                [
+                  "Having the right things",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "my walk",
+                  "O"
+                ],
+                [
+                  "much more comfortable.",
+                  "C"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "walk-6",
+          "type": "경험",
+          "q": "When and why did you first start walking or jogging? Tell me how it began.",
+          "qKo": "언제, 왜 처음 걷기나 조깅을 시작했나요? 어떻게 시작됐는지 말해 주세요.",
+          "answer": [
+            {
+              "en": "I started jogging about three years ago.",
+              "ko": "3년 전쯤 조깅을 시작했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "started",
+                  "V"
+                ],
+                [
+                  "jogging",
+                  "O"
+                ],
+                [
+                  "about three years ago.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "At that time, I was really stressed because of work and had gained some weight.",
+              "ko": "그때 일 때문에 스트레스가 정말 심했고 살도 좀 쪘었어요.",
+              "c": [
+                [
+                  "At that time,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "really stressed",
+                  "C"
+                ],
+                [
+                  "because of work",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "had gained",
+                  "V"
+                ],
+                [
+                  "some weight.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "A coworker suggested that we go jogging together after work.",
+              "ko": "동료가 퇴근 후에 같이 조깅하자고 했어요.",
+              "c": [
+                [
+                  "A coworker",
+                  "S"
+                ],
+                [
+                  "suggested",
+                  "V"
+                ],
+                [
+                  "that we go jogging together after work.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "At first, it was really hard, but I felt great afterward.",
+              "ko": "처음엔 정말 힘들었지만 하고 나면 기분이 아주 좋았어요.",
+              "c": [
+                [
+                  "At first,",
+                  "M"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "really hard,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "felt",
+                  "V"
+                ],
+                [
+                  "great",
+                  "C"
+                ],
+                [
+                  "afterward.",
+                  "M"
+                ]
+              ],
+              "x": "At first, ~"
+            },
+            {
+              "en": "After a few months, I lost five kilos and slept much better.",
+              "ko": "몇 달 뒤에 5킬로가 빠지고 잠도 훨씬 잘 잤어요.",
+              "c": [
+                [
+                  "After a few months,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "lost",
+                  "V"
+                ],
+                [
+                  "five kilos",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "slept",
+                  "V"
+                ],
+                [
+                  "much better.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Since then, jogging has become my favorite way to relieve stress.",
+              "ko": "그 뒤로 조깅은 제가 제일 좋아하는 스트레스 해소법이 됐어요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "jogging",
+                  "S"
+                ],
+                [
+                  "has become",
+                  "V"
+                ],
+                [
+                  "my favorite way to relieve stress.",
+                  "C"
+                ]
+              ],
+              "x": "Since then, ~"
             }
           ]
         }
@@ -4441,6 +8215,548 @@
               "x": "It was one of the best ~ I have ever ~"
             }
           ]
+        },
+        {
+          "id": "homevac-4",
+          "type": "비교",
+          "q": "Compare how you spent your vacations when you were a child with how you spend them now.",
+          "qKo": "어렸을 때 휴가를 보내던 방식과 지금 보내는 방식을 비교해 주세요.",
+          "answer": [
+            {
+              "en": "When I was a child, my family used to visit my grandparents during every vacation.",
+              "ko": "어렸을 때 우리 가족은 휴가 때마다 조부모님 댁에 가곤 했어요.",
+              "c": [
+                [
+                  "When I was a child,",
+                  "M"
+                ],
+                [
+                  "my family",
+                  "S"
+                ],
+                [
+                  "used to visit",
+                  "V"
+                ],
+                [
+                  "my grandparents",
+                  "O"
+                ],
+                [
+                  "during every vacation.",
+                  "M"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "We played outside all day and ate my grandma's delicious food.",
+              "ko": "하루 종일 밖에서 놀고 할머니가 해 주신 맛있는 음식을 먹었어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "played",
+                  "V"
+                ],
+                [
+                  "outside",
+                  "M"
+                ],
+                [
+                  "all day",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "ate",
+                  "V"
+                ],
+                [
+                  "my grandma's delicious food.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "These days, I usually stay at home on vacation.",
+              "ko": "요즘은 휴가 때 보통 집에 있어요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually stay",
+                  "V"
+                ],
+                [
+                  "at home",
+                  "M"
+                ],
+                [
+                  "on vacation.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "I sleep in, watch movies, and order food delivered.",
+              "ko": "늦잠 자고, 영화 보고, 음식을 배달시켜 먹어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "sleep in,",
+                  "V"
+                ],
+                [
+                  "watch",
+                  "V"
+                ],
+                [
+                  "movies,",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "order",
+                  "V"
+                ],
+                [
+                  "food",
+                  "O"
+                ],
+                [
+                  "delivered.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The biggest difference is that I want to rest more than play now.",
+              "ko": "가장 큰 차이는 이제 노는 것보다 쉬고 싶다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that I want to rest more than play now.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "I think both are fun, but I miss those busy summers with my family.",
+              "ko": "둘 다 즐겁지만 가족과 바쁘게 보내던 여름이 그리워요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "both are fun,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "miss",
+                  "V"
+                ],
+                [
+                  "those busy summers",
+                  "O"
+                ],
+                [
+                  "with my family.",
+                  "M"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "homevac-5",
+          "type": "경험",
+          "q": "Tell me about the last vacation you spent at home. What did you do, day by day?",
+          "qKo": "가장 최근에 집에서 보낸 휴가를 말해 주세요. 하루하루 무엇을 했나요?",
+          "answer": [
+            {
+              "en": "My last vacation at home was during the Chuseok holiday.",
+              "ko": "가장 최근 집에서 보낸 휴가는 추석 연휴였어요.",
+              "c": [
+                [
+                  "My last vacation",
+                  "S"
+                ],
+                [
+                  "at home",
+                  "M"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "during the Chuseok holiday.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "On the first day, I just slept until noon and relaxed on the sofa.",
+              "ko": "첫날엔 정오까지 자고 소파에서 쉬었어요.",
+              "c": [
+                [
+                  "On the first day,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "just slept",
+                  "V"
+                ],
+                [
+                  "until noon",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "relaxed",
+                  "V"
+                ],
+                [
+                  "on the sofa.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "On the second day, I cleaned my whole apartment and did the laundry.",
+              "ko": "둘째 날엔 집 전체를 청소하고 빨래를 했어요.",
+              "c": [
+                [
+                  "On the second day,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "cleaned",
+                  "V"
+                ],
+                [
+                  "my whole apartment",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "the laundry.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "The next day, my friends came over, and we cooked dinner together.",
+              "ko": "다음 날엔 친구들이 놀러 와서 같이 저녁을 만들어 먹었어요.",
+              "c": [
+                [
+                  "The next day,",
+                  "M"
+                ],
+                [
+                  "my friends",
+                  "S"
+                ],
+                [
+                  "came over,",
+                  "V"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "cooked",
+                  "V"
+                ],
+                [
+                  "dinner",
+                  "O"
+                ],
+                [
+                  "together.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "On the last day, I watched a whole drama series in one day.",
+              "ko": "마지막 날엔 드라마 한 시리즈를 하루 만에 다 봤어요.",
+              "c": [
+                [
+                  "On the last day,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "watched",
+                  "V"
+                ],
+                [
+                  "a whole drama series",
+                  "O"
+                ],
+                [
+                  "in one day.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It wasn't special, but it helped me recharge for work.",
+              "ko": "특별하진 않았지만 일할 힘을 재충전하는 데 도움이 됐어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "wasn't",
+                  "V"
+                ],
+                [
+                  "special,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "helped",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "recharge",
+                  "C"
+                ],
+                [
+                  "for work.",
+                  "M"
+                ]
+              ],
+              "x": "~ helps me ~"
+            }
+          ]
+        },
+        {
+          "id": "homevac-6",
+          "type": "묘사",
+          "q": "When you stay home on vacation, where do you like to go in your neighborhood? Describe that place.",
+          "qKo": "휴가 때 집에 있으면 동네에서 어디에 가는 걸 좋아하나요? 그 장소를 묘사해 주세요.",
+          "answer": [
+            {
+              "en": "When I stay home on vacation, I like to go to a small bakery near my apartment.",
+              "ko": "휴가 때 집에 있으면 아파트 근처 작은 빵집에 가는 걸 좋아해요.",
+              "c": [
+                [
+                  "When I stay home on vacation,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "like to go",
+                  "V"
+                ],
+                [
+                  "to a small bakery",
+                  "M"
+                ],
+                [
+                  "near my apartment.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is about a five-minute walk from my place.",
+              "ko": "집에서 걸어서 5분 정도 거리예요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "about a five-minute walk",
+                  "M"
+                ],
+                [
+                  "from my place.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "The bakery has big windows and a few wooden tables.",
+              "ko": "빵집에는 큰 창문과 나무 테이블 몇 개가 있어요.",
+              "c": [
+                [
+                  "The bakery",
+                  "S"
+                ],
+                [
+                  "has",
+                  "V"
+                ],
+                [
+                  "big windows and a few wooden tables.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "It always smells like fresh bread and coffee.",
+              "ko": "항상 갓 구운 빵과 커피 냄새가 나요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "always smells",
+                  "V"
+                ],
+                [
+                  "like fresh bread and coffee.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "What I like the most about this place is their cream bread.",
+              "ko": "이곳에서 제일 좋은 건 크림빵이에요.",
+              "c": [
+                [
+                  "What I like the most about this place",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "their cream bread.",
+                  "C"
+                ]
+              ],
+              "x": "What I like the most about ~ is ~"
+            },
+            {
+              "en": "I usually sit by the window and read a book for an hour.",
+              "ko": "보통 창가에 앉아 한 시간 동안 책을 읽어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually sit",
+                  "V"
+                ],
+                [
+                  "by the window",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "read",
+                  "V"
+                ],
+                [
+                  "a book",
+                  "O"
+                ],
+                [
+                  "for an hour.",
+                  "M"
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4911,6 +9227,556 @@
                 ]
               ],
               "x": "I will never forget ~"
+            }
+          ]
+        },
+        {
+          "id": "domtravel-4",
+          "type": "비교",
+          "q": "How has traveling in Korea changed over the years? Compare trips in the past with trips today.",
+          "qKo": "국내 여행은 몇 년 사이에 어떻게 바뀌었나요? 예전 여행과 요즘 여행을 비교해 주세요.",
+          "answer": [
+            {
+              "en": "In the past, people usually traveled in big groups on tour buses.",
+              "ko": "예전에는 보통 관광버스를 타고 단체로 여행했어요.",
+              "c": [
+                [
+                  "In the past,",
+                  "M"
+                ],
+                [
+                  "people",
+                  "S"
+                ],
+                [
+                  "usually traveled",
+                  "V"
+                ],
+                [
+                  "in big groups",
+                  "M"
+                ],
+                [
+                  "on tour buses.",
+                  "M"
+                ]
+              ],
+              "x": "In the past, ~"
+            },
+            {
+              "en": "My parents used to go to famous places and just take pictures.",
+              "ko": "부모님은 유명한 곳에 가서 사진만 찍곤 하셨어요.",
+              "c": [
+                [
+                  "My parents",
+                  "S"
+                ],
+                [
+                  "used to go",
+                  "V"
+                ],
+                [
+                  "to famous places",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "just take",
+                  "V"
+                ],
+                [
+                  "pictures.",
+                  "O"
+                ]
+              ],
+              "x": "I used to ~"
+            },
+            {
+              "en": "These days, more people travel alone or with a few friends.",
+              "ko": "요즘은 혼자나 친구 몇 명과 여행하는 사람이 많아요.",
+              "c": [
+                [
+                  "These days,",
+                  "M"
+                ],
+                [
+                  "more people",
+                  "S"
+                ],
+                [
+                  "travel",
+                  "V"
+                ],
+                [
+                  "alone",
+                  "M"
+                ],
+                [
+                  "or",
+                  "L"
+                ],
+                [
+                  "with a few friends.",
+                  "M"
+                ]
+              ],
+              "x": "These days, ~"
+            },
+            {
+              "en": "The biggest difference is that people plan everything with their phones.",
+              "ko": "가장 큰 차이는 사람들이 휴대폰으로 모든 걸 계획한다는 거예요.",
+              "c": [
+                [
+                  "The biggest difference",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "that people plan everything with their phones.",
+                  "C"
+                ]
+              ],
+              "x": "The biggest difference is that ~"
+            },
+            {
+              "en": "They find hidden cafes and restaurants on social media and book rooms on apps.",
+              "ko": "소셜 미디어로 숨은 카페와 맛집을 찾고 앱으로 숙소를 예약해요.",
+              "c": [
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "find",
+                  "V"
+                ],
+                [
+                  "hidden cafes and restaurants",
+                  "O"
+                ],
+                [
+                  "on social media",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "book",
+                  "V"
+                ],
+                [
+                  "rooms",
+                  "O"
+                ],
+                [
+                  "on apps.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I think traveling has become more personal and more fun.",
+              "ko": "여행이 더 개인적이고 더 재밌어진 것 같아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "traveling has become more personal and more fun.",
+                  "O"
+                ]
+              ],
+              "x": "I think ~"
+            }
+          ]
+        },
+        {
+          "id": "domtravel-5",
+          "type": "경험",
+          "q": "Have you ever had a problem while traveling in Korea? Tell me what happened and how you dealt with it.",
+          "qKo": "국내 여행 중에 문제가 생긴 적이 있나요? 무슨 일이 있었고 어떻게 대처했는지 말해 주세요.",
+          "answer": [
+            {
+              "en": "Last summer, I went to Gangneung with two friends.",
+              "ko": "작년 여름에 친구 두 명과 강릉에 갔어요.",
+              "c": [
+                [
+                  "Last summer,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "went",
+                  "V"
+                ],
+                [
+                  "to Gangneung",
+                  "M"
+                ],
+                [
+                  "with two friends.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "When we arrived at our guesthouse, the owner said there was no reservation under my name.",
+              "ko": "게스트하우스에 도착하니 주인이 제 이름으로 된 예약이 없다고 했어요.",
+              "c": [
+                [
+                  "When we arrived at our guesthouse,",
+                  "M"
+                ],
+                [
+                  "the owner",
+                  "S"
+                ],
+                [
+                  "said",
+                  "V"
+                ],
+                [
+                  "there was no reservation under my name.",
+                  "O"
+                ]
+              ]
+            },
+            {
+              "en": "I was so shocked because I had paid in advance.",
+              "ko": "미리 돈을 냈기 때문에 너무 당황했어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so shocked",
+                  "C"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "had paid",
+                  "V"
+                ],
+                [
+                  "in advance.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "I showed him the booking confirmation on my phone.",
+              "ko": "휴대폰에 있는 예약 확인서를 보여 줬어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "showed",
+                  "V"
+                ],
+                [
+                  "him",
+                  "O"
+                ],
+                [
+                  "the booking confirmation",
+                  "O"
+                ],
+                [
+                  "on my phone.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It turned out that the app had made a mistake, so he gave us a bigger room for free.",
+              "ko": "알고 보니 앱 쪽 실수였고, 주인이 무료로 더 큰 방을 줬어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "turned out",
+                  "V"
+                ],
+                [
+                  "that the app had made a mistake,",
+                  "C"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "he",
+                  "S"
+                ],
+                [
+                  "gave",
+                  "V"
+                ],
+                [
+                  "us",
+                  "O"
+                ],
+                [
+                  "a bigger room",
+                  "O"
+                ],
+                [
+                  "for free.",
+                  "M"
+                ]
+              ],
+              "n": "It turned out that ~ = 알고 보니 ~였다. 경험 문제의 반전에 딱 좋아요.",
+              "x": "It turned out that ~"
+            },
+            {
+              "en": "Since then, I always call the place a day before I arrive.",
+              "ko": "그 뒤로는 도착 전날 항상 숙소에 전화해 봐요.",
+              "c": [
+                [
+                  "Since then,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always call",
+                  "V"
+                ],
+                [
+                  "the place",
+                  "O"
+                ],
+                [
+                  "a day before I arrive.",
+                  "M"
+                ]
+              ],
+              "x": "Since then, ~"
+            }
+          ]
+        },
+        {
+          "id": "domtravel-6",
+          "type": "묘사",
+          "q": "What do people in Korea usually do when they travel? Describe a popular travel destination and what people do there.",
+          "qKo": "한국 사람들은 여행 가서 보통 무엇을 하나요? 인기 있는 여행지와 거기서 사람들이 하는 일을 묘사해 주세요.",
+          "answer": [
+            {
+              "en": "One of the most popular travel destinations in Korea is Jeju Island.",
+              "ko": "한국에서 가장 인기 있는 여행지 중 하나는 제주도예요.",
+              "c": [
+                [
+                  "One of the most popular travel destinations",
+                  "S"
+                ],
+                [
+                  "in Korea",
+                  "M"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "Jeju Island.",
+                  "C"
+                ]
+              ]
+            },
+            {
+              "en": "It is famous for its beautiful beaches and Hallasan Mountain.",
+              "ko": "아름다운 해변과 한라산으로 유명해요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "famous",
+                  "C"
+                ],
+                [
+                  "for its beautiful beaches and Hallasan Mountain.",
+                  "M"
+                ]
+              ],
+              "n": "be famous for ~ = ~로 유명하다."
+            },
+            {
+              "en": "Most people rent a car because public transportation is not that convenient there.",
+              "ko": "거기는 대중교통이 그렇게 편하지 않아서 대부분 차를 빌려요.",
+              "c": [
+                [
+                  "Most people",
+                  "S"
+                ],
+                [
+                  "rent",
+                  "V"
+                ],
+                [
+                  "a car",
+                  "O"
+                ],
+                [
+                  "because",
+                  "L"
+                ],
+                [
+                  "public transportation",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "not that convenient",
+                  "C"
+                ],
+                [
+                  "there.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "Some people go hiking on Hallasan, and others just relax at cafes by the sea.",
+              "ko": "어떤 사람들은 한라산에 오르고, 다른 사람들은 바닷가 카페에서 그냥 쉬어요.",
+              "c": [
+                [
+                  "Some people",
+                  "S"
+                ],
+                [
+                  "go",
+                  "V"
+                ],
+                [
+                  "hiking",
+                  "O"
+                ],
+                [
+                  "on Hallasan,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "others",
+                  "S"
+                ],
+                [
+                  "just relax",
+                  "V"
+                ],
+                [
+                  "at cafes",
+                  "M"
+                ],
+                [
+                  "by the sea.",
+                  "M"
+                ]
+              ],
+              "x": "Some people ~, and others ~"
+            },
+            {
+              "en": "Everyone tries the local black pork and buys tangerine chocolates as souvenirs.",
+              "ko": "다들 흑돼지를 먹어 보고 기념품으로 귤 초콜릿을 사요.",
+              "c": [
+                [
+                  "Everyone",
+                  "S"
+                ],
+                [
+                  "tries",
+                  "V"
+                ],
+                [
+                  "the local black pork",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "buys",
+                  "V"
+                ],
+                [
+                  "tangerine chocolates",
+                  "O"
+                ],
+                [
+                  "as souvenirs.",
+                  "M"
+                ]
+              ]
+            },
+            {
+              "en": "It is a perfect place to escape from busy city life.",
+              "ko": "바쁜 도시 생활에서 벗어나기에 딱 좋은 곳이에요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "a perfect place",
+                  "C"
+                ],
+                [
+                  "to escape from busy city life.",
+                  "M"
+                ]
+              ]
             }
           ]
         }
