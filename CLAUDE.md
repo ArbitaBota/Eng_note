@@ -15,7 +15,7 @@
 
 ## 구조 요약
 
-- `src/parts/registry.ts` — 파트 목록. 오픽·문법·기본동사·실생활 회화 활성, 토익은 준비 중. 파트별 화면 문구는 `ui`.
+- `src/parts/registry.ts` — 파트 목록. 말문 트기·오픽·문법·기본동사·실생활 회화 활성, 토익은 준비 중. 파트별 화면 문구는 `ui`.
   - 실생활 회화(`daily`)는 `files: []` + `vocabFiles` 만 있는 **단어장 전용 파트** → 학습 화면에서 탭 없이 바로 단어장(`Topics.tsx` 의 `vocabOnly`).
 - `content-src/*.txt` (원고) → `node scripts/build-content.mjs` → `data/*.json`. **콘텐츠는 원고를 고치고 다시 생성**한다 (JSON 직접 수정 X).
   - 문장 한 줄: `- [S]주어 [V]동사 [O]목적어 ... | 해석 | n=포인트 | x=만능 표현` (역할 S V O C M L)
@@ -25,6 +25,10 @@
   실생활 회화 20개 상황 그룹 × 50 = 1000단어 (`content-src/daily_conversation.vocab.txt`, 중급 위주, 오픽 보카와 겹치는 단어 일부 허용).
 - 홈의 '오픽 보카' 카드는 오픽 단어만 센다 (`Home.tsx`).
 - 질문 id 는 파트 전체에서 유일해야 함 (문법 `g-`, 동사 `v-` 접두사). 학습 기록 키: `{질문id}#{문장 순번}`, 단어는 `{파트id}:{단어id}`.
+- **말문 트기(`talk`)**: 우리말 상황만 보고 먼저 말한 뒤 정답을 확인하는 파트. 원고 `content-src/speaking_core.txt` (추가 문법은 `build-content.mjs` 머리말).
+  - `/study/talk/q/:qid` 만 `SpeakScreen.tsx` 가 그린다(다른 파트는 QuestionScreen). 단원 설명은 `LearnBox.tsx`.
+  - 기록은 `spoken`(간격 반복)에 쌓이고 '오늘의 복습'에 저장한 문장과 함께 나온다. 연습을 끝까지 해야 `seenQuestions` 에 들어간다.
+  - 원고에서 `'m`, `'ll` 처럼 ' 로 시작하는 덩어리는 앞말에 붙는다.
 - `src/lib/tts.ts` — 웹은 speechSynthesis, APK 는 `@capacitor-community/text-to-speech`.
 - **디자인 ('자막', 2026-12-19)**: 원칙은 `PRODUCT.md`, 겉모양 약속은 `DESIGN.md`. 색은 전부 `src/styles.css` 의 CSS 변수(밝게/어둡게 두 벌, `html[data-theme]`).
   - 평소 글자는 한 색, 읽는 문장만 덩어리 색이 켜진다 → `src/components/LiveLine.tsx` (글자 수로 시간 어림). 모든 문장에 색 칠하기는 사용자가 거절함.

@@ -1,0 +1,278 @@
+# 말문 트기 12단원 — node scripts/build-content.mjs 로 data/speaking_core.json 생성
+# T 단원id | 단원 이름 | 단계 | 단원 설명
+# > 단원 설명 문단 (여러 줄)
+# X 틀린 문장 => 맞는 문장 | 이유
+# - [역할]덩어리{영어 순서대로 읽는 우리말 힌트} ... | 해석 | s=상황 | a=이렇게 말해도 되는 문장 / ... | n=포인트 | p=상대가 한 말 | pk=상대 말 해석
+#   ' 로 시작하는 덩어리('m, 's, 'll)는 앞말에 붙여 쓴다.
+# ! 보기 / 보기 / 보기 / 보기 | 정답 번호 | 설명 ^ 설명     (확인 문제)
+@file speaking_core.json
+@cats 1단계, 2단계, 3단계, 4단계
+@freetypes
+
+# ───────────── 1단계: 한 문장 꺼내기 ─────────────
+T t1 | 지금 상태 말하기 | 1단계 | I'm tired. 처럼 am, are, is 로 말해요
+> 한국어는 '피곤해' 한마디로 문장이 끝나요. 영어는 '누가'와 '동사'가 꼭 있어야 문장이 돼요.
+> tired(피곤한), busy(바쁜), at home(집에)은 동사가 아니에요. 그래서 am, are, is 를 동사 자리에 세워요.
+> 아니라고 할 때는 바로 뒤에 not 을 붙이고, 물어볼 때는 am, are, is 를 맨 앞으로 보내요.
+X I tired. => I'm tired. | tired 혼자서는 동사 역할을 못 해요.
+Q t1-s | 떠올려 말하기 | 지금 상태 말하기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]'m{상태야} [C]a little tired{좀 피곤한} [M]today.{오늘} | 나 오늘 좀 피곤해. | s=친구가 오늘 어떠냐고 물어요 | a=I'm a bit tired today.
+- [S]I{나는} [V]'m{있어} [C]at home{집에} [M]right now.{지금} | 나 지금 집이야. | s=친구가 어디냐고 물어요 | a=I'm home right now.
+- [S]I{나는} [V]'m not{상태가 아니야} [C]hungry{배고픈} [M]yet.{아직} | 나 아직 배 안 고파. | s=친구가 밥 먹자고 해요
+- [S]I{나는} [V]'m{상태야} [C]sorry{미안한} [M]I'm late.{늦어서} | 늦어서 미안해. | s=약속에 늦게 도착했어요 | a=Sorry I'm late.
+- [S]This{이것은} [V]is{상태예요} [C]too expensive.{너무 비싼} | 이건 너무 비싸네요. | s=옷 가게에서 가격표를 봤어요 | a=It's too expensive.
+- [V]Is{상태인가요} [S]this{이것이} [C]on sale?{세일 중인} | 이거 세일 중인가요? | s=옷 가게에서 직원에게 물어요
+- [V]Is{상태인가요} [S]this seat{이 자리가} [C]taken?{누가 맡은} | 여기 자리 주인 있나요? | s=카페에서 빈 의자를 가리키며 | a=Is anyone sitting here? | n=빈자리면 상대가 No, go ahead. 라고 해요. '아니요, 앉으세요'라는 뜻이에요.
+- [V]Are{상태야?} [S]you{너는} [C]busy{바쁜} [M]this weekend?{이번 주말에} | 너 이번 주말에 바빠? | s=친구와 약속을 잡고 싶어요
+Q t1-d | 대화 | 길에서 친구를 만났어요 | 상대 말을 듣고 대답해요
+- [S]I{나는} [V]'m{상태야} [C]okay,{괜찮은} [M]just a little sleepy.{그냥 좀 졸린} | 괜찮아, 그냥 좀 졸려. | p=Hey! You look tired. Are you okay? | pk=어! 피곤해 보인다. 괜찮아? | a=I'm fine. I'm just a little sleepy.
+- [M]No,{아니} [L]but{그런데} [S]I{나는} [V]'m{상태야} [C]a little thirsty.{좀 목마른} | 아니, 그런데 목이 좀 말라. | p=Are you hungry? There's a nice sandwich place nearby. | pk=배고파? 근처에 괜찮은 샌드위치 가게가 있어. | a=I'm not hungry, but I'm a bit thirsty.
+- [M]Yeah,{응} [S]this place{이곳은} [V]is{상태야} [C]nice.{좋은} | 응, 여기 좋다. | p=Okay, let's get a drink. Is this café okay? | pk=그래, 뭐 좀 마시자. 이 카페 괜찮아? | a=Yeah, it's nice here.
+Q t1-q | 확인 문제 | My sister ___ at work right now. | 언니는 지금 직장에 있어요.
+- [S]My sister [V]is [C]at work [M]right now. | 언니는 지금 직장에 있어요.
+! is / does / are / be | 1 | at work(직장에)는 동사가 아니에요. 그래서 be동사가 필요해요. ^ My sister 는 한 사람이니까 are 가 아니라 is 예요.
+
+T t2 | 평소 하는 일 말하기 | 1단계 | I work from home. 처럼 동사 하나로 말해요
+> 살다(live), 일하다(work), 먹다(eat)처럼 뜻이 있는 동사를 쓰면 am, are, is 는 필요 없어요. 동사는 하나면 충분해요.
+> 아니라고 할 때는 동사 앞에 don't, 물어볼 때는 맨 앞에 Do 를 놓아요.
+> 나와 너가 아닌 한 사람(he, she, my friend)이나 물건 하나(it)면 동사에 -s 가 붙고, do 대신 does 를 써요.
+X I'm work here. => I work here. | work 가 이미 동사라서 am 이 들어갈 자리가 없어요.
+Q t2-s | 떠올려 말하기 | 평소 하는 일 말하기 | 우리말을 보고 영어로 말해요
+- [S]I{저는} [V]live{살아요} [M]in Seoul.{서울에} | 저는 서울에 살아요. | s=처음 만난 사람이 어디 사냐고 물어요
+- [S]I{저는} [V]work{일해요} [M]from home.{집에서} | 저는 집에서 일해요. | s=하는 일을 이야기하고 있어요 | a=I work at home. | n=재택근무는 보통 work from home 이라고 해요.
+- [S]I{저는} [V]don't drink{안 마셔요} [O]coffee{커피를} [M]in the evening.{저녁에} | 저는 저녁에는 커피를 안 마셔요. | s=저녁에 커피를 권해요 | a=I don't drink coffee at night.
+- [S]My friend{제 친구는} [V]loves{아주 좋아해요} [O]spicy food.{매운 음식을} | 제 친구는 매운 음식을 아주 좋아해요. | s=식당을 고르고 있어요 | a=My friend really likes spicy food.
+- [V]Does{물어보는 말} [S]this bus{이 버스가} [V]go{가다} [M]to City Hall?{시청에} | 이 버스 시청에 가나요? | s=버스 기사님에게 물어요
+- [V]Do{물어보는 말} [S]you{당신은} [V]work{일하다} [M]here?{여기서} | 여기서 일하세요? | s=가게에서 직원인지 확인해요
+- [S]I{저는} [V]don't understand{이해가 안 돼요} [O]this part.{이 부분이} | 이 부분이 이해가 안 돼요. | s=설명을 듣다가 막혔어요 | a=I don't get this part.
+- [S]My brother{제 남동생은} [V]doesn't eat{안 먹어요} [O]meat.{고기를} | 제 남동생은 고기를 안 먹어요. | s=식당에서 가족 이야기를 해요 | a=My little brother doesn't eat meat. | n=영어에서는 형, 오빠, 남동생을 보통 구분하지 않고 brother 라고 해요.
+Q t2-d | 대화 | 처음 만난 사람과 이야기해요 | 상대 말을 듣고 대답해요
+- [S]I{저는} [V]live{살아요} [M]near here.{이 근처에} | 저는 이 근처에 살아요. | p=Hi, nice to meet you. Where do you live? | pk=안녕하세요, 반가워요. 어디 사세요? | a=I live around here.
+- [S]I{저는} [V]like{좋아해요} [O]watching movies{영화 보는 것을} [M]at home.{집에서} | 저는 집에서 영화 보는 걸 좋아해요. | p=Me too! What do you do for fun? | pk=저도요! 취미로 뭐 하세요? | a=I like to watch movies at home.
+- [M]Yes,{네} [L]but{그런데} [S]I{저는} [V]don't eat{안 먹어요} [O]it{그것을} [M]every day.{매일} | 네, 그런데 매일 먹지는 않아요. | p=Nice! Do you like spicy food? | pk=좋네요! 매운 음식 좋아하세요?
+Q t2-q | 확인 문제 | He ___ coffee after lunch. | 그는 점심 먹고 나서 커피를 마시지 않아요.
+- [S]He [V]doesn't drink [O]coffee [M]after lunch. | 그는 점심 먹고 나서 커피를 마시지 않아요.
+! doesn't drinks / don't drink / doesn't drink / isn't drink | 3 | He 는 한 사람이라 don't 가 아니라 doesn't 예요. ^ -s 는 does 가 이미 가져갔어요. 그래서 뒤의 동사는 원래 모양 drink 로 돌아와요.
+
+T t3 | 주문하고 부탁하기 | 1단계 | Can I get ~? Could you ~? 로 말을 걸어요
+> 내가 무언가를 받거나 해도 되는지 물을 때는 Can I 로 시작해요. 상대가 해 주길 바랄 때는 Could you 로 시작해요.
+> can 과 could 뒤에는 동사를 원래 모양 그대로 써요. to 도 -ing 도 붙이지 않아요.
+> I'd like 는 I want 를 공손하게 바꾼 말이에요. 가게에서 그대로 쓰면 돼요.
+X Can I to get a coffee? => Can I get a coffee? | can 바로 뒤에는 동사 원래 모양이 와요.
+Q t3-s | 떠올려 말하기 | 주문하고 부탁하기 | 우리말을 보고 영어로 말해요
+- [V]Can{할 수 있을까요} [S]I{제가} [V]get{받다} [O]an iced Americano,{아이스 아메리카노 한 잔을} [M]please?{부탁해요} | 아이스 아메리카노 한 잔 주세요. | s=카페에서 주문해요 | a=I'd like an iced Americano, please. / Can I have an iced Americano, please?
+- [V]Can{할 수 있을까요} [S]I{제가} [V]get{받다} [O]this{이것을} [M]to go?{가져가게} | 이거 포장해 주시겠어요? | s=카페에서 포장을 부탁해요
+- [V]Could{할 수 있을까요} [S]we{저희가} [V]get{받다} [O]a table{자리를} [M]for two?{두 명이 앉을} | 두 명 자리 있을까요? | s=식당에 들어갔어요 | a=A table for two, please.
+- [V]Could{해 주시겠어요} [S]you{당신이} [V]say{말하다} [O]that{그것을} [M]again?{다시} | 다시 한번 말씀해 주시겠어요? | s=상대 말을 못 알아들었어요 | a=Could you repeat that?
+- [V]Could{해 주시겠어요} [S]you{당신이} [V]speak{말하다} [M]a little more slowly?{조금 더 천천히} | 조금 더 천천히 말씀해 주시겠어요? | s=상대 말이 너무 빨라요 | a=Could you slow down a little?
+- [V]Could{해 주시겠어요} [S]you{당신이} [V]take{찍다} [O]a picture{사진을} [M]of us?{저희의} | 저희 사진 좀 찍어 주시겠어요? | s=관광지에서 지나가는 사람에게 | a=Could you take a photo of us?
+- [V]Can{해도 될까요} [S]I{제가} [V]pay{내다} [M]by card?{카드로} | 카드로 계산해도 되나요? | s=계산대 앞이에요 | a=Can I pay with a card?
+- [S]I{저는} [V]'d like{원해요} [O]an extra towel,{수건 하나 더를} [M]please.{부탁해요} | 수건 하나 더 부탁드려요. | s=호텔 프런트에 전화했어요 | a=Can I get another towel, please?
+Q t3-d | 대화 | 카페에서 주문해요 | 상대 말을 듣고 대답해요
+- [V]Can{할 수 있을까요} [S]I{제가} [V]get{받다} [O]a hot latte,{따뜻한 라테 한 잔을} [M]please?{부탁해요} | 따뜻한 라테 한 잔 주세요. | p=Hi, what can I get for you? | pk=안녕하세요, 뭐 드릴까요? | a=I'd like a hot latte, please.
+- [V]Could{할 수 있을까요} [S]I{제가} [V]get{받다} [O]a small{작은 것을} [M]with oat milk?{오트 밀크로} | 작은 걸로, 오트 밀크로 주시겠어요? | p=Sure. What size would you like? | pk=네. 어떤 크기로 드릴까요? | a=A small with oat milk, please.
+- [M]To go,{가져가게} [M]please.{부탁해요} | 가져갈게요. | p=Of course. Is that for here or to go? | pk=물론이죠. 드시고 가세요, 가져가세요? | n=주문할 때는 이렇게 동사 없이 짧게 대답해도 자연스러워요.
+Q t3-q | 확인 문제 | Could you ___ me with this bag? | 이 가방 좀 도와주시겠어요?
+- [V]Could [S]you [V]help [O]me [M]with this bag? | 이 가방 좀 도와주시겠어요?
+! helping / to help / help / helped | 3 | could 뒤에는 동사 원래 모양이 와요. ^ 그래서 to 도 -ing 도 -ed 도 붙지 않은 help 예요.
+
+# ───────────── 2단계: 지난 일, 앞일, 질문 ─────────────
+T t4 | 지난 일 말하기 | 2단계 | I went, I didn't go 로 어제 일을 말해요
+> 지난 일은 동사 모양을 바꿔서 말해요. go 는 went, meet 은 met, 규칙대로 바뀌는 동사는 -ed 예요.
+> 안 했다고 할 때는 didn't, 물어볼 때는 Did 를 써요. 과거 표시는 did 가 했으니 뒤의 동사는 원래 모양이에요.
+> 상태나 느낌을 말하는 am, are, is 는 was 나 were 로 바뀌어요.
+X I didn't went. => I didn't go. | 과거 표시는 한 번만 해요. didn't 가 이미 과거예요.
+Q t4-s | 떠올려 말하기 | 지난 일 말하기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]met{만났어} [O]a friend{친구를} [M]yesterday.{어제} | 어제 친구를 만났어. | s=어제 뭐 했냐고 물어요 | a=I saw a friend yesterday.
+- [S]I{나는} [V]went{갔어} [M]to Busan{부산에} [M]last weekend.{지난 주말에} | 지난 주말에 부산에 갔어. | s=주말 이야기를 해요
+- [S]I{나는} [V]didn't sleep{안 잤어} [M]well{잘} [M]last night.{어젯밤에} | 어젯밤에 잘 못 잤어. | s=아침에 피곤해 보인다고 해요 | a=I couldn't sleep well last night.
+- [V]Did{지난 일을 묻는 말} [S]you{너는} [V]eat{먹다} [O]lunch?{점심을} | 점심 먹었어? | s=오후에 동료를 만났어요 | a=Did you have lunch?
+- [C]How{어떤} [V]was{상태였어} [S]the movie?{그 영화는} | 영화 어땠어? | s=친구가 영화를 보고 왔어요 | a=How did you like the movie?
+- [S]I{저는} [V]left{두고 왔어요} [O]my wallet{제 지갑을} [M]in the taxi.{그 택시 안에} | 지갑을 택시에 두고 내렸어요. | s=분실물 센터에 왔어요
+- [S]Traffic{교통이} [V]was{상태였어} [C]really bad.{정말 나쁜} | 차가 정말 많이 막혔어. | s=늦은 이유를 말해요 | a=There was a lot of traffic. | n=차가 막힌다고 할 때는 traffic(교통량)이 나쁘다고 말해요.
+- [M]Sorry,{죄송해요} [S]I{저는} [V]didn't catch{못 알아들었어요} [O]that.{그 말을} | 죄송해요, 잘 못 들었어요. | s=전화 소리가 끊겼어요 | a=Sorry, I didn't hear you. | n=여기서 catch 는 '알아듣다'라는 뜻이에요.
+Q t4-d | 대화 | 월요일 아침, 동료와 인사해요 | 상대 말을 듣고 대답해요
+- [S]It{그것은} [V]was{상태였어} [C]good.{좋은} [S]I{나는} [V]visited{찾아갔어} [O]my parents.{부모님을} | 좋았어. 부모님 댁에 갔어. | p=Morning! How was your weekend? | pk=좋은 아침! 주말 어땠어? | a=It was good. I went to my parents' house.
+- [S]We{우리는} [V]made{만들었어} [O]dinner{저녁을} [L]and{그리고} [V]watched{봤어} [O]a movie.{영화를} | 저녁을 만들고 영화를 봤어. | p=Nice. What did you do there? | pk=좋았겠다. 거기서 뭐 했어? | a=We cooked dinner and watched a movie.
+- [M]No,{아니} [S]I{나는} [V]went{갔어} [M]to bed{잠자리에} [M]late.{늦게} | 아니, 늦게 잤어. | p=Sounds fun. Did you sleep well last night? | pk=재밌었겠다. 어젯밤엔 잘 잤어?
+Q t4-q | 확인 문제 | I ___ the bus this morning. | 나는 오늘 아침에 그 버스를 못 탔어요.
+- [S]I [V]didn't catch [O]the bus [M]this morning. | 나는 오늘 아침에 그 버스를 못 탔어요.
+! didn't caught / didn't catch / don't caught / wasn't catch | 2 | 오늘 아침은 지난 일이니까 didn't 를 써요. ^ didn't 가 과거 표시를 이미 했으니 뒤는 원래 모양 catch 예요.
+
+T t5 | 앞일과 계획 말하기 | 2단계 | I'll, I'm going to 를 나눠 써요
+> 미리 마음먹은 계획은 be going to 를 써요. 말하기 전부터 정해져 있던 일이에요.
+> 지금 막 정한 일, 해 주겠다는 약속은 I'll 이에요. '내가 할게'가 여기에 딱 맞아요.
+> 시간이나 상대가 이미 정해진 약속은 I'm meeting 처럼 -ing 로도 말해요.
+X I will going home. => I'll go home. | will 뒤에는 동사 원래 모양이 와요.
+Q t5-s | 떠올려 말하기 | 앞일과 계획 말하기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]'m going to rest{쉴 거야} [M]at home{집에서} [M]this weekend.{이번 주말에} | 이번 주말에는 집에서 쉴 거야. | s=주말 계획을 물어요 | a=I'm going to relax at home this weekend.
+- [S]I{내가} [V]'ll get{맡을게} [O]it.{그것을} | 내가 나갈게. | s=집에 있는데 초인종이 울려요 | a=I'll get the door. | n=초인종이나 전화가 울릴 때 '내가 나갈게, 내가 받을게'는 I'll get it. 하나로 돼요.
+- [S]I{내가} [V]'ll call{전화할게} [O]you{너에게} [M]later.{나중에} | 나중에 전화할게. | s=친구와 헤어지면서 | a=I'll give you a call later.
+- [S]I{나는} [V]'m meeting{만나기로 했어} [O]a friend{친구를} [M]tomorrow.{내일} | 나 내일 친구 만나. | s=내일 뭐 하냐고 물어요 | a=I'm going to meet a friend tomorrow.
+- [S]I{저는} [V]'ll have{먹을게요} [O]this one.{이것을} | 저는 이걸로 할게요. | s=식당에서 메뉴를 가리키며 | a=I'll go with this one.
+- [S]I{나는} [V]'m going to be{상태일 것 같아} [C]a little late.{조금 늦은} | 나 조금 늦을 것 같아. | s=약속 시간에 맞추기 어려워요 | a=I'll be a little late.
+- [O]What{무엇을} [V]are{할 거야?} [S]you{너는} [V]going to do{하다} [M]tonight?{오늘 저녁에} | 오늘 저녁에 뭐 할 거야? | s=퇴근 무렵 동료에게 물어요 | a=What are you doing tonight?
+- [V]Don't worry.{걱정하지 마} [S]I{나는} [V]won't forget.{안 잊을게} | 걱정 마. 안 잊을게. | s=친구가 꼭 기억하라고 해요 | n=won't 는 will not 을 줄인 말이에요.
+Q t5-d | 대화 | 친구와 약속을 잡아요 | 상대 말을 듣고 대답해요
+- [S]I{나는} [V]'m just going to stay{그냥 있을 거야} [M]home.{집에} | 그냥 집에 있을 거야. | p=What are you doing this Saturday? | pk=이번 토요일에 뭐 해? | a=Nothing much. I'm just staying home.
+- [M]Sure!{좋아} [S]I{내가} [V]'ll book{예매할게} [O]the tickets.{표를} | 좋아! 내가 표 예매할게. | p=Do you want to see a movie with me? | pk=나랑 영화 볼래? | a=Sure! I'll get the tickets.
+- [M]Okay.{알겠어} [S]I{내가} [V]'ll wait{기다릴게} [M]in front of the theater.{영화관 앞에서} | 알겠어. 영화관 앞에서 기다릴게. | p=Great. Let's meet at two. | pk=좋아. 두 시에 만나자.
+Q t5-q | 확인 문제 | The phone is ringing. I ___ it. | 전화 온다. 내가 받을게.
+- [S]The phone [V]is ringing. [S]I [V]'ll get [O]it. | 전화 온다. 내가 받을게.
+! 'll get / 'll getting / going to get / 'll to get | 1 | 지금 막 받기로 정했으니 I'll 이 자연스러워요. ^ will 뒤에는 원래 모양 get 이 와요. going to 를 쓰려면 앞에 am 이 있어야 해요.
+
+T t6 | 궁금한 것 묻기 | 2단계 | 질문의 자리 순서를 입에 붙여요
+> 영어 질문은 자리가 정해져 있어요. 궁금한 말, 도우미(do, does, did, is, can), 누가, 동사 순서예요.
+> 한국어는 '어디 살아요?'처럼 순서를 안 바꿔도 되지만, 영어는 도우미가 '누가' 앞으로 나와야 질문이 돼요.
+> 이 순서가 입에 붙으면 단어만 갈아 끼워 많은 걸 물을 수 있어요. is, are 를 쓸 때는 그 말이 동사 역할까지 해요.
+X Where you live? => Where do you live? | 도우미 do 가 빠지면 질문의 모양이 안 돼요.
+Q t6-s | 떠올려 말하기 | 궁금한 것 묻기 | 우리말을 보고 영어로 말해요
+- [M]Where{어디에} [V]is{있어요} [S]the restroom?{화장실이} | 화장실이 어디예요? | s=식당에서 직원에게 물어요 | a=Where's the bathroom? | n=영국에서는 화장실을 toilet 이라고도 해요.
+- [C]How much{얼마} [V]is{예요} [S]this?{이것은} | 이거 얼마예요? | s=시장에서 물건을 집어 들고 | a=How much does this cost?
+- [M]How long{얼마나 오래} [V]does{물어보는 말} [S]it{그것이} [V]take{걸리다} [M]to get to the airport?{공항에 가는 데} | 공항까지 얼마나 걸려요? | s=호텔 직원에게 물어요
+- [M]What time{몇 시에} [V]do{물어보는 말} [S]you{당신들은} [V]close?{문을 닫다} | 몇 시에 문 닫으세요? | s=가게 직원에게 물어요 | a=When do you close?
+- [O]What{무엇을} [V]do{물어보는 말} [S]you{당신은} [V]recommend?{추천하다} | 뭘 추천하세요? | s=메뉴를 못 고르겠어요 | a=What would you recommend?
+- [O]What{무엇을} [V]do{물어보는 말} [S]you{너는} [V]think?{생각하다} | 어떻게 생각해? | s=친구에게 의견을 물어요 | n='어떻게'라서 How 를 쓰기 쉽지만, 의견을 물을 때는 What 이에요.
+- [O]What{무엇을} [V]do{물어보는 말} [S]you{당신은} [V]do?{하다} | 무슨 일 하세요? | s=처음 만난 사람의 직업이 궁금해요 | a=What do you do for a living? | n=앞의 do 는 질문을 만드는 do, 뒤의 do 는 '하다'예요.
+- [M]How{어떻게} [V]do{물어보는 말} [S]you{사람들은} [V]say{말하다} [O]this{이것을} [M]in English?{영어로} | 이거 영어로 뭐라고 해요? | s=물건 이름이 궁금해요 | a=What do you call this in English?
+Q t6-d | 대화 | 여행지에서 길을 물어요 | 상대 말을 듣고 대답해요
+- [M]Yes,{네} [M]where{어디에} [V]is{있어요} [S]the subway station?{지하철역이} | 네, 지하철역이 어디예요? | p=Hi, you look lost. Can I help you? | pk=안녕하세요, 길을 잃으신 것 같네요. 도와드릴까요? | a=Yes, please. Where's the subway station?
+- [M]How{어떻게} [V]do{물어보는 말} [S]I{제가} [V]get{도착하다} [M]there?{거기에} | 거기까지 어떻게 가요? | p=It's about ten minutes from here. | pk=여기서 10분 정도 걸려요. | a=How can I get there?
+- [M]Thanks.{감사합니다} [C]What time{몇 시} [V]is{예요} [S]the last train?{마지막 열차는} | 감사합니다. 막차는 몇 시예요? | p=Go straight and turn left at the bank. | pk=쭉 가다가 은행에서 왼쪽으로 도세요. | a=Thank you. When is the last train?
+Q t6-q | 확인 문제 | Where ___ your car? | 차를 어디에 세웠어요?
+- [M]Where [V]did [S]you [V]park [O]your car? | 차를 어디에 세웠어요?
+! did you park / you parked / you did park / did you parked | 1 | 질문의 순서는 도우미(did), 누가(you), 동사(park)예요. ^ did 가 과거 표시를 했으니 park 는 원래 모양이에요.
+
+# ───────────── 3단계: 문장 길게 잇기 ─────────────
+T t7 | 동작 이어서 말하기 | 3단계 | and 앞뒤의 모양을 맞춰요 (시험에 나오는 병렬 구조)
+> and, but, or 는 같은 모양끼리 이어 줘요. 앞이 과거면 뒤도 과거, 앞이 -ing 면 뒤도 -ing 로 맞춰요.
+> 말할 때는 앞에서 쓴 동사 모양을 한 번 더 쓴다고 생각하면 쉬워요.
+> 시험 문제도 같아요. and 뒤가 비어 있으면 앞으로 돌아가 뜻이 통하는 짝을 찾아요.
+X I went home and sleep. => I went home and slept. | went 가 과거니까 짝인 sleep 도 slept 로 맞춰요.
+Q t7-s | 떠올려 말하기 | 동작 이어서 말하기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]get up{일어나} [L]and{그리고} [V]drink{마셔} [O]coffee{커피를} [M]every morning.{매일 아침} | 나는 매일 아침 일어나서 커피를 마셔. | s=아침 습관을 이야기해요 | a=I wake up and have coffee every morning.
+- [S]I{나는} [V]went{갔어} [M]home{집에} [L]and{그리고} [V]went{갔어} [M]straight to bed.{바로 잠자리에} | 집에 가서 바로 잤어. | s=어제 뭐 했냐고 물어요 | a=I went home and went right to bed.
+- [M]Please{부탁해요} [V]sit{앉다} [M]here{여기에} [L]and{그리고} [V]wait{기다리다} [M]a moment.{잠깐} | 여기 앉아서 잠깐만 기다려 주세요. | s=손님을 안내해요 | a=Please have a seat here and wait a moment.
+- [S]I{나는} [V]like{좋아해} [O]walking{걷는 것} [L]and{그리고} [O]taking pictures.{사진 찍는 것을} | 나는 걷는 것과 사진 찍는 걸 좋아해. | s=여행 취향을 이야기해요 | a=I like to walk and take pictures.
+- [S]I{나는} [V]'m going to clean{청소할 거야} [O]the house{집을} [L]and{그리고} [V]buy{사다} [O]groceries.{장 볼 것을} | 집을 청소하고 장을 볼 거야. | s=주말 계획을 물어요 | a=I'm going to clean the house and go grocery shopping.
+- [S]The restaurant{그 식당은} [V]is{상태야} [C]small{작은} [L]but{하지만} [C]clean.{깨끗한} | 그 식당은 작지만 깨끗해. | s=친구에게 식당을 소개해요
+- [S]You{너는} [V]can eat{먹어도 돼} [M]here{여기서} [L]or{아니면} [V]take{가져가다} [O]it{그것을} [M]to go.{포장해서} | 여기서 먹어도 되고 가져가도 돼. | s=음식을 받아 온 친구에게 | a=You can eat here or take it home.
+- [S]They{그쪽에서} [V]ask{요청해} [O]that we arrive early and bring our passports.{우리가 일찍 도착하고 여권을 가져와 달라고} | 일찍 도착하고 여권을 가져와 달래. | s=여행사 안내를 친구에게 전해요 | a=They want us to arrive early and bring our passports. | n=확인 문제에 나오는 시험 문장과 똑같은 구조예요. 편한 대화에서는 They want us to ~ 를 더 많이 써요.
+Q t7-d | 대화 | 하루 일과를 이야기해요 | 상대 말을 듣고 대답해요
+- [S]I{나는} [V]go{가} [M]home{집에} [L]and{그리고} [V]make{만들어} [O]dinner.{저녁을} | 집에 가서 저녁을 만들어. | p=What do you usually do after work? | pk=퇴근하고 보통 뭐 해? | a=I usually go home and cook dinner.
+- [M]No,{아니} [S]I{나는} [V]met{만났어} [O]a friend{친구를} [L]and{그리고} [V]ate out.{외식했어} | 아니, 친구를 만나서 외식했어. | p=Did you do that yesterday too? | pk=어제도 그렇게 했어?
+- [S]I{나는} [V]like{좋아해} [O]reading{책 읽는 것} [L]and{그리고} [O]going for walks.{산책하는 것을} | 책 읽는 것과 산책하는 걸 좋아해. | p=What do you like to do on weekends? | pk=주말엔 뭐 하는 걸 좋아해? | a=I like to read and go for walks.
+Q t7-q | 확인 문제 | Sustainable electric energy systems require that we utilize renewable sources for generating electricity and ___ it as efficiently as possible. | 지속 가능한 전기 에너지 시스템을 위해서는 우리가 재생 가능한 자원을 활용해 전기를 만들고, 그 전기를 가능한 한 효율적으로 사용해야 해요.
+- [S]Sustainable electric energy systems [V]require [O]that we utilize renewable sources for generating electricity [L]and [O]use it as efficiently as possible. | 지속 가능한 전기 에너지 시스템을 위해서는 우리가 재생 가능한 자원을 활용해 전기를 만들고, 그 전기를 가능한 한 효율적으로 사용해야 해요.
+! use / used / to use / are used | 1 | and 뒤가 비었으니 앞에서 짝을 찾아요. 뒤에 it(그것을)이 있으니 '그것을 사용하다'라는 동사 자리예요. ^ 누가 사용할까요? 우리(we)예요. we 가 하는 다른 일은 utilize(활용하다)예요. 그래서 we utilize ~ and use ~ 로 모양을 맞춰요. ^ used 는 짝인 utilize 와 모양이 달라요. to use 는 앞에 짝이 될 to 가 없어요. are used 는 '사용되다'라서 뒤에 it 이 올 수 없어요. ^ 문장이 길어 보여도 뼈대는 이것뿐이에요. We utilize A and use B.
+
+T t8 | 이유와 조건 붙이기 | 3단계 | because, so, if, when 으로 이어 말해요
+> because, so, if, when 뒤에는 '누가 + 동사'가 갖춰진 문장이 하나 더 와요.
+> because 뒤에는 이유, so 뒤에는 결과가 와요. 같은 일을 어느 쪽부터 말할지만 달라요.
+> if(만약)와 when(~할 때) 뒤에서는 앞으로 일어날 일도 현재형으로 말해요.
+X If it will rain, I'll stay home. => If it rains, I'll stay home. | if 뒤에서는 내일 일도 현재형 rains 예요.
+Q t8-s | 떠올려 말하기 | 이유와 조건 붙이기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]stayed{머물렀어} [M]home{집에} [M]because I was tired.{피곤했기 때문에} | 피곤해서 집에 있었어. | s=왜 안 나왔냐고 물어요 | a=I was tired, so I stayed home.
+- [S]It{날씨가} [V]was raining,{비가 오고 있었어} [L]so{그래서} [S]I{나는} [V]took{탔어} [O]a taxi.{택시를} | 비가 와서 택시를 탔어. | s=어떻게 왔냐고 물어요 | a=I took a taxi because it was raining.
+- [M]If it rains tomorrow,{내일 비가 오면} [V]let's stay{머물자} [M]home.{집에} | 내일 비 오면 집에 있자. | s=내일 일정을 정해요 | a=Let's stay home if it rains tomorrow.
+- [V]Call{전화해} [O]me{나에게} [M]when you get there.{네가 거기 도착하면} | 도착하면 전화해. | s=친구가 먼 길을 떠나요 | a=Call me when you arrive.
+- [M]If you have any questions,{질문이 있으면} [M]please{부탁해요} [V]ask{물어보다} [O]me.{저에게} | 질문 있으면 물어보세요. | s=설명을 마쳤어요 | a=If you have any questions, let me know.
+- [S]I{나는} [V]learned{배웠어} [O]to swim{수영하는 것을} [M]when I was young.{어렸을 때} | 어렸을 때 수영을 배웠어. | s=어린 시절 이야기를 해요 | a=I learned how to swim when I was a kid.
+- [S]It{그것은} [V]was{상태였어} [C]too spicy,{너무 매운} [L]so{그래서} [S]I{나는} [V]couldn't finish{끝낼 수 없었어} [O]it.{그것을} | 너무 매워서 다 못 먹었어. | s=음식을 남긴 이유를 말해요 | a=I couldn't finish it because it was too spicy.
+- [M]If you have time,{시간이 있으면} [V]do{물어보는 말} [S]you{너는} [V]want{원하다} [O]to get coffee?{커피 마시러 가기를} | 시간 있으면 커피 한잔할래? | s=동료에게 가볍게 제안해요 | a=Do you want to grab coffee if you have time?
+Q t8-d | 대화 | 모임에 못 간다고 전해요 | 상대 말을 듣고 대답해요
+- [M]Sorry,{미안} [S]I{나는} [V]can't come{갈 수 없어} [M]because I don't feel well.{몸이 안 좋기 때문에} | 미안, 몸이 안 좋아서 못 가. | p=Hey, are you coming to the party tonight? | pk=오늘 밤 파티에 와? | a=Sorry, I'm not feeling well, so I can't come. | n=상대가 있는 쪽으로 갈 때는 go 보다 come 을 써요.
+- [M]No,{아니} [S]it{그것은} [V]'s{이야} [C]just a cold,{그냥 감기} [L]so{그래서} [S]I{나는} [V]'m resting{쉬고 있어} [M]at home.{집에서} | 아니, 그냥 감기라서 집에서 쉬고 있어. | p=Oh no. Did you see a doctor? | pk=저런. 병원에 가 봤어?
+- [M]No,{아니} [L]but{하지만} [S]I{내가} [V]'ll call{전화할게} [O]you{너에게} [M]if I need anything.{필요한 게 있으면} | 아니, 필요한 게 있으면 전화할게. | p=Okay. Do you need anything? | pk=알겠어. 뭐 필요한 거 있어? | a=I'm okay. I'll call you if I need anything.
+Q t8-q | 확인 문제 | I'll text you when I ___ home. | 집에 도착하면 문자할게.
+- [S]I [V]'ll text [O]you [M]when I get home. | 집에 도착하면 문자할게.
+! will get / get / got / getting | 2 | 아직 도착 전이지만, '~할 때'라는 when 뒤에서는 앞일도 현재형으로 말해요. ^ 앞일이라는 표시는 I'll 에서 이미 한 번 했어요.
+
+T t9 | 생각과 들은 말 전하기 | 3단계 | I think, She said 뒤에 문장을 붙여요
+> I think, She said, I'm glad 뒤에 문장을 통째로 붙이면 긴 말이 돼요. 사이에 들어가는 that 은 말할 때 자주 빼요.
+> '아닌 것 같아'는 보통 앞을 부정해서 I don't think 로 시작해요.
+> 질문이 문장 안으로 들어가면 순서가 평범하게 돌아와요. where is it 이 아니라 where it is 예요.
+X I don't know where is it. => I don't know where it is. | 문장 안에 들어간 질문은 '누가 + 동사' 순서예요.
+Q t9-s | 떠올려 말하기 | 생각과 들은 말 전하기 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]think{생각해} [O]this one is better.{이게 더 낫다고} | 이게 더 나은 것 같아. | s=둘 중 하나를 골라요 | a=I think this is better.
+- [S]I{나는} [V]don't think{생각하지 않아} [O]it's a good idea.{그게 좋은 생각이라고} | 좋은 생각은 아닌 것 같아. | s=친구의 계획이 걱정돼요 | a=I don't think that's a good idea.
+- [S]I{나는} [V]think{생각해} [O]it's going to rain.{비가 올 거라고} | 비가 올 것 같아. | s=하늘이 흐려요 | a=It looks like it's going to rain.
+- [S]I{나는} [V]don't know{몰라} [O]where it is.{그게 어디 있는지} | 그게 어디 있는지 모르겠어. | s=친구가 리모컨을 찾아요 | a=I'm not sure where it is.
+- [S]She{그 친구가} [V]said{말했어} [O]she'd be late.{늦을 거라고} | 그 친구가 늦을 거라고 했어. | s=아직 안 온 친구의 말을 전해요 | a=She said she was going to be late. | n=친구를 she 로 말했어요. 남자면 He said he'd be late. 라고 해요. she'd 는 she would 를 줄인 말이에요.
+- [S]I{나는} [V]'m{상태야} [C]glad{기쁜} [M]you came.{네가 와서} | 네가 와서 기뻐. | s=친구가 모임에 와 줬어요 | a=I'm happy you're here.
+- [S]I{저는} [V]'m not{아니에요} [C]sure{확실한} [O]if this is the right bus.{이게 맞는 버스인지} | 이게 맞는 버스인지 잘 모르겠어요. | s=정류장에서 확인하고 싶어요 | a=I don't know if this is the right bus.
+- [V]Do{물어보는 말} [S]you{당신은} [V]know{알다} [O]how to use this?{이걸 어떻게 쓰는지} | 이거 어떻게 쓰는지 아세요? | s=기계 앞에서 옆 사람에게 | a=Do you know how this works?
+Q t9-d | 대화 | 친구와 식당을 골라요 | 상대 말을 듣고 대답해요
+- [S]I{나는} [V]think{생각해} [O]this place is better.{여기가 더 낫다고} | 여기가 더 나은 것 같아. | p=Where should we eat? This place or that one? | pk=어디서 먹을까? 여기, 아니면 저기? | a=I think this one's better.
+- [S]My friend{내 친구가} [V]said{말했어} [O]the food was good.{음식이 맛있었다고} | 내 친구가 음식이 맛있었다고 했어. | p=Really? Why? | pk=그래? 왜? | a=My friend told me the food was great.
+- [S]I{나는} [V]don't think{생각하지 않아} [O]we need one.{우리가 그게 필요하다고} | 필요 없을 것 같아. | p=Do you think we need a reservation? | pk=예약해야 할까? | a=I don't think so. | n=one 은 앞에 나온 a reservation 을 다시 말하지 않으려고 쓴 말이에요.
+Q t9-q | 확인 문제 | Do you know where ___? | 역이 어디 있는지 아세요?
+- [V]Do [S]you [V]know [O]where the station is? | 역이 어디 있는지 아세요?
+! is the station / the station is / does the station / the station | 2 | 질문은 앞의 Do you know 가 이미 했어요. ^ 뒤에 들어간 where 는 평범한 순서, 즉 누가(the station) + 동사(is)로 말해요.
+
+# ───────────── 4단계: 말에 살 붙이기 ─────────────
+T t10 | 하고 싶은 것, 즐기는 것 | 4단계 | want to, enjoy -ing 를 한 묶음으로 익혀요
+> want eat 처럼 동사 두 개를 그대로 붙이지 않아요. 두 번째 동사는 to 를 달거나 -ing 로 바꿔요.
+> want, need, decide 처럼 앞으로 할 일에는 주로 to 가 와요. enjoy, finish, mind 에는 -ing 가 와요. 앞 동사와 한 묶음으로 외우는 게 가장 빨라요.
+> for, of, about 같은 전치사 뒤에 동사가 올 때는 -ing 예요.
+X I enjoy to cook. => I enjoy cooking. | enjoy 뒤에는 to 가 아니라 -ing 가 와요.
+Q t10-s | 떠올려 말하기 | 하고 싶은 것, 즐기는 것 | 우리말을 보고 영어로 말해요
+- [S]I{나는} [V]want{원해} [O]to speak English{영어로 말하기를} [M]better.{더 잘} | 영어로 더 잘 말하고 싶어. | s=왜 영어를 배우냐고 물어요 | a=I want to get better at speaking English.
+- [S]I{나는} [V]need{필요가 있어} [O]to go{갈} [M]now.{지금} | 나 이제 가야 해. | s=자리에서 일어나며 | a=I have to go now.
+- [S]I{나는} [V]enjoy{즐겨} [O]cooking{요리하는 것을} [M]on weekends.{주말에} | 나는 주말에 요리하는 걸 즐겨. | s=취미를 물어요 | a=I like cooking on weekends.
+- [S]I{나는} [V]just finished{방금 끝냈어} [O]eating dinner.{저녁 먹는 것을} | 방금 저녁을 다 먹었어. | s=지금 뭐 하냐고 물어요 | a=I just finished dinner.
+- [V]Would{할까요} [S]you{당신은} [V]mind{꺼리다} [O]opening the window?{창문 여는 것을} | 창문 좀 열어 주실 수 있을까요? | s=창가에 앉은 사람에게 정중하게 | a=Could you open the window? | n=그대로 옮기면 '꺼리시나요?'라서, 해 주겠다는 대답은 No, not at all. 이에요.
+- [S]I{나는} [V]'m looking forward to{기대하고 있어} [O]seeing you.{너를 보는 것을} | 만날 날을 기대하고 있어. | s=곧 만날 친구에게 메시지를 보내요 | a=I can't wait to see you. | n=여기 to 는 전치사예요. 그래서 to see 가 아니라 to seeing 이에요.
+- [S]I{나는} [V]decided{결정했어} [O]to walk{걷기로} [M]instead of taking the bus.{버스를 타는 대신} | 버스 타는 대신 걷기로 했어. | s=왜 걸어왔냐고 물어요
+- [V]Thank{감사해요} [O]you{당신에게} [M]for helping me.{저를 도와주셔서} | 도와주셔서 감사합니다. | s=도움을 받았어요 | a=Thanks for your help.
+Q t10-d | 대화 | 취미 이야기를 해요 | 상대 말을 듣고 대답해요
+- [M]Yes,{응} [S]I{나는} [V]enjoy{즐겨} [O]hiking.{등산하는 것을} | 응, 나는 등산하는 걸 즐겨. | p=Do you have any hobbies? | pk=취미 있어? | a=Yeah, I like hiking.
+- [M]Usually{보통} [M]Bukhansan,{북한산} [L]but{그런데} [S]I{나는} [V]want{원해} [O]to try Hallasan.{한라산에 가 보기를} | 보통 북한산인데, 한라산에 가 보고 싶어. | p=Cool! Where do you usually go? | pk=멋지다! 보통 어디로 가? | a=I usually go to Bukhansan, but I want to climb Hallasan someday.
+- [M]Of course!{물론이지} [S]I{나는} [V]'m looking forward to{기대하고 있어} [O]it.{그것을} | 물론이지! 기대된다. | p=That sounds fun. Can I join you sometime? | pk=재밌겠다. 언제 나도 같이 가도 돼? | a=Sure! I can't wait.
+Q t10-q | 확인 문제 | Thank you for ___ me. | 초대해 주셔서 감사합니다.
+- [V]Thank [O]you [M]for inviting me. | 초대해 주셔서 감사합니다.
+! invite / to invite / inviting / invited | 3 | for 는 전치사예요. 전치사 뒤에 동사를 쓰려면 -ing 모양이어야 해요. ^ Thank you for coming, Thank you for waiting 도 같은 모양이에요.
+
+T t11 | 경험과 지금까지 일 | 4단계 | I've been, I haven't 로 경험을 말해요
+> 언제였는지는 말하지 않고 '해 본 적 있다', '지금까지 그래 왔다'고 할 때 have + 과거분사를 써요. 과거분사는 been, seen, eaten 같은 모양이에요.
+> 어제, 작년처럼 끝난 때를 말하면 그냥 과거형을 써요. 이 둘을 가르는 기준이 바로 '때'예요.
+> '5년 동안'은 for five years, '2020년부터'는 since 2020 이에요.
+X I have seen it yesterday. => I saw it yesterday. | yesterday 처럼 끝난 때를 말하면 과거형이에요.
+Q t11-s | 떠올려 말하기 | 경험과 지금까지 일 | 우리말을 보고 영어로 말해요
+- [V]Have{경험을 묻는 말} [S]you{너는} [M]ever{한 번이라도} [V]been{가 본} [M]to Jeju?{제주도에} | 제주도에 가 본 적 있어? | s=여행 이야기를 해요 | a=Have you been to Jeju?
+- [S]I{나는} [V]'ve seen{본 적 있어} [O]that movie{그 영화를} [M]before.{전에} | 나 전에 그 영화 본 적 있어. | s=친구가 영화를 고르고 있어요 | a=I've already seen that movie.
+- [S]I{나는} [V]'ve never tried{한 번도 안 먹어 봤어} [O]Thai food.{태국 음식을} | 나는 태국 음식을 한 번도 안 먹어 봤어. | s=음식 이야기를 해요 | a=I've never had Thai food.
+- [S]I{저는} [V]'ve lived{살아 왔어요} [M]in Seoul{서울에} [M]for five years.{5년 동안} | 서울에 산 지 5년 됐어요. | s=서울에 오래 살았냐고 물어요 | a=I've been living in Seoul for five years.
+- [S]I{나는} [V]haven't eaten{안 먹었어} [O]lunch{점심을} [M]yet.{아직} | 아직 점심 안 먹었어. | s=동료가 점심 먹었냐고 물어요 | a=I haven't had lunch yet.
+- [S]I{나는} [V]'ve lost{잃어버렸어} [O]my key.{내 열쇠를} | 나 열쇠를 잃어버렸어. | s=문 앞에서 가방을 뒤져요 | a=I lost my key. | n=I've lost 는 '그래서 지금 없다'는 느낌이에요. 미국에서는 I lost my key. 라고도 많이 해요.
+- [M]How long{얼마나 오래} [V]have{지금까지를 묻는 말} [S]you{당신은} [V]been waiting?{기다려 온} | 얼마나 기다리셨어요? | s=줄 서 있는 사람에게 물어요
+- [V]Have{경험을 묻는 말} [S]we{우리가} [V]met{만난} [M]before?{전에} | 우리 전에 만난 적 있나요? | s=낯익은 사람을 만났어요
+Q t11-d | 대화 | 여행 경험을 이야기해요 | 상대 말을 듣고 대답해요
+- [M]Yes,{응} [S]I{나는} [V]'ve been{가 봤어} [M]there{거기에} [M]twice.{두 번} | 응, 두 번 가 봤어. | p=Have you ever been to Japan? | pk=일본에 가 본 적 있어?
+- [S]I{나는} [V]went{갔어} [M]to Osaka{오사카에} [M]last year.{작년에} | 작년에 오사카에 갔어. | p=Where did you go? | pk=어디 갔었어? | n=last year 라고 때를 말하니까 have been 이 아니라 went 예요.
+- [M]Not yet,{아직} [L]but{하지만} [S]I{나는} [V]really want{정말 원해} [O]to go.{가기를} | 아직인데, 정말 가 보고 싶어. | p=How about Europe? | pk=유럽은? | a=I haven't been there yet, but I really want to go.
+Q t11-q | 확인 문제 | I ___ him since 2020. | 나는 그를 2020년부터 알고 지냈어요.
+- [S]I [V]have known [O]him [M]since 2020. | 나는 그를 2020년부터 알고 지냈어요.
+! know / knew / have known / am knowing | 3 | since 2020 은 '2020년부터 지금까지'예요. 지금까지 이어진 일은 have + 과거분사로 말해요. ^ know 의 과거분사는 known 이에요.
+
+T t12 | 단어가 안 떠오를 때 | 4단계 | 쉬운 말로 돌려서 설명해요
+> 말하다 단어 하나가 안 떠오르면 거기서 멈추기 쉬워요. 그럴 때는 쉬운 말로 돌려 설명하면 돼요.
+> 사람은 someone who, 물건은 something you use to, 장소는 a place where 로 시작해요.
+> 영어는 설명이 뒤에 붙어요. '어제 산 가방'은 the bag 을 먼저 말하고 I bought yesterday 를 붙여요.
+X I have a friend who he lives here. => I have a friend who lives here. | who 가 이미 '그 사람'이라서 he 를 또 쓰지 않아요.
+Q t12-s | 떠올려 말하기 | 단어가 안 떠오를 때 | 우리말을 보고 영어로 말해요
+- [S]It{그건} [V]'s{이에요} [C]something you use to open bottles.{병을 여는 데 쓰는 물건} | 병을 여는 데 쓰는 물건이에요. | s='병따개'라는 단어가 안 떠올라요 | a=It's a thing you use to open bottles. | n=병따개는 bottle opener 예요.
+- [S]It{그건} [V]'s{이에요} [C]someone who takes care of sick animals.{아픈 동물을 돌보는 사람} | 아픈 동물을 돌보는 사람이에요. | s='수의사'라는 단어가 안 떠올라요 | a=It's a doctor for animals. | n=수의사는 vet 이에요.
+- [S]It{그건} [V]'s{이에요} [C]a place where you can borrow books.{책을 빌릴 수 있는 곳} | 책을 빌릴 수 있는 곳이에요. | s='도서관'이라는 단어가 안 떠올라요 | n=도서관은 library 예요.
+- [V]Is there{있나요} [S]anyone who speaks English?{영어를 하는 사람이} | 영어 하시는 분 계신가요? | s=호텔에서 도움이 필요해요 | a=Does anyone here speak English?
+- [S]This{이것은} [V]is{이야} [C]the bag I bought yesterday.{내가 어제 산 가방} | 이거 어제 산 가방이야. | s=친구가 가방을 칭찬해요
+- [S]The person standing over there{저기 서 있는 사람이} [V]is{이야} [C]my friend.{내 친구} | 저기 서 있는 사람이 내 친구야. | s=모임에서 친구를 가리켜요 | a=The person who's standing over there is my friend.
+- [S]This{이것은} [V]isn't{아니에요} [C]what I ordered.{제가 주문한 것이} | 이건 제가 주문한 게 아니에요. | s=식당에서 다른 음식이 나왔어요 | a=I didn't order this.
+- [S]The restaurant you recommended{네가 추천한 식당} [V]was{상태였어} [C]really good.{정말 좋은} | 네가 추천한 식당 정말 좋았어. | s=친구 추천으로 식당에 다녀왔어요 | a=The restaurant you recommended was great.
+Q t12-d | 대화 | 가게에서 물건을 설명해요 | 상대 말을 듣고 대답해요
+- [M]Yes,{네} [C]something you use to charge a phone.{휴대폰을 충전하는 데 쓰는 물건} | 네, 휴대폰을 충전할 때 쓰는 거예요. | p=Hi, are you looking for something? | pk=안녕하세요, 찾으시는 거 있으세요? | a=Yes, it's something you use to charge your phone.
+- [M]Yes!{네} [V]Do{물어보는 말} [S]you{당신은} [V]have{가지고 있다} [O]a light one?{가벼운 것을} | 네! 가벼운 게 있나요? | p=Oh, you mean a charger? | pk=아, 충전기 말씀이세요? | a=That's it! Do you have one that's light?
+- [M]Great.{좋네요} [S]This{이것이} [V]is{이에요} [C]what I was looking for.{제가 찾고 있던 것} | 좋네요. 제가 찾던 거예요. | p=Sure. This one is popular with travelers. | pk=그럼요. 이게 여행객들에게 인기가 많아요. | a=Perfect. That's what I was looking for.
+Q t12-q | 확인 문제 | I have a friend ___ lives in Busan. | 나는 부산에 사는 친구가 있어요.
+- [S]I [V]have [O]a friend who lives in Busan. | 나는 부산에 사는 친구가 있어요.
+! who / he / what / where | 1 | a friend(친구)를 먼저 말하고, 어떤 친구인지 who 로 이어서 설명해요. ^ where 는 뒤에 '누가'가 따로 있어야 하는데, 여기는 바로 동사 lives 가 나와요. he 를 쓰면 두 문장이 이어지지 않아요.

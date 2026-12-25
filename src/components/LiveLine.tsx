@@ -49,7 +49,7 @@ export function LiveLine({ card, live }: { card: SentenceCard; live: LiveState }
     <span className={`live${playing ? ' playing' : live === 'done' ? ' done' : ''}`}>
       {parts.map(([t, r], i) => (
         <Fragment key={i}>
-          {i > 0 && ' '}
+          {i > 0 && !t.startsWith("'") && ' '}
           <span className={`ck role-${r}${playing && i <= lit ? ' on' : ''}`}>{t}</span>
         </Fragment>
       ))}

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { PartyPopper, Layers } from 'lucide-react';
 import { findSentence, findWord, useAllParts, useAllVocab } from '../content/loader';
 import type { SentenceRef, WordRef } from '../content/types';
-import { dueCards, dueWords, getState, gradeCard, gradeWord } from '../lib/storage';
+import { dueCards, dueWords, getState, gradeCard, gradeSpoken, gradeWord } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { Empty, ErrorBox, ICON, Loading, SpeakButton, TopBar } from '../components/ui';
 import { WordFlashcard } from '../components/WordViews';
@@ -11,7 +11,7 @@ import { WordFlashcard } from '../components/WordViews';
 type Item = { kind: 'sentence'; ref: SentenceRef } | { kind: 'word'; ref: WordRef };
 
 /**
- * 오늘의 복습: 저장한 문장 + 단어 카드
+ * 오늘의 복습: 떠올려 말한 문장 + 저장한 문장 + 단어 카드
  *  문장: 앞면 = 한국어, 뒷면 = 영어 / 단어: 앞면 = 영어, 뒷면 = 뜻
  *  몰랐어 → 내일 다시, 알았어 → 간격 2배
  */
@@ -37,7 +37,11 @@ export default function Review() {
 
   function grade(known: boolean) {
     if (!cur) return;
-    if (cur.kind === 'sentence') gradeCard(cur.ref.sid, known);
+    if (cur.kind === 'sentence') {
+      const { savedSentences, spoken } = getState();
+      if (spoken[cur.ref.sid]) gradeSpoken(cur.ref.sid, known);
+      if (savedSentences[cur.ref.sid]) gradeCard(cur.ref.sid, known);
+    }
     else gradeWord(cur.ref.key, known);
     setStats((s) => (known ? { ...s, known: s.known + 1 } : { ...s, unknown: s.unknown + 1 }));
     setFlipped(false);
@@ -51,7 +55,7 @@ export default function Review() {
         {error && <ErrorBox message={error} />}
         {!loaded && !error && <Loading />}
         {loaded && !queue.length && (
-          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="단어 카드를 외우거나 문장을 저장하면 복습 카드가 생겨요.">
+          <Empty icon={<Layers size={24} {...ICON} />} title="오늘 복습할 카드가 없어요" desc="문장을 떠올려 말하거나 단어 카드를 외우면 복습 카드가 생겨요.">
             <Link to="/study/daily" className="btn">새 단어 외우기</Link>
             <Link to="/study/opic" className="btn secondary">문장 공부하기</Link>
           </Empty>
@@ -75,6 +79,7 @@ export default function Review() {
             ) : (
               <div className="card flash fade-in" role="button" tabIndex={0} key={cur.ref.sid + flipped} onClick={() => setFlipped(true)} aria-label="카드 뒤집기">
                 <div className="caption">{flipped ? '영어' : '한국어 → 영어로 말해 보세요'}</div>
+                {(cur.ref.card.p || cur.ref.card.s) && <div className="sub">{cur.ref.card.p ?? cur.ref.card.s}</div>}
                 <div className="front">{fill(cur.ref.card.ko)}</div>
                 {flipped && (
                   <>

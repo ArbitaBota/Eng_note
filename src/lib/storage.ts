@@ -36,6 +36,8 @@ export interface AppState {
   daily: Record<string, string[]>;
   /** 단어 간격 반복 기록. 키 = `{파트id}:{단어id}`. 카드에서 한 번이라도 답하면 생긴다 */
   words: Record<string, SrsEntry>;
+  /** 말문 트기에서 떠올려 말한 문장의 간격 반복 기록. 키는 문장 sid */
+  spoken: Record<string, SrsEntry>;
   /** 별표한 단어 */
   savedWords: Record<string, number>;
 }
@@ -50,6 +52,7 @@ const initial = (): AppState => ({
   srs: {},
   daily: {},
   words: {},
+  spoken: {},
   savedWords: {},
 });
 
@@ -118,6 +121,10 @@ export function markQuestionSeen(partId: string, questionId: string) {
   }));
 }
 
+/** 이어하기 위치만 기억 (다 끝내야 '본 것'으로 치는 화면용) */
+export const markLast = (partId: string, questionId: string) =>
+  update((s) => ({ ...s, last: { partId, questionId, at: Date.now() } }));
+
 export function markSentencesSeen(sids: string[]) {
   const d = today();
   const cur = state.daily[d] ?? [];
@@ -175,6 +182,15 @@ export function gradeWord(key: string, known: boolean) {
   });
 }
 
+/** 떠올려 말하기: 막혔어 → 내일 다시, 말했어 → 간격 2배 (1→2→4→8…) */
+export function gradeSpoken(sid: string, known: boolean) {
+  update((s) => {
+    const cur = s.spoken[sid];
+    const interval = known ? Math.max(1, (cur?.interval ?? 0) * 2) : 1;
+    return { ...s, spoken: { ...s.spoken, [sid]: { interval: known ? interval : 0, due: today(interval) } } };
+  });
+}
+
 export function toggleSavedWord(key: string) {
   update((s) => {
     const saved = { ...s.savedWords };
@@ -193,9 +209,12 @@ export function resetProgress() {
 
 export const dueCards = (s: AppState) => {
   const t = today();
-  return Object.entries(s.srs)
+  const saved = Object.entries(s.srs)
     .filter(([sid, e]) => s.savedSentences[sid] && e.due <= t)
     .map(([sid]) => sid);
+  const spoken = Object.entries(s.spoken).filter(([, e]) => e.due <= t).map(([sid]) => sid);
+  // 저장도 하고 말해 보기도 한 문장은 한 번만
+  return [...new Set([...spoken, ...saved])];
 };
 
 /** 오늘(또는 지난) 복습할 단어 키 */

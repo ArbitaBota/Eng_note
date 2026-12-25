@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom';
-import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck, Languages, Coffee, X } from 'lucide-react';
+import { Settings, ChevronRight, Play, MessageSquareText, BookA, Zap, Clapperboard, FileCheck, Languages, Coffee, MessageCircle, X } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { parts } from '../parts/registry';
 import { findQuestion, useAllParts, useAllVocab, wordsOf } from '../content/loader';
@@ -8,7 +8,7 @@ import { useFill } from '../lib/placeholders';
 import { ICON, TopBar } from '../components/ui';
 
 const PART_ICONS: Record<string, LucideIcon> = {
-  opic: MessageSquareText, grammar: BookA, verbs: Zap, conversation: Clapperboard, daily: Coffee, toeic: FileCheck,
+  talk: MessageCircle, opic: MessageSquareText, grammar: BookA, verbs: Zap, conversation: Clapperboard, daily: Coffee, toeic: FileCheck,
 };
 
 export default function Home() {
@@ -16,6 +16,7 @@ export default function Home() {
   const fill = useFill();
   const { data } = useAllParts();
   const last = useStore((s) => s.last);
+  const seenQuestions = useStore((s) => s.seenQuestions);
   const seen = useStore(todaySeenCount);
   const saved = useStore(todaySavedCount);
   const due = useStore((s) => dueCards(s).length + dueWords(s).length);
@@ -25,6 +26,10 @@ export default function Home() {
   // 홈의 '오픽 단어장' 카드는 오픽 단어만 센다 (다른 파트 단어장은 파트 목록에서)
   const vocabTotal = vocab.data?.filter((v) => v.partId === 'opic').reduce((n, v) => n + wordsOf(v).length, 0) ?? 0;
   const vocabKnown = Object.entries(wordProgress).filter(([k, e]) => k.startsWith('opic:') && wordStatus(e) === 'known').length;
+
+  // 말문 트기: 아직 다 마치지 않은 첫 단원
+  const talk = data?.find((c) => c.partId === 'talk')?.topics ?? [];
+  const nextTalk = talk.find((t) => t.questions.some((q) => !seenQuestions[q.id]));
 
   const lastInfo = last && data?.find((c) => c.partId === last.partId);
   const lastQ = lastInfo ? findQuestion(lastInfo, last!.questionId) : undefined;
@@ -81,6 +86,17 @@ export default function Home() {
             </button>
           )}
         </section>
+
+        {nextTalk && (
+          <Link to={`/study/talk/t/${nextTalk.id}`} className="card" style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '16px 20px' }}>
+            <span className="icon-box accent"><MessageCircle size={20} {...ICON} /></span>
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span className="caption">말문 트기 · {talk.indexOf(nextTalk) + 1} / {talk.length}단원</span>
+              <span style={{ display: 'block', fontWeight: 600 }}>{nextTalk.name}</span>
+            </span>
+            <ChevronRight size={20} {...ICON} className="chev" />
+          </Link>
+        )}
 
         <section className="card">
           <h2 className="h-section">오늘 기록</h2>

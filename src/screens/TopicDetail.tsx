@@ -5,6 +5,7 @@ import { getPart } from '../parts/registry';
 import { useStore } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { ErrorBox, ICON, Loading, TopBar } from '../components/ui';
+import { LearnBox } from '../components/LearnBox';
 
 export default function TopicDetail() {
   const { partId = '', topicId = '' } = useParams();
@@ -23,8 +24,9 @@ export default function TopicDetail() {
         {!data && !error && <Loading />}
         {topic && (
           <>
-            <h1 className="h-title">{topic.name}<div className="caption" style={{ fontWeight: 500, letterSpacing: 0, marginTop: 4 }}>{hasCats ? `${topic.category} · ` : ''}{topic.questions.length}{ui?.unit} · {topic.questions.filter((q) => seen[q.id]).length}개 봄</div></h1>
+            <h1 className="h-title">{topic.name}<div className="caption" style={{ fontWeight: 500, letterSpacing: 0, marginTop: 4 }}>{hasCats ? `${topic.category} · ` : ''}{topic.questions.length}{ui?.unit} · {topic.questions.filter((q) => seen[q.id]).length}개 {topic.learn ? '마침' : '봄'}</div></h1>
             {topic.desc && <p className="sub" style={{ margin: '-8px 2px 16px' }}>{topic.desc}</p>}
+            {topic.learn && <LearnBox learn={topic.learn} />}
             <section className="card tight">
               {topic.questions.map((q, i) => (
                 <Link key={q.id} to={`/study/${partId}/q/${encodeURIComponent(q.id)}`} className="list-row">

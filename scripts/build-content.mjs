@@ -12,6 +12,13 @@
  *   - [S]덩어리 [V]덩어리 ... | 해석 | n=포인트 설명 | x=만능 표현
  *   # 주석
  *
+ * 말문 트기 원고에서 더 쓰는 것 (speaking_core.txt)
+ *   > 단원 설명 문단
+ *   X 틀린 문장 => 맞는 문장 | 이유
+ *   - [S]덩어리{우리말 힌트} ... | 해석 | s=상황 | a=다른 답 / 다른 답 | p=상대 말 | pk=상대 말 해석
+ *     (' 로 시작하는 덩어리 'm, 'll 은 앞말에 붙인다)
+ *   ! 보기 / 보기 / ... | 정답 번호 | 설명 ^ 설명
+ *
  * 단어장 원고 (*.vocab.txt)
  *   @file 파일이름.json
  *   G 그룹id | 그룹이름 | 설명
@@ -71,22 +78,48 @@ for (const f of fs.readdirSync(SRC).filter((f) => f.endsWith('.txt') && !f.endsW
       const bits = chunkSrc.split(/\[([SVOCML])\]/);
       if (bits[0].trim()) errors.push(`${at} 첫 덩어리 앞에 역할 표시가 없어요`);
       const c = [];
+      const g = [];
       for (let k = 1; k < bits.length; k += 2) {
         const t = bits[k + 1].trim();
         if (!t) errors.push(`${at} 빈 덩어리`);
-        c.push([t, bits[k]]);
+        const m = t.match(/^(.*?)\{([^{}]+)\}$/);
+        if (m) g.push(m[2].trim());
+        else if (/[{}]/.test(t)) errors.push(`${at} 우리말 힌트 { } 모양 오류`);
+        c.push([m ? m[1].trim() : t, bits[k]]);
       }
-      const card = { en: c.map((x) => x[0]).join(' '), ko, c };
+      if (g.length && g.length !== c.length) errors.push(`${at} 우리말 힌트가 빠진 덩어리가 있어요`);
+      const card = { en: c.map((x) => x[0]).join(' ').replace(/ (?=')/g, ''), ko, c, ...(g.length ? { g } : {}) };
       if (!ko) errors.push(`${at} 해석 없음`);
       for (const r of rest) {
         if (r.startsWith('n=')) card.n = r.slice(2).trim();
         else if (r.startsWith('x=')) card.x = r.slice(2).trim();
+        else if (r.startsWith('s=')) card.s = r.slice(2).trim();
+        else if (r.startsWith('a=')) card.a = r.slice(2).split(' / ').map((x) => x.trim());
+        else if (r.startsWith('pk=')) card.pk = r.slice(3).trim();
+        else if (r.startsWith('p=')) card.p = r.slice(2).trim();
         else errors.push(`${at} 알 수 없는 칸: ${r}`);
       }
       if (/\s{2,}/.test(card.en)) errors.push(`${at} 공백 두 칸`);
       if (card.x) xs.set(card.x, (xs.get(card.x) ?? 0) + 1);
       question.answer.push(card);
       stats.sentences++;
+    } else if (line.startsWith('> ')) {
+      topic.learn ??= { why: [], bad: '', good: '', trap: '' };
+      topic.learn.why.push(line.slice(2).trim());
+    } else if (line.startsWith('X ')) {
+      const m = line.slice(2).match(/^(.+?) => (.+?) \| (.+)$/);
+      if (!m || !topic.learn) errors.push(`${at} X 줄은 설명(>) 뒤에 '틀린 문장 => 맞는 문장 | 이유'로 써요`);
+      else Object.assign(topic.learn, { bad: m[1], good: m[2], trap: m[3] });
+    } else if (line.startsWith('! ')) {
+      const [opts, n, why] = line.slice(2).split(' | ').map((x) => x.trim());
+      const o = opts.split(' / ').map((x) => x.trim());
+      const a = Number(n) - 1;
+      if (new Set(o).size !== o.length) errors.push(`${at} 보기 중복`);
+      if (!o[a] || !why) errors.push(`${at} 정답 번호나 설명 오류`);
+      // 빈칸에 정답을 넣은 문장이 아래 문장 카드와 같은지 확인
+      const filled = question.q.replace('___', o[a]).replace(/ (?=')/g, '');
+      if (filled !== question.answer[0]?.en) errors.push(`${at} 정답을 넣은 문장이 카드와 달라요: ${filled}`);
+      question.quiz = { o, a, why: why.split(' ^ ') };
     } else errors.push(`${at} 알 수 없는 줄: ${line}`);
   });
 }

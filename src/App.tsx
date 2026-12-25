@@ -10,6 +10,7 @@ import Home from './screens/Home';
 import Topics, { StudyIndex } from './screens/Topics';
 import TopicDetail from './screens/TopicDetail';
 import QuestionScreen from './screens/QuestionScreen';
+import SpeakScreen from './screens/SpeakScreen';
 import SentenceScreen from './screens/SentenceScreen';
 import Shadowing from './screens/Shadowing';
 import Saved from './screens/Saved';
@@ -33,6 +34,7 @@ function Shell() {
         <Route path="/study" element={<StudyIndex />} />
         <Route path="/study/:partId" element={<Topics />} />
         <Route path="/study/:partId/t/:topicId" element={<TopicDetail />} />
+        <Route path="/study/talk/q/:qid" element={<SpeakScreen />} />
         <Route path="/study/:partId/q/:qid" element={<QuestionScreen />} />
         <Route path="/sentence/:partId/:sid" element={<SentenceScreen />} />
         <Route path="/shadow" element={<Shadowing />} />
