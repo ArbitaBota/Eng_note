@@ -5,6 +5,7 @@ import { parts } from '../parts/registry';
 import { findQuestion, useAllParts, useAllVocab, wordsOf } from '../content/loader';
 import { dueCards, dueWords, setSettings, todaySavedCount, todaySeenCount, useStore, wordStatus } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
+import { TodayCard } from '../components/TodayCard';
 import { ICON, TopBar } from '../components/ui';
 
 const PART_ICONS: Record<string, LucideIcon> = {
@@ -16,7 +17,6 @@ export default function Home() {
   const fill = useFill();
   const { data } = useAllParts();
   const last = useStore((s) => s.last);
-  const seenQuestions = useStore((s) => s.seenQuestions);
   const seen = useStore(todaySeenCount);
   const saved = useStore(todaySavedCount);
   const due = useStore((s) => dueCards(s).length + dueWords(s).length);
@@ -27,10 +27,7 @@ export default function Home() {
   const vocabTotal = vocab.data?.filter((v) => v.partId === 'opic').reduce((n, v) => n + wordsOf(v).length, 0) ?? 0;
   const vocabKnown = Object.entries(wordProgress).filter(([k, e]) => k.startsWith('opic:') && wordStatus(e) === 'known').length;
 
-  // 말문 트기: 아직 다 마치지 않은 첫 단원
-  const talk = data?.find((c) => c.partId === 'talk')?.topics ?? [];
-  const nextTalk = talk.find((t) => t.questions.some((q) => !seenQuestions[q.id]));
-
+  const talk = data?.find((c) => c.partId === 'talk');
   const lastInfo = last && data?.find((c) => c.partId === last.partId);
   const lastQ = lastInfo ? findQuestion(lastInfo, last!.questionId) : undefined;
 
@@ -63,8 +60,11 @@ export default function Home() {
             <button className="btn secondary block" style={{ marginTop: 16 }} onClick={() => setSettings({ introDone: true })}>알겠어요</button>
           </section>
         )}
-        <section className="card">
-          {lastQ ? (
+        {talk && <TodayCard content={talk} />}
+
+        {/* 말문 트기는 위의 오늘 카드에서 이어 간다 */}
+        {lastQ && last!.partId !== 'talk' && (
+          <section className="card">
             <button className="resume" onClick={() => nav(`/study/${last!.partId}/q/${encodeURIComponent(lastQ.question.id)}`)}>
               <span className="icon-box accent"><Play size={20} {...ICON} fill="currentColor" /></span>
               <span style={{ flex: 1, minWidth: 0 }}>
@@ -75,27 +75,7 @@ export default function Home() {
               </span>
               <ChevronRight size={20} {...ICON} className="chev" />
             </button>
-          ) : (
-            <button className="resume" onClick={() => nav('/study/opic')}>
-              <span className="icon-box accent"><Play size={20} {...ICON} fill="currentColor" /></span>
-              <span style={{ flex: 1 }}>
-                <span className="caption">시작하기</span>
-                <span style={{ display: 'block', fontWeight: 600 }}>오픽 첫 질문부터 듣고 따라 말하기</span>
-              </span>
-              <ChevronRight size={20} {...ICON} className="chev" />
-            </button>
-          )}
-        </section>
-
-        {nextTalk && (
-          <Link to={`/study/talk/t/${nextTalk.id}`} className="card" style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '16px 20px' }}>
-            <span className="icon-box accent"><MessageCircle size={20} {...ICON} /></span>
-            <span style={{ flex: 1, minWidth: 0 }}>
-              <span className="caption">말문 트기 · {talk.indexOf(nextTalk) + 1} / {talk.length}단원</span>
-              <span style={{ display: 'block', fontWeight: 600 }}>{nextTalk.name}</span>
-            </span>
-            <ChevronRight size={20} {...ICON} className="chev" />
-          </Link>
+          </section>
         )}
 
         <section className="card">

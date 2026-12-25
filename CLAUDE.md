@@ -28,6 +28,8 @@
 - **말문 트기(`talk`)**: 우리말 상황만 보고 먼저 말한 뒤 정답을 확인하는 파트. 원고 `content-src/speaking_core.txt` (추가 문법은 `build-content.mjs` 머리말).
   - `/study/talk/q/:qid` 만 `SpeakScreen.tsx` 가 그린다(다른 파트는 QuestionScreen). 단원 설명은 `LearnBox.tsx`.
   - 기록은 `spoken`(간격 반복)에 쌓이고 '오늘의 복습'에 저장한 문장과 함께 나온다. 연습을 끝까지 해야 `seenQuestions` 에 들어간다.
+  - **30일 과정**: `src/lib/plan.ts` 의 `PLAN`. 배우는 날 = 단원 하나, 매주 7일째 = 다시 말하기(`/plan/:day`), 29일 = 첫 주 문장 비교(`firstTry`), 30일 = 긴 대화(t25). 날짜가 아니라 마친 일차(`planDone`)로 나아가서 하루 쉬어도 건너뛰지 않는다. 홈의 오늘 카드는 `TodayCard.tsx`, 30일 표는 `/plan`.
+  - 사용자가 영어를 가장 쓰고 싶은 곳은 '일상'(2026-12-26).
   - 원고에서 `'m`, `'ll` 처럼 ' 로 시작하는 덩어리는 앞말에 붙는다.
 - `src/lib/tts.ts` — 웹은 speechSynthesis, APK 는 `@capacitor-community/text-to-speech`.
 - **디자인 ('자막', 2026-12-19)**: 원칙은 `PRODUCT.md`, 겉모양 약속은 `DESIGN.md`. 색은 전부 `src/styles.css` 의 CSS 변수(밝게/어둡게 두 벌, `html[data-theme]`).

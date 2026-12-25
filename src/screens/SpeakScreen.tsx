@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { Check, Lightbulb, Mic, X } from 'lucide-react';
-import { allQuestions, findQuestion, sentenceId, usePart } from '../content/loader';
-import type { Question, SentenceCard } from '../content/types';
-import { getState, gradeSpoken, markLast, markQuestionSeen, markSentencesSeen } from '../lib/storage';
+import { findQuestion, sentencesOf, usePart } from '../content/loader';
+import type { Question, SentenceCard, SentenceRef } from '../content/types';
+import { finishQuestion, openPractice, PLAN } from '../lib/plan';
+import { getState, gradeSpoken, markLast, markPlanDay, markSentencesSeen, setPractice } from '../lib/storage';
 import { stop } from '../lib/tts';
 import { ErrorBox, ICON, Loading, SpeakButton, TopBar } from '../components/ui';
 import { LiveLine, type LiveState } from '../components/LiveLine';
@@ -25,52 +26,87 @@ export default function SpeakScreen() {
   if (!data) return <><TopBar back title="" /><Loading /></>;
   if (!found) return <><TopBar back title="" /><ErrorBox message={`연습을 찾을 수 없어요: ${qid}`} /></>;
 
-  const order = allQuestions(data);
-  const next = order[order.findIndex((o) => o.question.id === qid) + 1];
-  const nextStep: NextStep | undefined = next && (next.topic.id === found.topic.id
-    ? { to: `/study/${PART}/q/${next.question.id}`, label: `다음: ${next.question.type}` }
-    : { to: `/study/${PART}/t/${next.topic.id}`, label: `다음 단원: ${next.topic.name}` });
-  const back = `/study/${PART}/t/${found.topic.id}`;
+  const { topic, question } = found;
+  const next = topic.questions[found.qIndex + 1];
+  const nextStep: NextStep = next
+    ? { to: `/study/${PART}/q/${next.id}`, label: `다음: ${next.type}` }
+    : { to: '/', label: '이 단원 끝, 홈으로' };
+  const back = `/study/${PART}/t/${topic.id}`;
+  const onDone = () => finishQuestion(data, topic.id, question.id);
 
-  return found.question.quiz
-    ? <QuizView key={qid} question={found.question} title={found.topic.name} back={back} next={nextStep} />
-    : <SpeakView key={qid} question={found.question} title={found.topic.name} back={back} next={nextStep} />;
+  return question.quiz
+    ? <QuizView key={qid} question={question} title={topic.name} back={back} next={nextStep} onDone={onDone} />
+    : <SpeakView key={qid} items={sentencesOf(PART, topic, question)} title={topic.name} back={back} next={nextStep} onDone={onDone}
+        shadow={`/shadow?part=${PART}&q=${question.id}`} />;
+}
+
+/** 30일 과정의 다시 말하기 날 (매주 7일째, 29일째) */
+export function PlanDayScreen() {
+  const day = Number(useParams().day);
+  const { data, error } = usePart(PART);
+  const def = PLAN[day - 1];
+  // 들어온 시점의 문장으로 고정
+  const [set, setSet] = useState<ReturnType<typeof openPractice>>();
+  useEffect(() => { if (data && def?.practice) setSet(openPractice(data, def)); }, [data, def]);
+
+  if (error) return <><TopBar back title="" /><ErrorBox message={error} /></>;
+  if (def && !def.practice) return <Navigate to={`/study/${PART}/t/${def.topicId}`} replace />;
+  if (!def) return <Navigate to="/plan" replace />;
+  if (!set) return <><TopBar back title="" /><Loading /></>;
+  return (
+    <SpeakView
+      key={day} items={set.items} start={set.start} title={`${day}일차 · ${def.name}`} back="/" next={{ to: '/', label: '오늘 끝, 홈으로' }}
+      onDone={() => { markPlanDay(day); setPractice(undefined); }}
+      onStep={(pos) => setPractice({ day, sids: set.items.map((r) => r.sid), pos })} compare={def.compare}
+    />
+  );
 }
 
 interface NextStep { to: string; label: string }
-interface ViewProps { question: Question; title: string; back: string; next?: NextStep }
+interface ViewProps { title: string; back: string; next: NextStep; onDone: () => void }
+interface SpeakProps extends ViewProps {
+  items: SentenceRef[];
+  /** 시작할 순번. 없으면 아직 안 말해 본 첫 문장부터 */
+  start?: number;
+  /** 한 문장을 마칠 때마다 다음 순번을 알려 준다 */
+  onStep?: (pos: number) => void;
+  shadow?: string;
+  /** 맨 처음 결과와 비교해서 보여 줄지 */
+  compare?: boolean;
+}
 
 /* ---------- 떠올려 말하기 · 대화 ---------- */
 
 /** 멈췄던 곳부터: 아직 한 번도 말해 보지 않은 첫 문장. 다 해 봤으면 처음부터 */
-function startIndex(q: Question) {
+function startIndex(items: SentenceRef[]) {
   const { spoken } = getState();
-  return Math.max(0, q.answer.findIndex((_, i) => !spoken[sentenceId(q.id, i)]));
+  return Math.max(0, items.findIndex((s) => !spoken[s.sid]));
 }
 
-function SpeakView({ question, title, back, next }: ViewProps) {
-  const total = question.answer.length;
+function SpeakView({ items, title, back, next, onDone, start, onStep, shadow, compare }: SpeakProps) {
+  const total = items.length;
   // 남은 카드 순번. 막힌 카드는 맨 뒤에 한 번 더 붙는다
-  const [queue, setQueue] = useState(() => question.answer.map((_, i) => i).slice(startIndex(question)));
+  const [queue, setQueue] = useState(() => items.map((_, i) => i).slice(start ?? startIndex(items)));
   const [pos, setPos] = useState(0);
   const [retry, setRetry] = useState<number[]>([]);
   const [open, setOpen] = useState(false);
   const [hint, setHint] = useState(0);
 
   const index = queue[pos];
-  const card = index === undefined ? undefined : question.answer[index];
+  const card = index === undefined ? undefined : items[index].card;
   const again = card ? queue.indexOf(index) < pos : false;
 
   function grade(known: boolean) {
     stop();
-    const sid = sentenceId(question.id, index);
+    const { sid } = items[index];
     // 다시 나온 카드는 연습일 뿐, 복습 날짜는 첫 결과로 정한다
     if (!again) {
       gradeSpoken(sid, known);
       markSentencesSeen([sid]);
+      onStep?.(index + 1);
       if (!known) { setQueue([...queue, index]); setRetry([...retry, index]); }
     }
-    if (pos + 1 >= queue.length + (!again && !known ? 1 : 0)) markQuestionSeen(PART, question.id);
+    if (pos + 1 >= queue.length + (!again && !known ? 1 : 0)) onDone();
     setPos(pos + 1);
     setOpen(false);
     setHint(0);
@@ -78,7 +114,7 @@ function SpeakView({ question, title, back, next }: ViewProps) {
   }
 
   function restart() {
-    setQueue(question.answer.map((_, i) => i));
+    setQueue(items.map((_, i) => i));
     setPos(0);
     setRetry([]);
   }
@@ -91,11 +127,11 @@ function SpeakView({ question, title, back, next }: ViewProps) {
         {card ? (
           <Prompt key={`${index}-${pos}`} card={card} open={open} hint={hint} onHint={() => setHint(hint + 1)} />
         ) : (
-          <Finished question={question} retry={retry} onRestart={restart} />
+          <Finished items={items} retry={retry} onRestart={restart} shadow={shadow} compare={compare} />
         )}
       </main>
       <div className="dock">
-        {!card ? (next ? <Link className="btn block" to={next.to} replace>{next.label}</Link> : <Link className="btn block" to="/study/talk" replace>단원 목록으로</Link>)
+        {!card ? <Link className="btn block" to={next.to} replace>{next.label}</Link>
           : open ? (
             <>
               <div className="btn-row">
@@ -174,19 +210,27 @@ function Prompt({ card, open, hint, onHint }: { card: SentenceCard; open: boolea
   );
 }
 
-function Finished({ question, retry, onRestart }: { question: Question; retry: number[]; onRestart: () => void }) {
+function Finished({ items, retry, onRestart, shadow, compare }: {
+  items: SentenceRef[]; retry: number[]; onRestart: () => void; shadow?: string; compare?: boolean;
+}) {
   const nav = useNavigate();
+  const { firstTry } = getState();
+  const stuck = items.map((_, i) => i).filter((i) => firstTry[items[i].sid] === false);
+  const fixed = stuck.filter((i) => !retry.includes(i));
   return (
     <section className="card fade-in">
       <h2 className="h-section">끝까지 말했어요</h2>
       <p className="sub" style={{ margin: '6px 0 0' }}>
         {retry.length ? `막힌 문장 ${retry.length}개는 내일 복습에 나와요.` : '오늘 말한 문장은 내일부터 복습에 나와요.'}
       </p>
+      {compare && stuck.length > 0 && (
+        <p style={{ margin: '12px 0 0', fontWeight: 650 }}>처음에 막혔던 {stuck.length}문장 중 {fixed.length}문장을 오늘은 말했어요.</p>
+      )}
       {retry.length > 0 && (
-        <div className="also">{retry.map((i) => <p key={i}>{question.answer[i].en}</p>)}</div>
+        <div className="also">{retry.map((i) => <p key={i}>{items[i].card.en}</p>)}</div>
       )}
       <div className="btn-row" style={{ marginTop: 16 }}>
-        <button className="btn secondary" onClick={() => nav(`/shadow?part=${PART}&q=${question.id}`)}><Mic size={20} {...ICON} />따라 말하기</button>
+        {shadow && <button className="btn secondary" onClick={() => nav(shadow)}><Mic size={20} {...ICON} />따라 말하기</button>}
         <button className="btn secondary" onClick={onRestart}>처음부터 다시</button>
       </div>
     </section>
@@ -195,7 +239,7 @@ function Finished({ question, retry, onRestart }: { question: Question; retry: n
 
 /* ---------- 확인 문제 ---------- */
 
-function QuizView({ question, title, back, next }: ViewProps) {
+function QuizView({ question, title, back, next, onDone }: ViewProps & { question: Question }) {
   const quiz = question.quiz!;
   const card = question.answer[0];
   const [pick, setPick] = useState<number | null>(null);
@@ -206,8 +250,8 @@ function QuizView({ question, title, back, next }: ViewProps) {
   function choose(i: number) {
     if (done) return;
     setPick(i);
-    markQuestionSeen(PART, question.id);
-    markSentencesSeen([sentenceId(question.id, 0)]);
+    markSentencesSeen([`${question.id}#0`]);
+    onDone();
   }
 
   return (
@@ -253,8 +297,7 @@ function QuizView({ question, title, back, next }: ViewProps) {
       </main>
       {done && (
         <div className="dock">
-          {next ? <Link className="btn block" to={next.to} replace><span className="ellipsis">{next.label}</span></Link>
-            : <Link className="btn block" to="/study/talk" replace>단원 목록으로</Link>}
+          <Link className="btn block" to={next.to} replace>{next.label}</Link>
         </div>
       )}
     </>

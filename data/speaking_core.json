@@ -5192,6 +5192,6020 @@
         "good": "I have a friend who lives here.",
         "trap": "who 가 이미 '그 사람'이라서 he 를 또 쓰지 않아요."
       }
+    },
+    {
+      "id": "t13",
+      "name": "식당과 카페에서",
+      "category": "일상 상황",
+      "desc": "with, without 으로 원하는 대로 주문해요",
+      "questions": [
+        {
+          "id": "t13-s",
+          "type": "떠올려 말하기",
+          "q": "식당과 카페에서",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "Can we see the menu, please?",
+              "ko": "메뉴 좀 볼 수 있을까요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "see",
+                  "V"
+                ],
+                [
+                  "the menu,",
+                  "O"
+                ],
+                [
+                  "please?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "저희가",
+                "보다",
+                "메뉴를",
+                "부탁해요"
+              ],
+              "s": "자리에 앉았어요",
+              "a": [
+                "Could we get a menu, please?"
+              ]
+            },
+            {
+              "en": "We need a few more minutes.",
+              "ko": "조금 더 보고 주문할게요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "need",
+                  "V"
+                ],
+                [
+                  "a few more minutes.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저희는",
+                "필요해요",
+                "몇 분 더"
+              ],
+              "s": "아직 메뉴를 못 골랐어요",
+              "a": [
+                "Could we have a few more minutes?"
+              ],
+              "n": "그대로 옮기면 '몇 분 더 필요해요'예요. 주문을 받으러 왔을 때 이렇게 말해요."
+            },
+            {
+              "en": "Can I get this without onions?",
+              "ko": "이거 양파 빼고 주시겠어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "this",
+                  "O"
+                ],
+                [
+                  "without onions?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "제가",
+                "받다",
+                "이것을",
+                "양파 없이"
+              ],
+              "s": "못 먹는 재료가 있어요",
+              "a": [
+                "Can I get this with no onions?"
+              ]
+            },
+            {
+              "en": "Is this very spicy?",
+              "ko": "이거 많이 매워요?",
+              "c": [
+                [
+                  "Is",
+                  "V"
+                ],
+                [
+                  "this",
+                  "S"
+                ],
+                [
+                  "very spicy?",
+                  "C"
+                ]
+              ],
+              "g": [
+                "상태인가요",
+                "이것이",
+                "아주 매운"
+              ],
+              "s": "메뉴 사진을 보며 물어요",
+              "a": [
+                "How spicy is this?"
+              ]
+            },
+            {
+              "en": "Could I have rice instead?",
+              "ko": "대신 밥으로 주실 수 있을까요?",
+              "c": [
+                [
+                  "Could",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "rice",
+                  "O"
+                ],
+                [
+                  "instead?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "제가",
+                "받다",
+                "밥을",
+                "대신"
+              ],
+              "s": "빵이 나온다고 해서 바꾸고 싶어요",
+              "a": [
+                "Can I get rice instead?"
+              ]
+            },
+            {
+              "en": "Can we get some more water?",
+              "ko": "물 좀 더 주시겠어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "some more water?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "저희가",
+                "받다",
+                "물을 좀 더"
+              ],
+              "s": "물이 떨어졌어요",
+              "a": [
+                "Could we have some more water, please?"
+              ]
+            },
+            {
+              "en": "Can you wrap this up for me?",
+              "ko": "남은 것 좀 싸 주시겠어요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "wrap",
+                  "V"
+                ],
+                [
+                  "this up",
+                  "O"
+                ],
+                [
+                  "for me?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "당신이",
+                "싸다",
+                "이것을",
+                "저를 위해"
+              ],
+              "s": "음식이 많이 남았어요",
+              "a": [
+                "Can I get a box for this?"
+              ]
+            },
+            {
+              "en": "Can we pay separately?",
+              "ko": "따로 계산해도 되나요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "pay",
+                  "V"
+                ],
+                [
+                  "separately?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까요",
+                "저희가",
+                "내다",
+                "따로따로"
+              ],
+              "s": "친구와 나눠 내고 싶어요",
+              "a": [
+                "Can we split the bill?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t13-d",
+          "type": "대화",
+          "q": "식당에서 주문해요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "I'll have the chicken salad without cheese.",
+              "ko": "치킨 샐러드 주세요, 치즈는 빼고요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'ll have",
+                  "V"
+                ],
+                [
+                  "the chicken salad",
+                  "O"
+                ],
+                [
+                  "without cheese.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "먹을게요",
+                "치킨 샐러드를",
+                "치즈 없이"
+              ],
+              "p": "Hi, are you ready to order?",
+              "pk": "안녕하세요, 주문하시겠어요?",
+              "a": [
+                "Can I get the chicken salad without cheese?"
+              ]
+            },
+            {
+              "en": "Just water for now, please.",
+              "ko": "일단 물만 주세요.",
+              "c": [
+                [
+                  "Just water",
+                  "M"
+                ],
+                [
+                  "for now,",
+                  "L"
+                ],
+                [
+                  "please.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그냥 물",
+                "지금은",
+                "부탁해요"
+              ],
+              "p": "Sure. Anything to drink?",
+              "pk": "네. 마실 것은요?",
+              "a": [
+                "Just water, please."
+              ]
+            },
+            {
+              "en": "It's delicious. Can we get the bill?",
+              "ko": "맛있어요. 계산서 좀 주시겠어요?",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "delicious.",
+                  "C"
+                ],
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "the bill?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "상태예요",
+                "맛있는",
+                "할 수 있을까요",
+                "저희가",
+                "받다",
+                "계산서를"
+              ],
+              "p": "How is everything?",
+              "pk": "음식은 어떠세요?",
+              "a": [
+                "Everything's great. Could we get the check?"
+              ],
+              "n": "계산서는 미국에서 check, 영국에서 bill 이라고 많이 해요."
+            }
+          ]
+        },
+        {
+          "id": "t13-q",
+          "type": "확인 문제",
+          "q": "Can I get a burger ___ pickles? I don't like them.",
+          "qKo": "피클 빼고 버거 하나 주시겠어요? 피클을 안 좋아해요.",
+          "answer": [
+            {
+              "en": "Can I get a burger without pickles? I don't like them.",
+              "ko": "피클 빼고 버거 하나 주시겠어요? 피클을 안 좋아해요.",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "a burger",
+                  "O"
+                ],
+                [
+                  "without pickles?",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "don't like",
+                  "V"
+                ],
+                [
+                  "them.",
+                  "O"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "with",
+              "without",
+              "not",
+              "no"
+            ],
+            "a": 1,
+            "why": [
+              "'피클 없이'니까 without 이에요. with 는 반대로 넣어 달라는 말이에요.",
+              "no 를 쓰려면 with no pickles 처럼 앞에 with 가 있어야 해요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "주문은 이미 배운 Can I get ~ 으로 시작하고, 원하는 점을 뒤에 붙이면 돼요.",
+          "넣어 달라고 할 때는 with, 빼 달라고 할 때는 without 을 써요. 뒤에는 재료 이름만 말하면 돼요.",
+          "바꿔 달라고 할 때는 맨 뒤에 instead(대신)를 붙여요."
+        ],
+        "bad": "Can I get this no onions?",
+        "good": "Can I get this without onions?",
+        "trap": "'A 없이'는 without 뒤에 A를 놓아요."
+      }
+    },
+    {
+      "id": "t14",
+      "name": "장보기와 환불",
+      "category": "일상 상황",
+      "desc": "one 으로 같은 물건을 다시 가리켜요",
+      "questions": [
+        {
+          "id": "t14-s",
+          "type": "떠올려 말하기",
+          "q": "장보기와 환불",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "I'm just looking around.",
+              "ko": "그냥 둘러보고 있어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m just looking",
+                  "V"
+                ],
+                [
+                  "around.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "그냥 보고 있어요",
+                "둘러"
+              ],
+              "s": "직원이 도와줄지 물어요",
+              "a": [
+                "I'm just browsing, thanks."
+              ]
+            },
+            {
+              "en": "Where can I find the eggs?",
+              "ko": "달걀은 어디 있어요?",
+              "c": [
+                [
+                  "Where",
+                  "M"
+                ],
+                [
+                  "can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "find",
+                  "V"
+                ],
+                [
+                  "the eggs?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "어디서",
+                "할 수 있나요",
+                "제가",
+                "찾다",
+                "달걀을"
+              ],
+              "s": "마트에서 직원에게 물어요",
+              "a": [
+                "Where are the eggs?"
+              ]
+            },
+            {
+              "en": "Can I try this on?",
+              "ko": "이거 입어 봐도 돼요?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "try",
+                  "V"
+                ],
+                [
+                  "this",
+                  "O"
+                ],
+                [
+                  "on?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "해도 될까요",
+                "제가",
+                "입어 보다",
+                "이것을",
+                "몸에"
+              ],
+              "s": "마음에 드는 옷을 찾았어요",
+              "a": [
+                "Could I try this on?"
+              ],
+              "n": "옷, 신발, 모자처럼 몸에 걸치는 것은 모두 try on 이에요."
+            },
+            {
+              "en": "Do you have a bigger one?",
+              "ko": "더 큰 거 있어요?",
+              "c": [
+                [
+                  "Do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a bigger one?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "물어보는 말",
+                "당신들은",
+                "가지고 있다",
+                "더 큰 것을"
+              ],
+              "s": "입어 보니 작아요",
+              "a": [
+                "Do you have this in a bigger size?"
+              ]
+            },
+            {
+              "en": "It doesn't fit me.",
+              "ko": "저한테 안 맞아요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "doesn't fit",
+                  "V"
+                ],
+                [
+                  "me.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "안 맞아요",
+                "저에게"
+              ],
+              "s": "입어 본 옷이 어땠는지 말해요",
+              "a": [
+                "It's not my size."
+              ]
+            },
+            {
+              "en": "I'll take the blue one.",
+              "ko": "파란 걸로 살게요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'ll take",
+                  "V"
+                ],
+                [
+                  "the blue one.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저는",
+                "살게요",
+                "파란 것을"
+              ],
+              "s": "두 가지 색 중에 골랐어요",
+              "a": [
+                "I'll go with the blue one."
+              ]
+            },
+            {
+              "en": "I'd like to return this.",
+              "ko": "이거 환불하고 싶어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'d like",
+                  "V"
+                ],
+                [
+                  "to return this.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저는",
+                "원해요",
+                "이것을 환불하기를"
+              ],
+              "s": "산 물건을 다시 가져왔어요",
+              "a": [
+                "Can I return this?"
+              ]
+            },
+            {
+              "en": "I already have a bag, thanks.",
+              "ko": "괜찮아요, 봉투 있어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "already have",
+                  "V"
+                ],
+                [
+                  "a bag,",
+                  "O"
+                ],
+                [
+                  "thanks.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "이미 있어요",
+                "봉투가",
+                "고마워요"
+              ],
+              "s": "계산대에서 봉투가 필요한지 물어요"
+            }
+          ]
+        },
+        {
+          "id": "t14-d",
+          "type": "대화",
+          "q": "산 옷을 바꾸러 왔어요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "I bought this yesterday, but it's too small.",
+              "ko": "어제 샀는데 너무 작아요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "bought",
+                  "V"
+                ],
+                [
+                  "this",
+                  "O"
+                ],
+                [
+                  "yesterday,",
+                  "M"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "too small.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "저는",
+                "샀어요",
+                "이것을",
+                "어제",
+                "그런데",
+                "그것이",
+                "상태예요",
+                "너무 작은"
+              ],
+              "p": "Hi, how can I help you?",
+              "pk": "안녕하세요, 무엇을 도와드릴까요?",
+              "a": [
+                "I got this yesterday, but it's too small."
+              ]
+            },
+            {
+              "en": "Yes, here it is.",
+              "ko": "네, 여기 있어요.",
+              "c": [
+                [
+                  "Yes,",
+                  "M"
+                ],
+                [
+                  "here",
+                  "M"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "is.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "네",
+                "여기",
+                "그것이",
+                "있어요"
+              ],
+              "p": "Do you have the receipt?",
+              "pk": "영수증 있으세요?"
+            },
+            {
+              "en": "I'd like a bigger one, please.",
+              "ko": "더 큰 걸로 주세요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'d like",
+                  "V"
+                ],
+                [
+                  "a bigger one,",
+                  "O"
+                ],
+                [
+                  "please.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "원해요",
+                "더 큰 것을",
+                "부탁해요"
+              ],
+              "p": "Would you like a refund or a different size?",
+              "pk": "환불해 드릴까요, 다른 사이즈로 드릴까요?",
+              "a": [
+                "Can I get a bigger one?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t14-q",
+          "type": "확인 문제",
+          "q": "I like this shirt, but do you have a black ___?",
+          "qKo": "이 셔츠 마음에 드는데, 검은색 있어요?",
+          "answer": [
+            {
+              "en": "I like this shirt, but do you have a black one?",
+              "ko": "이 셔츠 마음에 드는데, 검은색 있어요?",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "like",
+                  "V"
+                ],
+                [
+                  "this shirt,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a black one?",
+                  "O"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "it",
+              "one",
+              "ones",
+              "them"
+            ],
+            "a": 1,
+            "why": [
+              "정해지지 않은 셔츠 하나를 다시 가리키니까 one 이에요. 앞의 a 를 보고도 하나라는 걸 알 수 있어요.",
+              "it 앞에는 a black 같은 말을 붙일 수 없어요. ones 와 them 은 여러 개일 때 써요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "가게에서는 같은 물건 이름을 자꾸 말하지 않아요. 한 번 나온 물건은 하나면 one, 여러 개면 ones 로 받아요.",
+          "a black one(검은 것), a bigger one(더 큰 것)처럼 앞에 꾸미는 말을 붙이면 돼요.",
+          "환불은 return(물건을 돌려주다), 교환은 exchange 예요. I'd like to 뒤에 붙이면 공손한 말이 돼요."
+        ],
+        "bad": "Do you have a black?",
+        "good": "Do you have a black one?",
+        "trap": "black 은 꾸미는 말이라 뒤에 받아 줄 one 이 필요해요."
+      }
+    },
+    {
+      "id": "t15",
+      "name": "길과 교통",
+      "category": "일상 상황",
+      "desc": "take, get on, get off 로 이동을 말해요",
+      "questions": [
+        {
+          "id": "t15-s",
+          "type": "떠올려 말하기",
+          "q": "길과 교통",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "Which bus should I take?",
+              "ko": "어느 버스를 타야 해요?",
+              "c": [
+                [
+                  "Which bus",
+                  "M"
+                ],
+                [
+                  "should",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take?",
+                  "V"
+                ]
+              ],
+              "g": [
+                "어느 버스를",
+                "해야 하나요",
+                "제가",
+                "타다"
+              ],
+              "s": "정류장에서 옆 사람에게 물어요",
+              "a": [
+                "Which bus do I need to take?"
+              ]
+            },
+            {
+              "en": "Where do I get off?",
+              "ko": "어디서 내려야 해요?",
+              "c": [
+                [
+                  "Where",
+                  "M"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get off?",
+                  "V"
+                ]
+              ],
+              "g": [
+                "어디서",
+                "물어보는 말",
+                "제가",
+                "내리다"
+              ],
+              "s": "버스에 타면서 기사님에게 물어요",
+              "a": [
+                "Where should I get off?"
+              ]
+            },
+            {
+              "en": "Get off at the next stop.",
+              "ko": "다음 정류장에서 내리세요.",
+              "c": [
+                [
+                  "Get off",
+                  "V"
+                ],
+                [
+                  "at the next stop.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "내리세요",
+                "다음 정류장에서"
+              ],
+              "s": "길을 묻는 사람에게 알려 줘요",
+              "a": [
+                "You should get off at the next stop."
+              ]
+            },
+            {
+              "en": "Is it far from here?",
+              "ko": "여기서 멀어요?",
+              "c": [
+                [
+                  "Is",
+                  "V"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "far",
+                  "C"
+                ],
+                [
+                  "from here?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "상태인가요",
+                "거기가",
+                "먼",
+                "여기서"
+              ],
+              "s": "가려는 곳까지 걸어갈지 고민돼요",
+              "a": [
+                "How far is it from here?"
+              ]
+            },
+            {
+              "en": "You can walk there in five minutes.",
+              "ko": "걸어서 5분이면 가요.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "can walk",
+                  "V"
+                ],
+                [
+                  "there",
+                  "M"
+                ],
+                [
+                  "in five minutes.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "당신은",
+                "걸어갈 수 있어요",
+                "거기에",
+                "5분이면"
+              ],
+              "s": "가까운 곳을 물어보는 사람에게",
+              "a": [
+                "It's a five-minute walk."
+              ]
+            },
+            {
+              "en": "I took the wrong train.",
+              "ko": "나 열차를 잘못 탔어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "took",
+                  "V"
+                ],
+                [
+                  "the wrong train.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "탔어",
+                "잘못된 열차를"
+              ],
+              "s": "친구에게 늦는다고 전화해요",
+              "a": [
+                "I got on the wrong train."
+              ]
+            },
+            {
+              "en": "Turn right at the corner.",
+              "ko": "모퉁이에서 오른쪽으로 도세요.",
+              "c": [
+                [
+                  "Turn",
+                  "V"
+                ],
+                [
+                  "right",
+                  "M"
+                ],
+                [
+                  "at the corner.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "도세요",
+                "오른쪽으로",
+                "모퉁이에서"
+              ],
+              "s": "택시 기사님에게 길을 알려 줘요",
+              "a": [
+                "Take a right at the corner."
+              ]
+            },
+            {
+              "en": "Please drop me off here.",
+              "ko": "여기서 내려 주세요.",
+              "c": [
+                [
+                  "Please",
+                  "M"
+                ],
+                [
+                  "drop",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "off",
+                  "M"
+                ],
+                [
+                  "here.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "부탁해요",
+                "내려 주다",
+                "저를",
+                "내리게",
+                "여기서"
+              ],
+              "s": "택시가 목적지에 다 왔어요",
+              "a": [
+                "You can let me out here."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t15-d",
+          "type": "대화",
+          "q": "길을 알려 줘요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "It's next to the bank over there.",
+              "ko": "저기 은행 옆에 있어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "next to the bank",
+                  "C"
+                ],
+                [
+                  "over there.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그건",
+                "있어요",
+                "은행 옆에",
+                "저기"
+              ],
+              "p": "Excuse me, where is the post office?",
+              "pk": "실례합니다, 우체국이 어디예요?",
+              "a": [
+                "It's over there, next to the bank."
+              ]
+            },
+            {
+              "en": "No, it's just five minutes on foot.",
+              "ko": "아니요, 걸어서 5분이에요.",
+              "c": [
+                [
+                  "No,",
+                  "M"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "just",
+                  "M"
+                ],
+                [
+                  "five minutes on foot.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "아니요",
+                "거기는",
+                "이에요",
+                "겨우",
+                "걸어서 5분"
+              ],
+              "p": "Is it far from here?",
+              "pk": "여기서 멀어요?",
+              "a": [
+                "No, it's only a five-minute walk."
+              ]
+            },
+            {
+              "en": "I'm going that way, too.",
+              "ko": "저도 그쪽으로 가요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m going",
+                  "V"
+                ],
+                [
+                  "that way,",
+                  "M"
+                ],
+                [
+                  "too.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저도",
+                "가고 있어요",
+                "그쪽으로",
+                "또한"
+              ],
+              "p": "Thank you so much. You're very kind.",
+              "pk": "정말 감사합니다. 친절하시네요.",
+              "a": [
+                "I'm heading that way, too."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t15-q",
+          "type": "확인 문제",
+          "q": "We need to get off ___ the next stop.",
+          "qKo": "우리는 다음 정류장에서 내려야 해요.",
+          "answer": [
+            {
+              "en": "We need to get off at the next stop.",
+              "ko": "우리는 다음 정류장에서 내려야 해요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "need",
+                  "V"
+                ],
+                [
+                  "to get off",
+                  "O"
+                ],
+                [
+                  "at the next stop.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "at",
+              "in",
+              "for",
+              "of"
+            ],
+            "a": 0,
+            "why": [
+              "정류장처럼 지도 위의 한 지점을 콕 집을 때는 at 을 써요.",
+              "in 은 in Seoul 처럼 넓은 곳의 '안'을 말할 때 써요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "버스나 지하철을 '이용한다'는 take 하나로 말해요. take the bus, take Line 2 처럼요.",
+          "올라타는 순간은 get on, 내리는 순간은 get off 예요. 택시나 승용차는 get in, get out of 를 써요.",
+          "내리는 곳처럼 한 지점을 콕 집을 때는 at 을 써요. at the next stop(다음 정류장에서)처럼요."
+        ],
+        "bad": "I ride to the bus every day.",
+        "good": "I take the bus every day.",
+        "trap": "버스를 이용한다고 할 때는 take the bus 가 자연스러워요."
+      }
+    },
+    {
+      "id": "t16",
+      "name": "몸이 아플 때",
+      "category": "일상 상황",
+      "desc": "I have ~, My ~ hurts 로 아픈 곳을 말해요",
+      "questions": [
+        {
+          "id": "t16-s",
+          "type": "떠올려 말하기",
+          "q": "몸이 아플 때",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "I have a headache.",
+              "ko": "나 머리가 아파.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a headache.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "가지고 있어",
+                "두통을"
+              ],
+              "s": "친구가 표정이 안 좋다고 해요",
+              "a": [
+                "My head hurts."
+              ]
+            },
+            {
+              "en": "My back hurts a lot.",
+              "ko": "허리가 많이 아파요.",
+              "c": [
+                [
+                  "My back",
+                  "S"
+                ],
+                [
+                  "hurts",
+                  "V"
+                ],
+                [
+                  "a lot.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "제 허리가",
+                "아파요",
+                "많이"
+              ],
+              "s": "병원에서 증상을 말해요",
+              "a": [
+                "I have really bad back pain."
+              ]
+            },
+            {
+              "en": "I've had a fever since yesterday.",
+              "ko": "어제부터 열이 나요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'ve had",
+                  "V"
+                ],
+                [
+                  "a fever",
+                  "O"
+                ],
+                [
+                  "since yesterday.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "계속 있었어요",
+                "열이",
+                "어제부터"
+              ],
+              "s": "의사가 언제부터 아팠는지 물어요"
+            },
+            {
+              "en": "I think I'm getting a cold.",
+              "ko": "감기 기운이 있는 것 같아.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "I'm getting a cold.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "생각해",
+                "감기에 걸리고 있다고"
+              ],
+              "s": "목이 따갑고 몸이 으슬으슬해요",
+              "a": [
+                "I think I'm coming down with a cold."
+              ]
+            },
+            {
+              "en": "I feel much better today.",
+              "ko": "오늘은 훨씬 나아졌어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "feel",
+                  "V"
+                ],
+                [
+                  "much",
+                  "M"
+                ],
+                [
+                  "better",
+                  "C"
+                ],
+                [
+                  "today.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "느껴",
+                "훨씬",
+                "더 나은",
+                "오늘"
+              ],
+              "s": "동료가 몸은 어떠냐고 물어요",
+              "a": [
+                "I'm feeling a lot better today."
+              ]
+            },
+            {
+              "en": "Do you have anything for a sore throat?",
+              "ko": "목 아픈 데 먹는 약 있어요?",
+              "c": [
+                [
+                  "Do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "anything for a sore throat?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "물어보는 말",
+                "당신들은",
+                "가지고 있다",
+                "목 아픈 데 듣는 것을"
+              ],
+              "s": "약국에 들어갔어요"
+            },
+            {
+              "en": "How often should I take this?",
+              "ko": "이거 하루에 몇 번 먹어요?",
+              "c": [
+                [
+                  "How often",
+                  "M"
+                ],
+                [
+                  "should",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "this?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "얼마나 자주",
+                "해야 하나요",
+                "제가",
+                "먹다",
+                "이것을"
+              ],
+              "s": "약을 받으며 물어요",
+              "a": [
+                "How many times a day should I take this?"
+              ],
+              "n": "약을 먹는다고 할 때는 eat 이 아니라 take 를 써요."
+            },
+            {
+              "en": "You should get some rest.",
+              "ko": "너 좀 쉬어야겠다.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "should get",
+                  "V"
+                ],
+                [
+                  "some rest.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "너는",
+                "취해야 해",
+                "휴식을 좀"
+              ],
+              "s": "아픈 친구가 걱정돼요",
+              "a": [
+                "You should rest."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t16-d",
+          "type": "대화",
+          "q": "병원에서 의사와 이야기해요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "I have a bad cough and a fever.",
+              "ko": "기침이 심하고 열이 나요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "a bad cough",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "a fever.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저는",
+                "있어요",
+                "심한 기침이",
+                "그리고",
+                "열이"
+              ],
+              "p": "What brings you in today?",
+              "pk": "오늘 어떻게 오셨어요?",
+              "a": [
+                "I've got a bad cough and a fever."
+              ]
+            },
+            {
+              "en": "It started two days ago.",
+              "ko": "이틀 전에 시작됐어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "started",
+                  "V"
+                ],
+                [
+                  "two days ago.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그건",
+                "시작됐어요",
+                "이틀 전에"
+              ],
+              "p": "When did it start?",
+              "pk": "언제 시작됐어요?",
+              "a": [
+                "About two days ago."
+              ]
+            },
+            {
+              "en": "No, I'm not taking anything.",
+              "ko": "아니요, 먹는 약은 없어요.",
+              "c": [
+                [
+                  "No,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m not taking",
+                  "V"
+                ],
+                [
+                  "anything.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "아니요",
+                "저는",
+                "안 먹고 있어요",
+                "아무것도"
+              ],
+              "p": "Are you taking any medicine?",
+              "pk": "드시는 약 있으세요?",
+              "a": [
+                "No, I'm not."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t16-q",
+          "type": "확인 문제",
+          "q": "My knees ___ when I go up the stairs.",
+          "qKo": "계단을 오를 때 무릎이 아파요.",
+          "answer": [
+            {
+              "en": "My knees hurt when I go up the stairs.",
+              "ko": "계단을 오를 때 무릎이 아파요.",
+              "c": [
+                [
+                  "My knees",
+                  "S"
+                ],
+                [
+                  "hurt",
+                  "V"
+                ],
+                [
+                  "when I go up the stairs.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "hurts",
+              "hurt",
+              "hurting",
+              "are hurts"
+            ],
+            "a": 1,
+            "why": [
+              "My knees 는 양쪽 무릎, 즉 둘이니까 -s 를 붙이지 않은 hurt 예요.",
+              "한쪽만 아프면 My knee hurts 라고 해요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "증상은 I have 로 말해요. I have a headache(두통), I have a cold(감기), I have a fever(열)처럼요.",
+          "아픈 곳을 콕 집을 때는 My back hurts 처럼 아픈 부위를 주어로 세워요. 하나면 hurts, 둘 이상이면 hurt 예요.",
+          "얼마나 됐는지는 for two days(이틀 동안)나 since yesterday(어제부터)를 뒤에 붙여요."
+        ],
+        "bad": "I'm headache.",
+        "good": "I have a headache.",
+        "trap": "두통은 내가 '가지고 있는' 것으로 말해요."
+      }
+    },
+    {
+      "id": "t17",
+      "name": "전화와 약속",
+      "category": "일상 상황",
+      "desc": "How about ~? 으로 제안하고 시간을 바꿔요",
+      "questions": [
+        {
+          "id": "t17-s",
+          "type": "떠올려 말하기",
+          "q": "전화와 약속",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "Are you free on Friday night?",
+              "ko": "금요일 저녁에 시간 있어?",
+              "c": [
+                [
+                  "Are",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "free",
+                  "C"
+                ],
+                [
+                  "on Friday night?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "상태야?",
+                "너는",
+                "시간이 있는",
+                "금요일 저녁에"
+              ],
+              "s": "친구를 만나고 싶어요",
+              "a": [
+                "Are you doing anything on Friday night?"
+              ]
+            },
+            {
+              "en": "Does seven work for you?",
+              "ko": "일곱 시 괜찮아?",
+              "c": [
+                [
+                  "Does",
+                  "V"
+                ],
+                [
+                  "seven",
+                  "S"
+                ],
+                [
+                  "work",
+                  "V"
+                ],
+                [
+                  "for you?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "물어보는 말",
+                "일곱 시가",
+                "괜찮다",
+                "너에게"
+              ],
+              "s": "만날 시간을 정해요",
+              "a": [
+                "Is seven okay for you?"
+              ]
+            },
+            {
+              "en": "How about meeting at the station?",
+              "ko": "역에서 만나는 게 어때?",
+              "c": [
+                [
+                  "How about",
+                  "L"
+                ],
+                [
+                  "meeting at the station?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "어때",
+                "역에서 만나는 것이"
+              ],
+              "s": "만날 곳을 제안해요",
+              "a": [
+                "Let's meet at the station."
+              ]
+            },
+            {
+              "en": "Sorry, I can't make it tonight.",
+              "ko": "미안해, 오늘 저녁에 못 가.",
+              "c": [
+                [
+                  "Sorry,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can't make",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "tonight.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "미안해",
+                "나는",
+                "맞춰 갈 수 없어",
+                "그것에",
+                "오늘 저녁에"
+              ],
+              "s": "갑자기 일이 생겼어요",
+              "a": [
+                "I'm sorry, but I can't come tonight."
+              ]
+            },
+            {
+              "en": "Can we move it to Sunday?",
+              "ko": "일요일로 옮길 수 있을까?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "we",
+                  "S"
+                ],
+                [
+                  "move",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "to Sunday?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까",
+                "우리가",
+                "옮기다",
+                "그것을",
+                "일요일로"
+              ],
+              "s": "약속 날짜를 바꾸고 싶어요",
+              "a": [
+                "Can we do Sunday instead?"
+              ]
+            },
+            {
+              "en": "I'd like to make a reservation for two.",
+              "ko": "두 명 예약하고 싶어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'d like",
+                  "V"
+                ],
+                [
+                  "to make a reservation",
+                  "O"
+                ],
+                [
+                  "for two.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "원해요",
+                "예약하기를",
+                "두 명으로"
+              ],
+              "s": "식당에 전화했어요",
+              "a": [
+                "Can I book a table for two?"
+              ]
+            },
+            {
+              "en": "Can I call you back in ten minutes?",
+              "ko": "10분 뒤에 다시 전화해도 돼?",
+              "c": [
+                [
+                  "Can",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "call",
+                  "V"
+                ],
+                [
+                  "you",
+                  "O"
+                ],
+                [
+                  "back",
+                  "M"
+                ],
+                [
+                  "in ten minutes?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "할 수 있을까",
+                "내가",
+                "전화하다",
+                "너에게",
+                "다시",
+                "10분 뒤에"
+              ],
+              "s": "통화하기 어려울 때 전화가 왔어요",
+              "a": [
+                "I'll call you back in ten minutes."
+              ]
+            },
+            {
+              "en": "I'm almost there.",
+              "ko": "나 거의 다 왔어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m",
+                  "V"
+                ],
+                [
+                  "almost there.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "나는",
+                "있어",
+                "거의 거기에"
+              ],
+              "s": "기다리는 친구가 어디냐고 물어요",
+              "a": [
+                "I'll be there soon."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t17-d",
+          "type": "대화",
+          "q": "전화로 식당을 예약해요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "Hi, I'd like to book a table for Saturday.",
+              "ko": "안녕하세요, 토요일에 자리 예약하고 싶어요.",
+              "c": [
+                [
+                  "Hi,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'d like",
+                  "V"
+                ],
+                [
+                  "to book a table",
+                  "O"
+                ],
+                [
+                  "for Saturday.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "안녕하세요",
+                "저는",
+                "원해요",
+                "자리를 예약하기를",
+                "토요일로"
+              ],
+              "p": "Hello, Green Kitchen. How can I help you?",
+              "pk": "안녕하세요, 그린 키친입니다. 무엇을 도와드릴까요?",
+              "a": [
+                "Hi, can I make a reservation for Saturday?"
+              ]
+            },
+            {
+              "en": "Four people, at six thirty.",
+              "ko": "네 명이고, 여섯 시 반이요.",
+              "c": [
+                [
+                  "Four people,",
+                  "M"
+                ],
+                [
+                  "at six thirty.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "네 명",
+                "여섯 시 반에"
+              ],
+              "p": "Sure. For how many, and what time?",
+              "pk": "네. 몇 분이고, 몇 시인가요?",
+              "a": [
+                "For four, at six thirty."
+              ]
+            },
+            {
+              "en": "That's fine. We'll take seven.",
+              "ko": "괜찮아요. 일곱 시로 할게요.",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "fine.",
+                  "C"
+                ],
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "'ll take",
+                  "V"
+                ],
+                [
+                  "seven.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "그거",
+                "예요",
+                "괜찮은",
+                "저희는",
+                "할게요",
+                "일곱 시로"
+              ],
+              "p": "Sorry, six thirty is full. How about seven?",
+              "pk": "죄송해요, 여섯 시 반은 다 찼어요. 일곱 시는 어떠세요?",
+              "a": [
+                "Seven is fine."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t17-q",
+          "type": "확인 문제",
+          "q": "How about ___ a movie tonight?",
+          "qKo": "오늘 저녁에 영화 보는 거 어때?",
+          "answer": [
+            {
+              "en": "How about watching a movie tonight?",
+              "ko": "오늘 저녁에 영화 보는 거 어때?",
+              "c": [
+                [
+                  "How about",
+                  "L"
+                ],
+                [
+                  "watching a movie",
+                  "O"
+                ],
+                [
+                  "tonight?",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "watch",
+              "watching",
+              "to watch",
+              "watched"
+            ],
+            "a": 1,
+            "why": [
+              "about 은 전치사예요. 전치사 뒤에 동사를 쓰려면 -ing 모양이어야 해요.",
+              "10단원의 Thank you for inviting me 와 같은 원리예요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "가볍게 제안할 때는 How about 을 써요. 뒤에는 시간(How about seven?)이나 -ing(How about meeting at seven?)가 와요.",
+          "시간이 되는지는 Does ~ work for you? 로 물어요. work 는 여기서 '괜찮다, 맞다'라는 뜻이에요.",
+          "못 가게 됐을 때는 I can't make it 이라고 해요. make it 은 '시간에 맞춰 가다'예요."
+        ],
+        "bad": "How about meet at seven?",
+        "good": "How about meeting at seven?",
+        "trap": "about 은 전치사라서 뒤의 동사는 -ing 모양이에요."
+      }
+    },
+    {
+      "id": "t18",
+      "name": "가벼운 잡담",
+      "category": "일상 상황",
+      "desc": "You look ~, That sounds ~ 로 말을 이어요",
+      "questions": [
+        {
+          "id": "t18-s",
+          "type": "떠올려 말하기",
+          "q": "가벼운 잡담",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "It's so nice out today.",
+              "ko": "오늘 날씨 정말 좋네요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "so nice",
+                  "C"
+                ],
+                [
+                  "out",
+                  "M"
+                ],
+                [
+                  "today.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "날씨가",
+                "상태네요",
+                "아주 좋은",
+                "밖에",
+                "오늘"
+              ],
+              "s": "엘리베이터에서 이웃을 만났어요",
+              "a": [
+                "The weather is so nice today."
+              ]
+            },
+            {
+              "en": "I like your jacket.",
+              "ko": "재킷 멋지네요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "like",
+                  "V"
+                ],
+                [
+                  "your jacket.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저는",
+                "마음에 들어요",
+                "당신 재킷이"
+              ],
+              "s": "동료가 새 옷을 입고 왔어요",
+              "a": [
+                "That's a nice jacket."
+              ]
+            },
+            {
+              "en": "You look happy today.",
+              "ko": "너 오늘 기분 좋아 보인다.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "look",
+                  "V"
+                ],
+                [
+                  "happy",
+                  "C"
+                ],
+                [
+                  "today.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "너는",
+                "보여",
+                "행복한",
+                "오늘"
+              ],
+              "s": "친구가 웃으며 들어와요",
+              "a": [
+                "You seem happy today."
+              ]
+            },
+            {
+              "en": "Do you have any plans for the holidays?",
+              "ko": "연휴에 계획 있으세요?",
+              "c": [
+                [
+                  "Do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "any plans",
+                  "O"
+                ],
+                [
+                  "for the holidays?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "물어보는 말",
+                "당신은",
+                "있다",
+                "계획이",
+                "연휴에"
+              ],
+              "s": "연휴 전날 동료에게 물어요",
+              "a": [
+                "Are you doing anything for the holidays?"
+              ]
+            },
+            {
+              "en": "That sounds fun.",
+              "ko": "그거 재미있겠다.",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "sounds",
+                  "V"
+                ],
+                [
+                  "fun.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "그거",
+                "들려",
+                "재미있는"
+              ],
+              "s": "친구가 캠핑을 간다고 해요",
+              "a": [
+                "That sounds like fun."
+              ]
+            },
+            {
+              "en": "I've been really busy lately.",
+              "ko": "나 요즘 정말 바빴어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'ve been",
+                  "V"
+                ],
+                [
+                  "really busy",
+                  "C"
+                ],
+                [
+                  "lately.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "계속 그랬어",
+                "정말 바쁜",
+                "요즘"
+              ],
+              "s": "오랜만에 만난 친구가 어떻게 지냈냐고 물어요",
+              "a": [
+                "Things have been really busy lately."
+              ]
+            },
+            {
+              "en": "How long have you lived here?",
+              "ko": "여기 사신 지 얼마나 됐어요?",
+              "c": [
+                [
+                  "How long",
+                  "M"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "lived",
+                  "V"
+                ],
+                [
+                  "here?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "얼마나 오래",
+                "지금까지를 묻는 말",
+                "당신은",
+                "살아 온",
+                "여기에"
+              ],
+              "s": "이웃과 이야기를 이어 가요",
+              "a": [
+                "How long have you been living here?"
+              ]
+            },
+            {
+              "en": "It was nice talking to you.",
+              "ko": "이야기 즐거웠어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "nice",
+                  "C"
+                ],
+                [
+                  "talking to you.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "상태였어요",
+                "좋은",
+                "당신과 이야기해서"
+              ],
+              "s": "대화를 마치고 헤어져요",
+              "a": [
+                "Nice talking to you."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t18-d",
+          "type": "대화",
+          "q": "이웃과 엘리베이터에서 만났어요",
+          "qKo": "상대 말을 듣고 대답해요",
+          "answer": [
+            {
+              "en": "Yeah, it's perfect for a walk.",
+              "ko": "네, 산책하기 딱 좋아요.",
+              "c": [
+                [
+                  "Yeah,",
+                  "M"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "perfect",
+                  "C"
+                ],
+                [
+                  "for a walk.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "네",
+                "날씨가",
+                "상태예요",
+                "딱 좋은",
+                "산책하기에"
+              ],
+              "p": "Beautiful day, isn't it?",
+              "pk": "날씨 참 좋죠?",
+              "a": [
+                "Yes, it's a great day for a walk."
+              ]
+            },
+            {
+              "en": "About two years. I love this neighborhood.",
+              "ko": "2년쯤요. 이 동네가 정말 좋아요.",
+              "c": [
+                [
+                  "About two years.",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "love",
+                  "V"
+                ],
+                [
+                  "this neighborhood.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "2년쯤",
+                "저는",
+                "정말 좋아해요",
+                "이 동네를"
+              ],
+              "p": "It really is. How long have you lived here?",
+              "pk": "정말 그래요. 여기 사신 지 얼마나 됐어요?",
+              "a": [
+                "For about two years. I really like this area."
+              ]
+            },
+            {
+              "en": "You too. Have a great weekend!",
+              "ko": "저도 반가웠어요. 주말 잘 보내세요!",
+              "c": [
+                [
+                  "You too.",
+                  "M"
+                ],
+                [
+                  "Have",
+                  "V"
+                ],
+                [
+                  "a great weekend!",
+                  "O"
+                ]
+              ],
+              "g": [
+                "당신도요",
+                "보내세요",
+                "즐거운 주말을"
+              ],
+              "p": "Me too. Well, it was nice meeting you!",
+              "pk": "저도요. 그럼, 만나서 반가웠어요!",
+              "a": [
+                "Nice meeting you, too. Have a good weekend!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t18-q",
+          "type": "확인 문제",
+          "q": "This soup smells ___.",
+          "qKo": "이 수프 냄새가 좋네요.",
+          "answer": [
+            {
+              "en": "This soup smells good.",
+              "ko": "이 수프 냄새가 좋네요.",
+              "c": [
+                [
+                  "This soup",
+                  "S"
+                ],
+                [
+                  "smells",
+                  "V"
+                ],
+                [
+                  "good.",
+                  "C"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "good",
+              "goodly",
+              "to good",
+              "being good"
+            ],
+            "a": 0,
+            "why": [
+              "smell 도 look, sound 처럼 뒤에 꾸미는 말이 바로 와요.",
+              "to 나 being 은 필요 없어요. smells good, looks good, sounds good 을 한 묶음으로 익혀요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "말을 걸 때는 상대에게 보이는 것부터 말하면 쉬워요. You look(~해 보여요), I like your(~가 멋져요)로 시작해요.",
+          "look, sound, feel, taste 뒤에는 happy, good 같은 꾸미는 말이 바로 와요. happily 처럼 -ly 를 붙이지 않아요.",
+          "날씨, 주말, 음식은 누구와도 편하게 나눌 수 있는 이야깃거리예요."
+        ],
+        "bad": "You look happily.",
+        "good": "You look happy.",
+        "trap": "look 뒤에는 -ly 가 붙지 않은 모양이 와요."
+      }
+    },
+    {
+      "id": "t19",
+      "name": "하루 이야기하기",
+      "category": "길게 말하기",
+      "desc": "first, then, after that 으로 순서대로 말해요",
+      "questions": [
+        {
+          "id": "t19-s",
+          "type": "떠올려 말하기",
+          "q": "네 문장으로 하루 말하기",
+          "qKo": "네 문장을 이어서 하나의 이야기로 말해요",
+          "answer": [
+            {
+              "en": "I usually wake up around seven.",
+              "ko": "나는 보통 일곱 시쯤 일어나.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "usually wake up",
+                  "V"
+                ],
+                [
+                  "around seven.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "보통 일어나",
+                "일곱 시쯤"
+              ],
+              "s": "아침 이야기 · 첫 문장",
+              "a": [
+                "I usually get up at about seven."
+              ]
+            },
+            {
+              "en": "First, I drink a glass of water.",
+              "ko": "먼저 물을 한 잔 마셔.",
+              "c": [
+                [
+                  "First,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "drink",
+                  "V"
+                ],
+                [
+                  "a glass of water.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "먼저",
+                "나는",
+                "마셔",
+                "물 한 잔을"
+              ],
+              "s": "아침 이야기 · 둘째 문장",
+              "a": [
+                "First, I have a glass of water."
+              ]
+            },
+            {
+              "en": "Then I take a shower and get dressed.",
+              "ko": "그다음에 샤워하고 옷을 입어.",
+              "c": [
+                [
+                  "Then",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "take",
+                  "V"
+                ],
+                [
+                  "a shower",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "get dressed.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "그다음에",
+                "나는",
+                "해",
+                "샤워를",
+                "그리고",
+                "옷을 입어"
+              ],
+              "s": "아침 이야기 · 셋째 문장"
+            },
+            {
+              "en": "After that, I leave for work.",
+              "ko": "그 뒤에 출근해.",
+              "c": [
+                [
+                  "After that,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "leave",
+                  "V"
+                ],
+                [
+                  "for work.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그 뒤에",
+                "나는",
+                "나서",
+                "직장으로"
+              ],
+              "s": "아침 이야기 · 마지막 문장",
+              "a": [
+                "After that, I go to work."
+              ]
+            },
+            {
+              "en": "I get home at about seven.",
+              "ko": "집에는 일곱 시쯤 도착해.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "home",
+                  "M"
+                ],
+                [
+                  "at about seven.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "도착해",
+                "집에",
+                "일곱 시쯤"
+              ],
+              "s": "저녁 이야기 · 첫 문장",
+              "a": [
+                "I get home around seven."
+              ]
+            },
+            {
+              "en": "I have dinner and do the dishes.",
+              "ko": "저녁을 먹고 설거지를 해.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "dinner",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "the dishes.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "먹어",
+                "저녁을",
+                "그리고",
+                "해",
+                "설거지를"
+              ],
+              "s": "저녁 이야기 · 둘째 문장",
+              "a": [
+                "I eat dinner and wash the dishes."
+              ]
+            },
+            {
+              "en": "Then I relax on the sofa for a while.",
+              "ko": "그다음에 소파에서 잠시 쉬어.",
+              "c": [
+                [
+                  "Then",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "relax",
+                  "V"
+                ],
+                [
+                  "on the sofa",
+                  "M"
+                ],
+                [
+                  "for a while.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그다음에",
+                "나는",
+                "쉬어",
+                "소파에서",
+                "잠시"
+              ],
+              "s": "저녁 이야기 · 셋째 문장"
+            },
+            {
+              "en": "Before going to bed, I study English for fifteen minutes.",
+              "ko": "자기 전에 영어를 15분 공부해.",
+              "c": [
+                [
+                  "Before going to bed,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "study",
+                  "V"
+                ],
+                [
+                  "English",
+                  "O"
+                ],
+                [
+                  "for fifteen minutes.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "자기 전에",
+                "나는",
+                "공부해",
+                "영어를",
+                "15분 동안"
+              ],
+              "s": "저녁 이야기 · 마지막 문장",
+              "a": [
+                "I study English for fifteen minutes before I go to bed."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t19-d",
+          "type": "대화",
+          "q": "하루를 길게 대답해요",
+          "qKo": "두 문장 넘게 이어서 대답해요",
+          "answer": [
+            {
+              "en": "I get up early. Then I make breakfast.",
+              "ko": "나는 일찍 일어나. 그다음에 아침을 만들어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get up",
+                  "V"
+                ],
+                [
+                  "early.",
+                  "M"
+                ],
+                [
+                  "Then",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "make",
+                  "V"
+                ],
+                [
+                  "breakfast.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "일어나",
+                "일찍",
+                "그다음에",
+                "나는",
+                "만들어",
+                "아침을"
+              ],
+              "p": "What's your morning like?",
+              "pk": "너는 아침을 어떻게 보내?",
+              "a": [
+                "I wake up early, and then I make breakfast."
+              ]
+            },
+            {
+              "en": "First, I cleaned my room. After that, I met a friend.",
+              "ko": "먼저 방을 청소했어. 그 뒤에 친구를 만났어.",
+              "c": [
+                [
+                  "First,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "cleaned",
+                  "V"
+                ],
+                [
+                  "my room.",
+                  "O"
+                ],
+                [
+                  "After that,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "met",
+                  "V"
+                ],
+                [
+                  "a friend.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "먼저",
+                "나는",
+                "청소했어",
+                "내 방을",
+                "그 뒤에",
+                "나는",
+                "만났어",
+                "친구를"
+              ],
+              "p": "That's nice. What did you do yesterday?",
+              "pk": "좋네. 어제는 뭐 했어?"
+            },
+            {
+              "en": "We had lunch and talked for hours. It was fun.",
+              "ko": "점심을 먹고 몇 시간 동안 이야기했어. 재미있었어.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "had",
+                  "V"
+                ],
+                [
+                  "lunch",
+                  "O"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "talked",
+                  "V"
+                ],
+                [
+                  "for hours.",
+                  "M"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "fun.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "우리는",
+                "먹었어",
+                "점심을",
+                "그리고",
+                "이야기했어",
+                "몇 시간 동안",
+                "그것은",
+                "상태였어",
+                "재미있는"
+              ],
+              "p": "Oh, what did you two do?",
+              "pk": "오, 둘이 뭐 했어?"
+            }
+          ]
+        },
+        {
+          "id": "t19-q",
+          "type": "확인 문제",
+          "q": "I always lock the door before ___ out.",
+          "qKo": "나는 나가기 전에 항상 문을 잠가요.",
+          "answer": [
+            {
+              "en": "I always lock the door before going out.",
+              "ko": "나는 나가기 전에 항상 문을 잠가요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always",
+                  "M"
+                ],
+                [
+                  "lock",
+                  "V"
+                ],
+                [
+                  "the door",
+                  "O"
+                ],
+                [
+                  "before going out.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "go",
+              "going",
+              "went",
+              "to go"
+            ],
+            "a": 1,
+            "why": [
+              "before 뒤에 '누가' 없이 동사만 오면 -ing 모양이에요.",
+              "'누가'를 넣으면 before I go out 이라고 해도 돼요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "이번 주는 한 문장에서 멈추지 않고 서너 문장을 이어요. 네 문장이 이야기 하나예요.",
+          "순서는 First(먼저), Then(그다음), After that(그 뒤에)으로 이어요. 이 말들이 다음 문장을 생각할 시간도 벌어 줘요.",
+          "before 와 after 뒤에 동사만 올 때는 -ing 를 써요. before going to bed(자기 전에)처럼요."
+        ],
+        "bad": "I read before go to bed.",
+        "good": "I read before going to bed.",
+        "trap": "before 뒤에 동사만 올 때는 -ing 모양이에요."
+      }
+    },
+    {
+      "id": "t20",
+      "name": "겪은 일 이야기하기",
+      "category": "길게 말하기",
+      "desc": "was -ing 로 배경을 깔고 사건을 말해요",
+      "questions": [
+        {
+          "id": "t20-s",
+          "type": "떠올려 말하기",
+          "q": "네 문장으로 겪은 일 말하기",
+          "qKo": "네 문장을 이어서 하나의 이야기로 말해요",
+          "answer": [
+            {
+              "en": "Yesterday, I was walking home in the rain.",
+              "ko": "어제 비를 맞으며 집에 걸어가고 있었어.",
+              "c": [
+                [
+                  "Yesterday,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was walking",
+                  "V"
+                ],
+                [
+                  "home",
+                  "M"
+                ],
+                [
+                  "in the rain.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "어제",
+                "나는",
+                "걷고 있었어",
+                "집으로",
+                "빗속에"
+              ],
+              "s": "비 오던 날 · 첫 문장",
+              "a": [
+                "I was walking home in the rain yesterday."
+              ]
+            },
+            {
+              "en": "Suddenly, I slipped and fell.",
+              "ko": "갑자기 미끄러져서 넘어졌어.",
+              "c": [
+                [
+                  "Suddenly,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "slipped",
+                  "V"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "fell.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "갑자기",
+                "나는",
+                "미끄러졌어",
+                "그리고",
+                "넘어졌어"
+              ],
+              "s": "비 오던 날 · 둘째 문장"
+            },
+            {
+              "en": "A stranger helped me get up.",
+              "ko": "모르는 사람이 일어나게 도와줬어.",
+              "c": [
+                [
+                  "A stranger",
+                  "S"
+                ],
+                [
+                  "helped",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "get up.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "모르는 사람이",
+                "도와줬어",
+                "나를",
+                "일어나게"
+              ],
+              "s": "비 오던 날 · 셋째 문장",
+              "a": [
+                "Someone I didn't know helped me up."
+              ]
+            },
+            {
+              "en": "I was embarrassed but really thankful.",
+              "ko": "창피했지만 정말 고마웠어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "embarrassed",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "really thankful.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "나는",
+                "상태였어",
+                "창피한",
+                "하지만",
+                "정말 고마운"
+              ],
+              "s": "비 오던 날 · 마지막 문장",
+              "a": [
+                "I was embarrassed, but I was so grateful."
+              ]
+            },
+            {
+              "en": "I lost my phone last week.",
+              "ko": "지난주에 휴대폰을 잃어버렸어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "lost",
+                  "V"
+                ],
+                [
+                  "my phone",
+                  "O"
+                ],
+                [
+                  "last week.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "잃어버렸어",
+                "내 휴대폰을",
+                "지난주에"
+              ],
+              "s": "휴대폰 찾은 날 · 첫 문장"
+            },
+            {
+              "en": "I looked for it everywhere.",
+              "ko": "온 데를 다 찾아봤어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "looked for",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "everywhere.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "찾았어",
+                "그것을",
+                "모든 곳에서"
+              ],
+              "s": "휴대폰 찾은 날 · 둘째 문장",
+              "a": [
+                "I looked everywhere for it."
+              ]
+            },
+            {
+              "en": "Then someone from a café called my sister.",
+              "ko": "그때 어떤 카페 직원이 내 여동생에게 전화했어.",
+              "c": [
+                [
+                  "Then",
+                  "M"
+                ],
+                [
+                  "someone from a café",
+                  "S"
+                ],
+                [
+                  "called",
+                  "V"
+                ],
+                [
+                  "my sister.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "그때",
+                "어떤 카페 직원이",
+                "전화했어",
+                "내 여동생에게"
+              ],
+              "s": "휴대폰 찾은 날 · 셋째 문장"
+            },
+            {
+              "en": "Luckily, I got it back that night.",
+              "ko": "다행히 그날 밤에 돌려받았어.",
+              "c": [
+                [
+                  "Luckily,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "got",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "back",
+                  "M"
+                ],
+                [
+                  "that night.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "다행히",
+                "나는",
+                "받았어",
+                "그것을",
+                "다시",
+                "그날 밤에"
+              ],
+              "s": "휴대폰 찾은 날 · 마지막 문장"
+            }
+          ]
+        },
+        {
+          "id": "t20-d",
+          "type": "대화",
+          "q": "친구에게 있었던 일을 말해요",
+          "qKo": "두 문장 넘게 이어서 대답해요",
+          "answer": [
+            {
+              "en": "I was running to the bus, and I fell.",
+              "ko": "버스 타려고 뛰다가 넘어졌어.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was running",
+                  "V"
+                ],
+                [
+                  "to the bus,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "fell.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "나는",
+                "뛰고 있었어",
+                "버스로",
+                "그리고",
+                "나는",
+                "넘어졌어"
+              ],
+              "p": "What happened to your knee?",
+              "pk": "무릎 왜 그래?",
+              "a": [
+                "I fell while I was running to catch the bus."
+              ]
+            },
+            {
+              "en": "Yeah, I'm okay. It doesn't hurt much now.",
+              "ko": "응, 괜찮아. 이제 많이 안 아파.",
+              "c": [
+                [
+                  "Yeah,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m",
+                  "V"
+                ],
+                [
+                  "okay.",
+                  "C"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "doesn't hurt",
+                  "V"
+                ],
+                [
+                  "much",
+                  "M"
+                ],
+                [
+                  "now.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "응",
+                "나는",
+                "상태야",
+                "괜찮은",
+                "그것은",
+                "안 아파",
+                "많이",
+                "이제"
+              ],
+              "p": "Oh no! Are you okay?",
+              "pk": "저런! 괜찮아?"
+            },
+            {
+              "en": "No, I missed it. I was so embarrassed.",
+              "ko": "아니, 놓쳤어. 정말 창피했어.",
+              "c": [
+                [
+                  "No,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "missed",
+                  "V"
+                ],
+                [
+                  "it.",
+                  "O"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so",
+                  "M"
+                ],
+                [
+                  "embarrassed.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "아니",
+                "나는",
+                "놓쳤어",
+                "그것을",
+                "나는",
+                "상태였어",
+                "정말",
+                "창피한"
+              ],
+              "p": "Did you catch the bus?",
+              "pk": "버스는 탔어?"
+            }
+          ]
+        },
+        {
+          "id": "t20-q",
+          "type": "확인 문제",
+          "q": "I ___ dinner when the phone rang.",
+          "qKo": "전화가 울렸을 때 나는 저녁을 만들고 있었어요.",
+          "answer": [
+            {
+              "en": "I was making dinner when the phone rang.",
+              "ko": "전화가 울렸을 때 나는 저녁을 만들고 있었어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "was making",
+                  "V"
+                ],
+                [
+                  "dinner",
+                  "O"
+                ],
+                [
+                  "when the phone rang.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "am making",
+              "was making",
+              "make",
+              "have made"
+            ],
+            "a": 1,
+            "why": [
+              "전화가 울린 그때 하고 있던 일이니까 was -ing 예요.",
+              "rang 이 과거라서 am making 이나 make 와는 때가 맞지 않아요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "겪은 일은 '무엇을 하고 있었는지'부터 말하면 듣는 사람이 장면을 떠올려요. 이때 I was walking 처럼 was -ing 를 써요.",
+          "갑자기 일어난 일은 과거형으로 말해요. 앞에 Suddenly(갑자기)나 Then 을 붙이면 자연스러워요.",
+          "마지막에는 기분을 한마디로 말해요. I was so embarrassed(정말 창피했어)처럼요."
+        ],
+        "bad": "I am cooking when you called.",
+        "good": "I was cooking when you called.",
+        "trap": "전화한 것이 지난 일이니까 am 이 아니라 was 예요."
+      }
+    },
+    {
+      "id": "t21",
+      "name": "의견과 이유 말하기",
+      "category": "길게 말하기",
+      "desc": "의견, 이유, 예, 마무리 순서로 말해요",
+      "questions": [
+        {
+          "id": "t21-s",
+          "type": "떠올려 말하기",
+          "q": "네 문장으로 의견 말하기",
+          "qKo": "네 문장을 이어서 하나의 의견으로 말해요",
+          "answer": [
+            {
+              "en": "I prefer cooking at home to eating out.",
+              "ko": "나는 외식보다 집에서 요리하는 게 더 좋아.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "prefer",
+                  "V"
+                ],
+                [
+                  "cooking at home",
+                  "O"
+                ],
+                [
+                  "to eating out.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "더 좋아해",
+                "집에서 요리하는 것을",
+                "외식보다"
+              ],
+              "s": "집밥 이야기 · 내 생각",
+              "a": [
+                "I like cooking at home more than eating out."
+              ]
+            },
+            {
+              "en": "It's cheaper, and I can eat healthier.",
+              "ko": "더 싸고, 더 건강하게 먹을 수 있어.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "cheaper,",
+                  "C"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can eat",
+                  "V"
+                ],
+                [
+                  "healthier.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "상태야",
+                "더 싼",
+                "그리고",
+                "나는",
+                "먹을 수 있어",
+                "더 건강하게"
+              ],
+              "s": "집밥 이야기 · 이유",
+              "a": [
+                "It's cheaper and healthier."
+              ]
+            },
+            {
+              "en": "For example, I use less salt.",
+              "ko": "예를 들어, 나는 소금을 덜 넣어.",
+              "c": [
+                [
+                  "For example,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "use",
+                  "V"
+                ],
+                [
+                  "less salt.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "예를 들어",
+                "나는",
+                "써",
+                "소금을 더 적게"
+              ],
+              "s": "집밥 이야기 · 예"
+            },
+            {
+              "en": "So I only eat out once a week.",
+              "ko": "그래서 외식은 일주일에 한 번만 해.",
+              "c": [
+                [
+                  "So",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "only eat out",
+                  "V"
+                ],
+                [
+                  "once a week.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그래서",
+                "나는",
+                "외식만 해",
+                "일주일에 한 번"
+              ],
+              "s": "집밥 이야기 · 마무리",
+              "a": [
+                "That's why I only eat out once a week."
+              ]
+            },
+            {
+              "en": "I think walking is the best exercise.",
+              "ko": "나는 걷기가 가장 좋은 운동이라고 생각해.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "think",
+                  "V"
+                ],
+                [
+                  "walking is the best exercise.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "나는",
+                "생각해",
+                "걷기가 가장 좋은 운동이라고"
+              ],
+              "s": "걷기 이야기 · 내 생각",
+              "a": [
+                "In my opinion, walking is the best exercise."
+              ]
+            },
+            {
+              "en": "You don't need any special equipment.",
+              "ko": "특별한 장비가 필요 없어.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "don't need",
+                  "V"
+                ],
+                [
+                  "any special equipment.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "사람들은",
+                "필요 없어",
+                "특별한 장비가"
+              ],
+              "s": "걷기 이야기 · 이유"
+            },
+            {
+              "en": "I started walking last year, and I sleep better now.",
+              "ko": "작년에 걷기 시작했는데, 이제 잠을 더 잘 자.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "started",
+                  "V"
+                ],
+                [
+                  "walking",
+                  "O"
+                ],
+                [
+                  "last year,",
+                  "M"
+                ],
+                [
+                  "and",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "sleep",
+                  "V"
+                ],
+                [
+                  "better now.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "시작했어",
+                "걷기를",
+                "작년에",
+                "그리고",
+                "나는",
+                "자",
+                "이제 더 잘"
+              ],
+              "s": "걷기 이야기 · 내 경험"
+            },
+            {
+              "en": "That's why I walk every evening.",
+              "ko": "그래서 매일 저녁 걸어.",
+              "c": [
+                [
+                  "That's why",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "walk",
+                  "V"
+                ],
+                [
+                  "every evening.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그래서",
+                "나는",
+                "걸어",
+                "매일 저녁"
+              ],
+              "s": "걷기 이야기 · 마무리",
+              "a": [
+                "So I go for a walk every evening."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t21-d",
+          "type": "대화",
+          "q": "생각이 다른 친구와 이야기해요",
+          "qKo": "두 문장 넘게 이어서 대답해요",
+          "answer": [
+            {
+              "en": "I like mornings better. I can focus well.",
+              "ko": "나는 아침이 더 좋아. 집중이 잘 돼.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "like",
+                  "V"
+                ],
+                [
+                  "mornings",
+                  "O"
+                ],
+                [
+                  "better.",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "can focus",
+                  "V"
+                ],
+                [
+                  "well.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "좋아해",
+                "아침을",
+                "더",
+                "나는",
+                "집중할 수 있어",
+                "잘"
+              ],
+              "p": "Do you like mornings or nights better?",
+              "pk": "너는 아침이 더 좋아, 밤이 더 좋아?",
+              "a": [
+                "I prefer mornings because I can focus better."
+              ]
+            },
+            {
+              "en": "I see your point, but I get sleepy at night.",
+              "ko": "무슨 말인지 알겠는데, 나는 밤에 졸려.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "see",
+                  "V"
+                ],
+                [
+                  "your point,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "get",
+                  "V"
+                ],
+                [
+                  "sleepy",
+                  "C"
+                ],
+                [
+                  "at night.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "알겠어",
+                "네 말을",
+                "하지만",
+                "나는",
+                "해져",
+                "졸린",
+                "밤에"
+              ],
+              "p": "Really? I think nights are quieter.",
+              "pk": "정말? 나는 밤이 더 조용한 것 같은데."
+            },
+            {
+              "en": "Try going to bed early. It really helped me.",
+              "ko": "일찍 자 봐. 나는 정말 도움이 됐어.",
+              "c": [
+                [
+                  "Try",
+                  "V"
+                ],
+                [
+                  "going to bed early.",
+                  "O"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "really helped",
+                  "V"
+                ],
+                [
+                  "me.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "해 봐",
+                "일찍 자는 것을",
+                "그것은",
+                "정말 도움이 됐어",
+                "나에게"
+              ],
+              "p": "Maybe. I can never wake up early.",
+              "pk": "그럴지도. 나는 절대 일찍 못 일어나."
+            }
+          ]
+        },
+        {
+          "id": "t21-q",
+          "type": "확인 문제",
+          "q": "We stayed home ___ the rain.",
+          "qKo": "비 때문에 우리는 집에 있었어요.",
+          "answer": [
+            {
+              "en": "We stayed home because of the rain.",
+              "ko": "비 때문에 우리는 집에 있었어요.",
+              "c": [
+                [
+                  "We",
+                  "S"
+                ],
+                [
+                  "stayed",
+                  "V"
+                ],
+                [
+                  "home",
+                  "M"
+                ],
+                [
+                  "because of the rain.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "because",
+              "because of",
+              "so",
+              "if"
+            ],
+            "a": 1,
+            "why": [
+              "the rain 은 동사가 없는 이름이라서 because of 를 써요.",
+              "문장으로 말하면 because it was raining 이에요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "의견은 네 문장이면 충분해요. 내 생각, 이유, 내 경험, 마무리 순서예요.",
+          "이유가 문장이면 because, 이유가 이름 하나면 because of 를 써요. because it rained, because of the rain 처럼요.",
+          "상대와 생각이 다를 때는 I see your point, but(무슨 말인지 알겠는데)으로 부드럽게 시작해요."
+        ],
+        "bad": "I was late because the traffic.",
+        "good": "I was late because of the traffic.",
+        "trap": "뒤에 동사 없이 이름만 오면 because of 예요."
+      }
+    },
+    {
+      "id": "t22",
+      "name": "비교하고 추천하기",
+      "category": "길게 말하기",
+      "desc": "better than, the best, You should try 를 써요",
+      "questions": [
+        {
+          "id": "t22-s",
+          "type": "떠올려 말하기",
+          "q": "네 문장으로 추천하기",
+          "qKo": "네 문장을 이어서 하나의 추천으로 말해요",
+          "answer": [
+            {
+              "en": "You should try the new café near my office.",
+              "ko": "우리 회사 근처 새 카페에 가 봐.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "should try",
+                  "V"
+                ],
+                [
+                  "the new café",
+                  "O"
+                ],
+                [
+                  "near my office.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "너는",
+                "가 봐야 해",
+                "새 카페에",
+                "우리 회사 근처"
+              ],
+              "s": "카페 추천 · 첫 문장",
+              "a": [
+                "You should check out the new café near my office."
+              ]
+            },
+            {
+              "en": "It's quieter than the one downtown.",
+              "ko": "시내에 있는 곳보다 더 조용해.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "quieter",
+                  "C"
+                ],
+                [
+                  "than the one downtown.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "거기는",
+                "상태야",
+                "더 조용한",
+                "시내에 있는 곳보다"
+              ],
+              "s": "카페 추천 · 둘째 문장"
+            },
+            {
+              "en": "The coffee is the best in this area.",
+              "ko": "커피는 이 동네에서 제일 맛있어.",
+              "c": [
+                [
+                  "The coffee",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "the best",
+                  "C"
+                ],
+                [
+                  "in this area.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "커피는",
+                "이야",
+                "최고",
+                "이 동네에서"
+              ],
+              "s": "카페 추천 · 셋째 문장",
+              "a": [
+                "They have the best coffee in this area."
+              ]
+            },
+            {
+              "en": "It gets crowded at lunch, so go early.",
+              "ko": "점심때는 붐비니까 일찍 가.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "gets",
+                  "V"
+                ],
+                [
+                  "crowded",
+                  "C"
+                ],
+                [
+                  "at lunch,",
+                  "M"
+                ],
+                [
+                  "so",
+                  "L"
+                ],
+                [
+                  "go",
+                  "V"
+                ],
+                [
+                  "early.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "거기는",
+                "해져",
+                "붐비는",
+                "점심에",
+                "그러니까",
+                "가",
+                "일찍"
+              ],
+              "s": "카페 추천 · 마지막 문장",
+              "a": [
+                "Go early because it gets crowded at lunch."
+              ]
+            },
+            {
+              "en": "The bus is cheaper, but the train is faster.",
+              "ko": "버스가 더 싸지만 기차가 더 빨라.",
+              "c": [
+                [
+                  "The bus",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "cheaper,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "the train",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "faster.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "버스는",
+                "상태야",
+                "더 싼",
+                "하지만",
+                "기차는",
+                "상태야",
+                "더 빠른"
+              ],
+              "s": "교통편 비교 · 첫 문장"
+            },
+            {
+              "en": "The train takes only two hours.",
+              "ko": "기차는 두 시간밖에 안 걸려.",
+              "c": [
+                [
+                  "The train",
+                  "S"
+                ],
+                [
+                  "takes",
+                  "V"
+                ],
+                [
+                  "only two hours.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "기차는",
+                "걸려",
+                "두 시간만"
+              ],
+              "s": "교통편 비교 · 둘째 문장",
+              "a": [
+                "It only takes two hours by train."
+              ]
+            },
+            {
+              "en": "The seats are also more comfortable.",
+              "ko": "좌석도 더 편해.",
+              "c": [
+                [
+                  "The seats",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "also",
+                  "M"
+                ],
+                [
+                  "more comfortable.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "좌석도",
+                "상태야",
+                "또한",
+                "더 편한"
+              ],
+              "s": "교통편 비교 · 셋째 문장"
+            },
+            {
+              "en": "If I were you, I'd take the train.",
+              "ko": "내가 너라면 기차를 탈 거야.",
+              "c": [
+                [
+                  "If I were you,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'d take",
+                  "V"
+                ],
+                [
+                  "the train.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "내가 너라면",
+                "나는",
+                "탈 거야",
+                "기차를"
+              ],
+              "s": "교통편 비교 · 마지막 문장",
+              "n": "'내가 너라면'은 실제가 아닌 상상이라서 was 대신 were 를 써요."
+            }
+          ]
+        },
+        {
+          "id": "t22-d",
+          "type": "대화",
+          "q": "친구에게 식당을 추천해요",
+          "qKo": "두 문장 넘게 이어서 대답해요",
+          "answer": [
+            {
+              "en": "You should try the noodle place by the park. It's really good.",
+              "ko": "공원 옆 국숫집에 가 봐. 정말 맛있어.",
+              "c": [
+                [
+                  "You",
+                  "S"
+                ],
+                [
+                  "should try",
+                  "V"
+                ],
+                [
+                  "the noodle place",
+                  "O"
+                ],
+                [
+                  "by the park.",
+                  "M"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "really good.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "너는",
+                "가 봐야 해",
+                "국숫집에",
+                "공원 옆",
+                "거기는",
+                "상태야",
+                "정말 좋은"
+              ],
+              "p": "Do you know any good restaurants around here?",
+              "pk": "이 근처에 괜찮은 식당 알아?",
+              "a": [
+                "Try the noodle place by the park. The food is great."
+              ]
+            },
+            {
+              "en": "No, it's cheaper than most places.",
+              "ko": "아니, 다른 데보다 싼 편이야.",
+              "c": [
+                [
+                  "No,",
+                  "M"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "cheaper",
+                  "C"
+                ],
+                [
+                  "than most places.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "아니",
+                "거기는",
+                "상태야",
+                "더 싼",
+                "대부분의 곳보다"
+              ],
+              "p": "Is it expensive?",
+              "pk": "비싸?",
+              "a": [
+                "No, it's cheaper than most places around here."
+              ]
+            },
+            {
+              "en": "The spicy noodles are the most popular. But I like the cold ones better.",
+              "ko": "매운 국수가 제일 인기 있어. 그런데 나는 냉국수가 더 좋아.",
+              "c": [
+                [
+                  "The spicy noodles",
+                  "S"
+                ],
+                [
+                  "are",
+                  "V"
+                ],
+                [
+                  "the most popular.",
+                  "C"
+                ],
+                [
+                  "But",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "like",
+                  "V"
+                ],
+                [
+                  "the cold ones",
+                  "O"
+                ],
+                [
+                  "better.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "매운 국수가",
+                "이야",
+                "가장 인기 있는",
+                "그런데",
+                "나는",
+                "좋아해",
+                "차가운 것을",
+                "더"
+              ],
+              "p": "Great. What should I order?",
+              "pk": "좋아. 뭘 시키면 돼?"
+            }
+          ]
+        },
+        {
+          "id": "t22-q",
+          "type": "확인 문제",
+          "q": "This chair is ___ than that one.",
+          "qKo": "이 의자가 저것보다 더 편해요.",
+          "answer": [
+            {
+              "en": "This chair is more comfortable than that one.",
+              "ko": "이 의자가 저것보다 더 편해요.",
+              "c": [
+                [
+                  "This chair",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "more comfortable",
+                  "C"
+                ],
+                [
+                  "than that one.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "comfortable",
+              "comfortabler",
+              "more comfortable",
+              "most comfortable"
+            ],
+            "a": 2,
+            "why": [
+              "than 이 있으니 둘을 견주는 말이에요. comfortable 처럼 긴 말은 앞에 more 를 붙여요.",
+              "most 는 여럿 중 최고를 말할 때 the 와 함께 써요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "둘을 견줄 때는 짧은 말에 -er, 긴 말 앞에 more 를 붙이고 than(~보다)을 써요. cheaper than, more comfortable than 처럼요.",
+          "여럿 중 최고는 the -est 나 the most 를 써요. good 은 better, the best 로 모양이 바뀌어요.",
+          "추천할 때는 You should try 가 편해요. should 는 '꼭 해야 한다'보다 '해 보면 좋겠다'에 가까운 말이에요."
+        ],
+        "bad": "This is more cheaper.",
+        "good": "This is cheaper.",
+        "trap": "-er 가 붙었으면 more 를 또 쓰지 않아요."
+      }
+    },
+    {
+      "id": "t23",
+      "name": "문제 설명하고 부탁하기",
+      "category": "길게 말하기",
+      "desc": "문제, 해 본 것, 부탁 순서로 말해요",
+      "questions": [
+        {
+          "id": "t23-s",
+          "type": "떠올려 말하기",
+          "q": "네 문장으로 문제 설명하기",
+          "qKo": "네 문장을 이어서 하나의 설명으로 말해요",
+          "answer": [
+            {
+              "en": "Hi, the heater in my room isn't working.",
+              "ko": "안녕하세요, 제 방 난방이 안 돼요.",
+              "c": [
+                [
+                  "Hi,",
+                  "M"
+                ],
+                [
+                  "the heater in my room",
+                  "S"
+                ],
+                [
+                  "isn't working.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "안녕하세요",
+                "제 방 난방이",
+                "작동하지 않아요"
+              ],
+              "s": "숙소에 전화해요 · 문제",
+              "a": [
+                "Hi, the heating in my room doesn't work."
+              ]
+            },
+            {
+              "en": "I turned it on, but the room is still cold.",
+              "ko": "켰는데 방이 아직 추워요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "turned",
+                  "V"
+                ],
+                [
+                  "it on,",
+                  "O"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "the room",
+                  "S"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "still",
+                  "M"
+                ],
+                [
+                  "cold.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "저는",
+                "켰어요",
+                "그것을",
+                "그런데",
+                "방이",
+                "상태예요",
+                "아직",
+                "추운"
+              ],
+              "s": "숙소에 전화해요 · 해 본 것"
+            },
+            {
+              "en": "Could you send someone to fix it?",
+              "ko": "고쳐 주실 분을 보내 주시겠어요?",
+              "c": [
+                [
+                  "Could",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "send",
+                  "V"
+                ],
+                [
+                  "someone",
+                  "O"
+                ],
+                [
+                  "to fix it?",
+                  "C"
+                ]
+              ],
+              "g": [
+                "해 주시겠어요",
+                "당신이",
+                "보내다",
+                "누군가를",
+                "그것을 고치게"
+              ],
+              "s": "숙소에 전화해요 · 부탁",
+              "a": [
+                "Could someone come and fix it?"
+              ]
+            },
+            {
+              "en": "If not, could I change rooms?",
+              "ko": "안 되면 방을 바꿀 수 있을까요?",
+              "c": [
+                [
+                  "If not,",
+                  "M"
+                ],
+                [
+                  "could",
+                  "V"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "change",
+                  "V"
+                ],
+                [
+                  "rooms?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "안 되면",
+                "할 수 있을까요",
+                "제가",
+                "바꾸다",
+                "방을"
+              ],
+              "s": "숙소에 전화해요 · 다른 방법",
+              "a": [
+                "If that's not possible, can I move to another room?"
+              ]
+            },
+            {
+              "en": "My phone keeps turning off.",
+              "ko": "제 휴대폰이 자꾸 꺼져요.",
+              "c": [
+                [
+                  "My phone",
+                  "S"
+                ],
+                [
+                  "keeps turning off.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "제 휴대폰이",
+                "자꾸 꺼져요"
+              ],
+              "s": "수리점에서 말해요 · 문제"
+            },
+            {
+              "en": "It started after I dropped it.",
+              "ko": "떨어뜨린 뒤에 그러기 시작했어요.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "started",
+                  "V"
+                ],
+                [
+                  "after I dropped it.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "시작됐어요",
+                "제가 떨어뜨린 뒤에"
+              ],
+              "s": "수리점에서 말해요 · 언제부터"
+            },
+            {
+              "en": "I already tried charging it.",
+              "ko": "충전은 이미 해 봤어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "already tried",
+                  "V"
+                ],
+                [
+                  "charging it.",
+                  "O"
+                ]
+              ],
+              "g": [
+                "저는",
+                "이미 해 봤어요",
+                "충전하는 것을"
+              ],
+              "s": "수리점에서 말해요 · 해 본 것"
+            },
+            {
+              "en": "How much would it cost to fix it?",
+              "ko": "고치는 데 얼마나 들까요?",
+              "c": [
+                [
+                  "How much",
+                  "M"
+                ],
+                [
+                  "would",
+                  "V"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "cost",
+                  "V"
+                ],
+                [
+                  "to fix it?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "얼마가",
+                "할까요",
+                "그것이",
+                "비용이 들다",
+                "그것을 고치는 데"
+              ],
+              "s": "수리점에서 말해요 · 묻기",
+              "a": [
+                "How much will it cost to repair it?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t23-d",
+          "type": "대화",
+          "q": "택배가 안 와서 문의해요",
+          "qKo": "두 문장 넘게 이어서 대답해요",
+          "answer": [
+            {
+              "en": "I ordered some shoes last week. They haven't arrived yet.",
+              "ko": "지난주에 신발을 주문했어요. 아직 안 왔어요.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "ordered",
+                  "V"
+                ],
+                [
+                  "some shoes",
+                  "O"
+                ],
+                [
+                  "last week.",
+                  "M"
+                ],
+                [
+                  "They",
+                  "S"
+                ],
+                [
+                  "haven't arrived",
+                  "V"
+                ],
+                [
+                  "yet.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저는",
+                "주문했어요",
+                "신발을",
+                "지난주에",
+                "그것들이",
+                "안 왔어요",
+                "아직"
+              ],
+              "p": "Hello, how can I help you?",
+              "pk": "안녕하세요, 무엇을 도와드릴까요?",
+              "a": [
+                "I ordered some shoes last week, but they still haven't come."
+              ]
+            },
+            {
+              "en": "Yes, I have it right here. It's four two seven.",
+              "ko": "네, 여기 있어요. 427이에요.",
+              "c": [
+                [
+                  "Yes,",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "have",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "right here.",
+                  "M"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "'s",
+                  "V"
+                ],
+                [
+                  "four two seven.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "네",
+                "저는",
+                "있어요",
+                "그것이",
+                "바로 여기",
+                "그건",
+                "이에요",
+                "427"
+              ],
+              "p": "I'm sorry about that. Do you have your order number?",
+              "pk": "죄송합니다. 주문 번호 있으세요?"
+            },
+            {
+              "en": "Okay. Could you let me know when they arrive?",
+              "ko": "알겠어요. 도착하면 알려 주시겠어요?",
+              "c": [
+                [
+                  "Okay.",
+                  "M"
+                ],
+                [
+                  "Could",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "let",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "know",
+                  "C"
+                ],
+                [
+                  "when they arrive?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "알겠어요",
+                "해 주시겠어요",
+                "당신이",
+                "하게 하다",
+                "제가",
+                "알다",
+                "그것들이 도착하면"
+              ],
+              "p": "Thank you. They should arrive tomorrow.",
+              "pk": "감사합니다. 내일 도착할 거예요."
+            }
+          ]
+        },
+        {
+          "id": "t23-q",
+          "type": "확인 문제",
+          "q": "The baby keeps ___ at night.",
+          "qKo": "아기가 밤에 자꾸 울어요.",
+          "answer": [
+            {
+              "en": "The baby keeps crying at night.",
+              "ko": "아기가 밤에 자꾸 울어요.",
+              "c": [
+                [
+                  "The baby",
+                  "S"
+                ],
+                [
+                  "keeps crying",
+                  "V"
+                ],
+                [
+                  "at night.",
+                  "M"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "cry",
+              "to cry",
+              "crying",
+              "cried"
+            ],
+            "a": 2,
+            "why": [
+              "'자꾸 ~하다'는 keep 뒤에 -ing 를 붙여요.",
+              "enjoy, finish 와 같은 무리예요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "문제가 생기면 무엇이 문제인지, 무엇을 해 봤는지, 무엇을 원하는지 순서로 말해요. 이 순서면 서너 문장이 저절로 이어져요.",
+          "고장은 It's not working 하나로 거의 다 돼요. work 는 기계에 쓰면 '작동하다'예요.",
+          "자꾸 그런다고 할 때는 keep 뒤에 -ing 를 붙여요. It keeps turning off(자꾸 꺼져요)처럼요."
+        ],
+        "bad": "My phone keeps to turn off.",
+        "good": "My phone keeps turning off.",
+        "trap": "keep 뒤에는 -ing 가 와요."
+      }
+    },
+    {
+      "id": "t24",
+      "name": "맞장구치고 되묻기",
+      "category": "길게 말하기",
+      "desc": "반응하고 물어보면 대화가 안 끊겨요",
+      "questions": [
+        {
+          "id": "t24-s",
+          "type": "떠올려 말하기",
+          "q": "반응하고 되묻기",
+          "qKo": "우리말을 보고 영어로 말해요",
+          "answer": [
+            {
+              "en": "Really? What happened?",
+              "ko": "정말? 무슨 일이야?",
+              "c": [
+                [
+                  "Really?",
+                  "M"
+                ],
+                [
+                  "What",
+                  "S"
+                ],
+                [
+                  "happened?",
+                  "V"
+                ]
+              ],
+              "g": [
+                "정말?",
+                "무슨 일이",
+                "일어났어"
+              ],
+              "s": "친구가 큰일 났다고 해요"
+            },
+            {
+              "en": "How did it go?",
+              "ko": "어떻게 됐어?",
+              "c": [
+                [
+                  "How",
+                  "C"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "go?",
+                  "V"
+                ]
+              ],
+              "g": [
+                "어떻게",
+                "지난 일을 묻는 말",
+                "그것이",
+                "되어 가다"
+              ],
+              "s": "친구가 어제 면접을 봤어요",
+              "a": [
+                "How was it?"
+              ]
+            },
+            {
+              "en": "I'm so happy for you!",
+              "ko": "정말 잘됐다!",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m",
+                  "V"
+                ],
+                [
+                  "so",
+                  "M"
+                ],
+                [
+                  "happy",
+                  "C"
+                ],
+                [
+                  "for you!",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "상태야",
+                "정말",
+                "기쁜",
+                "너를 위해"
+              ],
+              "s": "친구가 시험에 붙었대요",
+              "a": [
+                "That's great news!"
+              ]
+            },
+            {
+              "en": "That must be hard.",
+              "ko": "힘들겠다.",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "must be",
+                  "V"
+                ],
+                [
+                  "hard.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "그거",
+                "틀림없이 그렇겠다",
+                "힘든"
+              ],
+              "s": "친구가 요즘 잠을 거의 못 잔대요",
+              "a": [
+                "That sounds tough."
+              ]
+            },
+            {
+              "en": "What do you mean by that?",
+              "ko": "그게 무슨 뜻이야?",
+              "c": [
+                [
+                  "What",
+                  "O"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "mean",
+                  "V"
+                ],
+                [
+                  "by that?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "무엇을",
+                "물어보는 말",
+                "너는",
+                "뜻하다",
+                "그 말로"
+              ],
+              "s": "상대가 한 말의 뜻을 모르겠어요",
+              "a": [
+                "What does that mean?"
+              ]
+            },
+            {
+              "en": "So you mean we should wait?",
+              "ko": "그러니까 우리가 기다려야 한다는 거야?",
+              "c": [
+                [
+                  "So",
+                  "M"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "mean",
+                  "V"
+                ],
+                [
+                  "we should wait?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "그러니까",
+                "네가",
+                "뜻하다",
+                "우리가 기다려야 한다고"
+              ],
+              "s": "내가 맞게 이해했는지 확인해요",
+              "a": [
+                "Are you saying we should wait?"
+              ]
+            },
+            {
+              "en": "Let me think for a second.",
+              "ko": "잠깐 생각 좀 해 볼게.",
+              "c": [
+                [
+                  "Let",
+                  "V"
+                ],
+                [
+                  "me",
+                  "O"
+                ],
+                [
+                  "think",
+                  "C"
+                ],
+                [
+                  "for a second.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "하게 해 줘",
+                "내가",
+                "생각하다",
+                "잠깐"
+              ],
+              "s": "바로 대답이 안 떠올라요",
+              "a": [
+                "Give me a second to think."
+              ]
+            },
+            {
+              "en": "How about you? What do you usually do?",
+              "ko": "너는 어때? 보통 뭐 해?",
+              "c": [
+                [
+                  "How about",
+                  "L"
+                ],
+                [
+                  "you?",
+                  "O"
+                ],
+                [
+                  "What",
+                  "O"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "usually do?",
+                  "V"
+                ]
+              ],
+              "g": [
+                "어때",
+                "너는",
+                "무엇을",
+                "물어보는 말",
+                "너는",
+                "보통 하다"
+              ],
+              "s": "내 이야기를 하고 상대에게 넘겨요",
+              "a": [
+                "What about you? What do you usually do?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t24-d",
+          "type": "대화",
+          "q": "친구 이야기를 들어 줘요",
+          "qKo": "반응하고 한 가지를 되물어요",
+          "answer": [
+            {
+              "en": "Oh, did you? How was the weather?",
+              "ko": "오, 그랬어? 날씨는 어땠어?",
+              "c": [
+                [
+                  "Oh,",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you?",
+                  "S"
+                ],
+                [
+                  "How",
+                  "C"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "the weather?",
+                  "S"
+                ]
+              ],
+              "g": [
+                "오",
+                "지난 일을 묻는 말",
+                "네가",
+                "어떤",
+                "상태였어",
+                "날씨는"
+              ],
+              "p": "I went to Jeju last weekend.",
+              "pk": "나 지난 주말에 제주도 갔다 왔어.",
+              "a": [
+                "Oh, really? How was the weather?"
+              ]
+            },
+            {
+              "en": "Oh no. What did you do instead?",
+              "ko": "저런. 그럼 대신 뭐 했어?",
+              "c": [
+                [
+                  "Oh no.",
+                  "M"
+                ],
+                [
+                  "What",
+                  "O"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "do",
+                  "V"
+                ],
+                [
+                  "instead?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "저런",
+                "무엇을",
+                "지난 일을 묻는 말",
+                "너는",
+                "하다",
+                "대신"
+              ],
+              "p": "It rained all day, so we couldn't go to the beach.",
+              "pk": "하루 종일 비가 와서 바닷가에 못 갔어.",
+              "a": [
+                "That's too bad. So what did you do?"
+              ]
+            },
+            {
+              "en": "That sounds nice. I want to go there, too.",
+              "ko": "좋았겠다. 나도 거기 가고 싶어.",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "sounds",
+                  "V"
+                ],
+                [
+                  "nice.",
+                  "C"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "want",
+                  "V"
+                ],
+                [
+                  "to go there,",
+                  "O"
+                ],
+                [
+                  "too.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그거",
+                "들려",
+                "좋은",
+                "나는",
+                "원해",
+                "거기에 가기를",
+                "또한"
+              ],
+              "p": "We found a small café and stayed there all afternoon.",
+              "pk": "작은 카페를 찾아서 오후 내내 있었어."
+            }
+          ]
+        },
+        {
+          "id": "t24-q",
+          "type": "확인 문제",
+          "q": "“I moved to a new place.” “Oh, ___ you? How is it?”",
+          "qKo": "“나 새집으로 이사했어.” “오, 그랬어? 어때?”",
+          "answer": [
+            {
+              "en": "“I moved to a new place.” “Oh, did you? How is it?”",
+              "ko": "“나 새집으로 이사했어.” “오, 그랬어? 어때?”",
+              "c": [
+                [
+                  "“I",
+                  "S"
+                ],
+                [
+                  "moved",
+                  "V"
+                ],
+                [
+                  "to a new place.”",
+                  "M"
+                ],
+                [
+                  "“Oh,",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you?",
+                  "S"
+                ],
+                [
+                  "How",
+                  "C"
+                ],
+                [
+                  "is",
+                  "V"
+                ],
+                [
+                  "it?”",
+                  "S"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "o": [
+              "do",
+              "did",
+              "were",
+              "are"
+            ],
+            "a": 1,
+            "why": [
+              "상대가 moved 라고 과거로 말했으니 과거의 도우미 did 로 되돌려 줘요.",
+              "상대가 I'm tired 라고 했다면 Are you? 가 돼요."
+            ]
+          }
+        }
+      ],
+      "learn": {
+        "why": [
+          "내가 길게 말하지 못해도 대화는 이어 갈 수 있어요. 짧게 반응하고 하나를 되물으면 돼요.",
+          "상대가 한 말의 도우미를 그대로 되돌려 주면 '정말?'이 돼요. I went 에는 Did you?, I'm tired 에는 Are you? 예요.",
+          "못 알아들었을 때는 다 다시 말해 달라고 하지 말고, 못 들은 곳만 물어봐요. You went where?(어디 갔다고?)처럼요."
+        ],
+        "bad": "How it was?",
+        "good": "How was it?",
+        "trap": "되물을 때도 was 가 it 앞으로 나와요."
+      }
+    },
+    {
+      "id": "t25",
+      "name": "열 번 주고받기",
+      "category": "길게 말하기",
+      "desc": "30일 마지막 날, 한 달 동안 배운 말로 길게 대화해요",
+      "questions": [
+        {
+          "id": "t25-d",
+          "type": "대화",
+          "q": "오랜만에 친구를 만났어요",
+          "qKo": "열 번 주고받으며 대화를 이어 가요",
+          "answer": [
+            {
+              "en": "I've been good, but really busy. How about you?",
+              "ko": "잘 지냈는데 정말 바빴어. 너는?",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'ve been",
+                  "V"
+                ],
+                [
+                  "good,",
+                  "C"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "really",
+                  "M"
+                ],
+                [
+                  "busy.",
+                  "C"
+                ],
+                [
+                  "How about you?",
+                  "L"
+                ]
+              ],
+              "g": [
+                "나는",
+                "지냈어",
+                "잘",
+                "그런데",
+                "정말",
+                "바쁜",
+                "너는 어때"
+              ],
+              "p": "Hey! Long time no see. How have you been?",
+              "pk": "야! 오랜만이다. 어떻게 지냈어?",
+              "a": [
+                "I've been good, just really busy. What about you?"
+              ]
+            },
+            {
+              "en": "Oh, did you? Why did you change jobs?",
+              "ko": "오, 그랬어? 왜 직장을 옮겼어?",
+              "c": [
+                [
+                  "Oh,",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you?",
+                  "S"
+                ],
+                [
+                  "Why",
+                  "M"
+                ],
+                [
+                  "did",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "change",
+                  "V"
+                ],
+                [
+                  "jobs?",
+                  "O"
+                ]
+              ],
+              "g": [
+                "오",
+                "지난 일을 묻는 말",
+                "네가",
+                "왜",
+                "지난 일을 묻는 말",
+                "너는",
+                "바꾸다",
+                "직장을"
+              ],
+              "p": "I'm good, too. I got a new job last month.",
+              "pk": "나도 잘 지내. 지난달에 직장을 옮겼어.",
+              "a": [
+                "Really? Why did you change jobs?"
+              ]
+            },
+            {
+              "en": "That makes sense. Do you like it so far?",
+              "ko": "그럴 만하네. 지금까지는 마음에 들어?",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "makes",
+                  "V"
+                ],
+                [
+                  "sense.",
+                  "O"
+                ],
+                [
+                  "Do",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "like",
+                  "V"
+                ],
+                [
+                  "it",
+                  "O"
+                ],
+                [
+                  "so far?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그거",
+                "된다",
+                "말이",
+                "물어보는 말",
+                "너는",
+                "좋아하다",
+                "그것을",
+                "지금까지"
+              ],
+              "p": "My old office was too far from home.",
+              "pk": "예전 회사가 집에서 너무 멀었어.",
+              "a": [
+                "I see. How do you like it so far?"
+              ]
+            },
+            {
+              "en": "I started studying English. I practice every day.",
+              "ko": "영어 공부를 시작했어. 매일 연습해.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "started",
+                  "V"
+                ],
+                [
+                  "studying English.",
+                  "O"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "practice",
+                  "V"
+                ],
+                [
+                  "every day.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "시작했어",
+                "영어 공부를",
+                "나는",
+                "연습해",
+                "매일"
+              ],
+              "p": "I love it. So what's new with you?",
+              "pk": "아주 좋아. 너는 요즘 새로운 일 있어?"
+            },
+            {
+              "en": "I wanted to speak more easily. I always got stuck.",
+              "ko": "더 편하게 말하고 싶었어. 늘 막혔거든.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "wanted",
+                  "V"
+                ],
+                [
+                  "to speak",
+                  "O"
+                ],
+                [
+                  "more easily.",
+                  "M"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "always got stuck.",
+                  "V"
+                ]
+              ],
+              "g": [
+                "나는",
+                "원했어",
+                "말하기를",
+                "더 편하게",
+                "나는",
+                "늘 막혔거든"
+              ],
+              "p": "That's great! Why did you start?",
+              "pk": "멋지다! 왜 시작했어?"
+            },
+            {
+              "en": "It was hard at first, but it's getting easier.",
+              "ko": "처음에는 어려웠는데 점점 쉬워지고 있어.",
+              "c": [
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "hard",
+                  "C"
+                ],
+                [
+                  "at first,",
+                  "M"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "it",
+                  "S"
+                ],
+                [
+                  "'s getting",
+                  "V"
+                ],
+                [
+                  "easier.",
+                  "C"
+                ]
+              ],
+              "g": [
+                "그것은",
+                "상태였어",
+                "어려운",
+                "처음에는",
+                "하지만",
+                "그것은",
+                "되고 있어",
+                "더 쉬운"
+              ],
+              "p": "Is it hard?",
+              "pk": "어려워?"
+            },
+            {
+              "en": "I say the sentences out loud before I check the answers.",
+              "ko": "정답을 보기 전에 문장을 소리 내어 말해.",
+              "c": [
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "say",
+                  "V"
+                ],
+                [
+                  "the sentences",
+                  "O"
+                ],
+                [
+                  "out loud",
+                  "M"
+                ],
+                [
+                  "before I check the answers.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "나는",
+                "말해",
+                "문장들을",
+                "소리 내어",
+                "정답을 확인하기 전에"
+              ],
+              "p": "I should try it, too. How do you study?",
+              "pk": "나도 해 봐야겠다. 어떻게 공부해?"
+            },
+            {
+              "en": "Not yet, but I'm going to travel next year.",
+              "ko": "아직은 아닌데, 내년에 여행 갈 거야.",
+              "c": [
+                [
+                  "Not yet,",
+                  "M"
+                ],
+                [
+                  "but",
+                  "L"
+                ],
+                [
+                  "I",
+                  "S"
+                ],
+                [
+                  "'m going to travel",
+                  "V"
+                ],
+                [
+                  "next year.",
+                  "M"
+                ]
+              ],
+              "g": [
+                "아직",
+                "하지만",
+                "나는",
+                "여행할 거야",
+                "내년에"
+              ],
+              "p": "Nice. Have you used it on a trip yet?",
+              "pk": "좋네. 여행 가서 써 봤어?",
+              "a": [
+                "Not yet, but I'm planning a trip next year."
+              ]
+            },
+            {
+              "en": "That sounds great. Are you free next Saturday?",
+              "ko": "좋지. 다음 주 토요일에 시간 있어?",
+              "c": [
+                [
+                  "That",
+                  "S"
+                ],
+                [
+                  "sounds",
+                  "V"
+                ],
+                [
+                  "great.",
+                  "C"
+                ],
+                [
+                  "Are",
+                  "V"
+                ],
+                [
+                  "you",
+                  "S"
+                ],
+                [
+                  "free",
+                  "C"
+                ],
+                [
+                  "next Saturday?",
+                  "M"
+                ]
+              ],
+              "g": [
+                "그거",
+                "들려",
+                "아주 좋은",
+                "상태야?",
+                "너는",
+                "시간이 있는",
+                "다음 주 토요일에"
+              ],
+              "p": "We should have dinner and talk more.",
+              "pk": "저녁 먹으면서 더 이야기하자."
+            },
+            {
+              "en": "Perfect. It was so good to see you!",
+              "ko": "딱 좋아. 오늘 만나서 정말 반가웠어!",
+              "c": [
+                [
+                  "Perfect.",
+                  "M"
+                ],
+                [
+                  "It",
+                  "S"
+                ],
+                [
+                  "was",
+                  "V"
+                ],
+                [
+                  "so",
+                  "M"
+                ],
+                [
+                  "good",
+                  "C"
+                ],
+                [
+                  "to see you!",
+                  "M"
+                ]
+              ],
+              "g": [
+                "완벽해",
+                "그것은",
+                "상태였어",
+                "정말",
+                "좋은",
+                "너를 봐서"
+              ],
+              "p": "Yes, I am. How about seven?",
+              "pk": "응, 있어. 일곱 시 어때?",
+              "a": [
+                "Seven is perfect. It was great to see you!"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

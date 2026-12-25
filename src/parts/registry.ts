@@ -45,10 +45,10 @@ export const parts: PartDef[] = [
   {
     id: 'talk',
     name: '말문 트기',
-    description: '우리말만 보고 영어로 먼저 말해 보는 12단원',
+    description: '우리말만 보고 영어로 먼저 말해 보는 24단원',
     files: ['speaking_core.json'],
     enabled: true,
-    categories: ['1단계', '2단계', '3단계', '4단계'],
+    categories: ['1단계', '2단계', '3단계', '4단계', '일상 상황', '길게 말하기'],
     ui: { unit: '연습', prefix: '', topicsTab: '단원', answer: '문장', nav: '연습', speakQ: false, koOpen: true, frameLabel: '설명' },
   },
   {

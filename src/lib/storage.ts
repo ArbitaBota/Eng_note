@@ -38,6 +38,14 @@ export interface AppState {
   words: Record<string, SrsEntry>;
   /** 말문 트기에서 떠올려 말한 문장의 간격 반복 기록. 키는 문장 sid */
   spoken: Record<string, SrsEntry>;
+  /** 떠올려 말하기를 맨 처음 했을 때 말했는지(true) 막혔는지(false). 30일 뒤에 비교한다 */
+  firstTry: Record<string, boolean>;
+  /** 30일 과정: 일차 → 마친 날 YYYY-MM-DD */
+  planDone: Record<string, string>;
+  /** 하다 멈춘 다시 말하기 날: 고른 문장과 다음 순번 */
+  practice?: { day: number; sids: string[]; pos: number };
+  /** 오늘의 복습을 끝까지 한 마지막 날 */
+  reviewedOn: string;
   /** 별표한 단어 */
   savedWords: Record<string, number>;
 }
@@ -53,6 +61,9 @@ const initial = (): AppState => ({
   daily: {},
   words: {},
   spoken: {},
+  firstTry: {},
+  planDone: {},
+  reviewedOn: '',
   savedWords: {},
 });
 
@@ -182,14 +193,25 @@ export function gradeWord(key: string, known: boolean) {
   });
 }
 
-/** 떠올려 말하기: 막혔어 → 내일 다시, 말했어 → 간격 2배 (1→2→4→8…) */
+/** 떠올려 말하기: 막혔어 → 내일 다시, 말했어 → 간격 2배 (1→2→4→8…). 복습일 전에 미리 말해 본 것은 간격을 늘리지 않는다 */
 export function gradeSpoken(sid: string, known: boolean) {
   update((s) => {
     const cur = s.spoken[sid];
+    if (known && cur && cur.due > today()) return s;
     const interval = known ? Math.max(1, (cur?.interval ?? 0) * 2) : 1;
-    return { ...s, spoken: { ...s.spoken, [sid]: { interval: known ? interval : 0, due: today(interval) } } };
+    const firstTry = cur || sid in s.firstTry ? s.firstTry : { ...s.firstTry, [sid]: known };
+    return { ...s, firstTry, spoken: { ...s.spoken, [sid]: { interval: known ? interval : 0, due: today(interval) } } };
   });
 }
+
+/** 처음 마친 일차에 오늘 날짜를 적는다 */
+export function markPlanDay(day: number) {
+  if (!state.planDone[day]) update((s) => ({ ...s, planDone: { ...s.planDone, [day]: today() } }));
+}
+
+export const setPractice = (practice: AppState['practice']) => update((s) => ({ ...s, practice }));
+
+export const markReviewed = () => update((s) => ({ ...s, reviewedOn: today() }));
 
 export function toggleSavedWord(key: string) {
   update((s) => {
@@ -212,7 +234,9 @@ export const dueCards = (s: AppState) => {
   const saved = Object.entries(s.srs)
     .filter(([sid, e]) => s.savedSentences[sid] && e.due <= t)
     .map(([sid]) => sid);
-  const spoken = Object.entries(s.spoken).filter(([, e]) => e.due <= t).map(([sid]) => sid);
+  // 오래 밀린 것부터
+  const spoken = Object.entries(s.spoken).filter(([, e]) => e.due <= t)
+    .sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([sid]) => sid);
   // 저장도 하고 말해 보기도 한 문장은 한 번만
   return [...new Set([...spoken, ...saved])];
 };

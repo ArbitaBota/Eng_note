@@ -1,9 +1,9 @@
-import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { PartyPopper, Layers } from 'lucide-react';
 import { findSentence, findWord, useAllParts, useAllVocab } from '../content/loader';
 import type { SentenceRef, WordRef } from '../content/types';
-import { dueCards, dueWords, getState, gradeCard, gradeSpoken, gradeWord } from '../lib/storage';
+import { dueCards, dueWords, getState, gradeCard, gradeSpoken, gradeWord, markReviewed } from '../lib/storage';
 import { useFill } from '../lib/placeholders';
 import { Empty, ErrorBox, ICON, Loading, SpeakButton, TopBar } from '../components/ui';
 import { WordFlashcard } from '../components/WordViews';
@@ -19,8 +19,12 @@ export default function Review() {
   const parts = useAllParts();
   const vocab = useAllVocab();
   const fill = useFill();
-  // 화면에 들어온 시점의 복습 대상으로 고정
-  const [ids] = useState(() => ({ sentences: dueCards(getState()), words: dueWords(getState()) }));
+  const [params] = useSearchParams();
+  // 화면에 들어온 시점의 복습 대상으로 고정. ?n=20 이면 문장만 그만큼 (30일 과정의 하루 복습)
+  const [ids] = useState(() => {
+    const n = Number(params.get('n'));
+    return n > 0 ? { sentences: dueCards(getState()).slice(0, n), words: [] } : { sentences: dueCards(getState()), words: dueWords(getState()) };
+  });
   const queue = useMemo<Item[]>(() => {
     if (!parts.data || !vocab.data) return [];
     const s = ids.sentences.map((sid) => findSentence(parts.data!, sid)).filter(Boolean).map((ref) => ({ kind: 'sentence' as const, ref: ref! }));
@@ -32,6 +36,8 @@ export default function Review() {
   const [stats, setStats] = useState({ known: 0, unknown: 0 });
 
   const cur = queue[pos];
+  const finished = !!parts.data && !!vocab.data && queue.length > 0 && !cur;
+  useEffect(() => { if (finished) markReviewed(); }, [finished]);
   const error = parts.error ?? vocab.error;
   const loaded = !!parts.data && !!vocab.data;
 

@@ -10,7 +10,8 @@ import Home from './screens/Home';
 import Topics, { StudyIndex } from './screens/Topics';
 import TopicDetail from './screens/TopicDetail';
 import QuestionScreen from './screens/QuestionScreen';
-import SpeakScreen from './screens/SpeakScreen';
+import SpeakScreen, { PlanDayScreen } from './screens/SpeakScreen';
+import PlanScreen from './screens/Plan';
 import SentenceScreen from './screens/SentenceScreen';
 import Shadowing from './screens/Shadowing';
 import Saved from './screens/Saved';
@@ -34,6 +35,8 @@ function Shell() {
         <Route path="/study" element={<StudyIndex />} />
         <Route path="/study/:partId" element={<Topics />} />
         <Route path="/study/:partId/t/:topicId" element={<TopicDetail />} />
+        <Route path="/plan" element={<PlanScreen />} />
+        <Route path="/plan/:day" element={<PlanDayScreen />} />
         <Route path="/study/talk/q/:qid" element={<SpeakScreen />} />
         <Route path="/study/:partId/q/:qid" element={<QuestionScreen />} />
         <Route path="/sentence/:partId/:sid" element={<SentenceScreen />} />

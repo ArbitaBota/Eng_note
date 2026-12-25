@@ -514,3 +514,9 @@ button.list-row:active, a.list-row:active { background: var(--press); }
 .quiz-opt.ok { border-color: var(--known); color: var(--known); }
 .quiz-opt.no { color: var(--text-2); border-style: dashed; }
 .ellipsis { overflow: hidden; text-overflow: ellipsis; }
+
+/* 30일 과정: 홈의 오늘 카드 */
+.today-head { display: flex; align-items: center; gap: 4px; min-height: 44px; }
+.today-steps { list-style: none; margin: 0 0 12px; padding: 0; }
+.today-steps a { display: flex; align-items: center; gap: 12px; min-height: 48px; }
+.today-steps .caption { margin-left: auto; text-align: right; }
